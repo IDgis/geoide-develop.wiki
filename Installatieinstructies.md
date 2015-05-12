@@ -47,3 +47,22 @@ De service voor een instantie wordt geregistreerd en gederegistreerd door middel
 Het starten van de service kan via de windows service manager, of door het commando ``crs-geoide start`` uit te voeren. Ook worden de services bij het opstarten van de machine automatisch gestart.
 
 In bovenstaande commando's kan de naam van de batch-file worden door de naam van de te registreren of te starten service.
+
+De installatie kan worden getest door de volgende URL te openen in de browser: http://localhost:[poort]/geoide/test/[kaartnaam], waarbij het poortnummer is opgenomen in de serviceconfiguratie (standaard 9000).
+
+Wijziging in de registry voor de juiste browser in Foxpro
+=========================================================
+
+1. Log in als system administrator
+2. wijzig eventueel de applicatie naam in ondergenoemde files
+3. run de file mapbrowser_64.reg voor een 64 bits of mapbrowser_32.reg voor en 32 bits machine(dubbel klikken)
+
+Updateinstructies
+=================
+
+Instructies voor het installeren van een nieuwe versie:
+
+1. Stop alle services en verwijder deze: ``crs-geoide stop`` en ``crs-geoide remove``.
+2. Vervang de onderdelen die bijgewerkt moeten worden door gebruik te maken van bovenstaande installatieinstructies.
+3. Registreer en start de services opnieuw.
+
