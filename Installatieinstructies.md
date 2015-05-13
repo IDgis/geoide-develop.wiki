@@ -4,8 +4,9 @@ Installatieset Geoide CRS
 - ``crs-geoide-[versie]-distribution.zip``: distributie van de geoide viewer.
 - ``mapbrowser_64.reg`` / ``mapbrowser_32.reg``
 - ``cs-templates``: directory met print template files
-- (optioneel) ``etc``: directory met configuratiebestanden voor (niet-standaard) crs-geoide instanties
-- (optioneel) ``bin``: directory met batch files voor (niet-standaard) crs-geoide instanties
+- ``geoide-crs-test.conf``: voorbeeld configuratie bestand
+- (optioneel) ``etc``: directory met configuratiebestanden voor verschillende crs-geoide instanties
+- (optioneel) ``bin``: directory met batch files voor verschillende crs-geoide instanties
 
 Installatie JRE
 ===============
@@ -32,13 +33,20 @@ Installatie:
 
 Configuratie:
 
-De viewer wordt geconfigureerd door middel van ``.conf`` bestanden in de ``etc``-directory van de viewerdistributie. Bij een installatie van een enkele instantie volstaat het om in het standaard meegeleverde configuratiebestand de verwijzing naar de database goed te zetten (voor zo ver dit nog niet is gedaan). Bij een installatie van meerdere instanties wordt een directory met ``.conf``-bestanden in de ``etc`` directory gekopieerd: één bestand per instantie.
+De viewer wordt geconfigureerd door middel van ``.conf`` bestanden in de ``etc``-directory van de viewerdistributie. Bij een installatie van een enkele instantie volstaat het om in het standaard meegeleverde configuratiebestand (geoide-crs.conf) de verwijzing naar de juiste database toe te voegen. De bijgeleverde geoide-crs-test.conf kan hiertoe als voorbeeld dienen. 
+
+Een configuratie voor meerdere instanties kan op één van de hieronder beschreven manieren tot stand komen 
+
+1. Kopieer het bijgeleverde voorbeeld configuratie bestand en geef het de naam van de betreffende instantie, wijzig vervolgens de settings in het bestand (poortnummers, database settings etc).
+
+2. Kopieer de (optioneel) bijgeleverde directory met ``.conf``-bestanden in de ``etc`` directory: één bestand per instantie.
 
 Serviceconfiguratie:
 
 De Windows-service behorende bij de viewerapplicatie wordt beheerd middels één of meerdere batch-files in de ``bin``-directory van de viewerdistributie. Bij een installatie van een enkele instantie volstaat de batch-file die wordt meegeleverd, een installatie met meerdere instanties kan op één van de onderstaande manieren tot stand komen:
 
 1. Kopieer de batch-file ``crs-geoide.bat`` éénmaal voor iedere instantie, en hernoem de file zodat de naam overeen komt met de naam van de instantie. Er moet een configuratiebestand met corresponderende naam bestaan in de ``etc``-directory met de configuratie behorende bij de instantie.
+
 2. Kopieer een als onderdeel van de installatieset meegeleverde directory met batch-files naar de ``bin``-directory.
 
 De service voor een instantie wordt geregistreerd en gederegistreerd door middel van respectievelijk de commando's:
