@@ -29,7 +29,7 @@ Installatie viewerapplicatie
 ============================
 Installatie:
 
-1. Pak de zip-file met de distributie van de viewerapplicatie uit direct op de ``c:``-schijf of in een applicatie specifieke directory (bij c:/ca-geoide-verhagen).
+1. Pak de zip-file met de distributie van de viewerapplicatie uit direct op de ``c:``-schijf of in een applicatie specifieke directory (bijv. c:/ca-geoide-verhagen).
 2. Plaats de conf directory eveneens direct op de ``c:``-schijf of in de applicatie specifieke directory. 
 
 Configuratie:
@@ -44,21 +44,8 @@ De service voor een instantie wordt geregistreerd en gederegistreerd door middel
 
 Het starten van de service kan via de windows service manager, of door het commando ``crs-geoide start`` of ``ca-geoide start`` uit te voeren. Ook worden de services bij het opstarten van de machine automatisch gestart.
 
-In bovenstaande commando's kan de naam van de batch-file worden door de naam van de te registreren of te starten service.
-
-
-Bij een installatie van een enkele instantie volstaat de batch-file die wordt meegeleverd, een installatie met meerdere instanties kan op één van de onderstaande manieren tot stand komen:
-
-1. Kopieer de batch-file ``crs-geoide.bat`` éénmaal voor iedere instantie, en hernoem de file zodat de naam overeen komt met de naam van de instantie. Er moet een configuratiebestand met corresponderende naam bestaan in de ``etc``-directory met de configuratie behorende bij de instantie.
-
-2. Kopieer een als onderdeel van de installatieset meegeleverde directory met batch-files naar de ``bin``-directory.
-
-De service voor een instantie wordt geregistreerd en gederegistreerd door middel van respectievelijk de commando's:
-``crs-geoide install`` en ``crs-geoide remove``. Voer deze commando's uit in een terminal met administrator-rechten.
-
-Het starten van de service kan via de windows service manager, of door het commando ``crs-geoide start`` uit te voeren. Ook worden de services bij het opstarten van de machine automatisch gestart.
-
-In bovenstaande commando's kan de naam van de batch-file worden door de naam van de te registreren of te starten service.
+**Let wel:**
+De naam van de batchfile is ook de naam van de te registreren service. Om meerdere services op eenzelfde machine te kunnen registreren (bijvoorbeeld tbv meerdere landschappen en/of voor test, acceptatie en productie versies) dient de bat file in de bin map te worden gerenamed evenals het conf bestand in de etc map. De namen van deze bestanden dienen overeen komen.
 
 De installatie kan worden getest door de volgende URL te openen in de browser: http://localhost:[poort]/geoide/test/[kaartnaam], waarbij het poortnummer is opgenomen in de serviceconfiguratie (standaard 9000).
 
@@ -66,7 +53,7 @@ Wijziging in de registry voor de juiste browser in Foxpro
 =========================================================
 
 1. Log in als system administrator
-2. wijzig eventueel de applicatie naam in ondergenoemde files
+2. wijzig eventueel de applicatie naam in ondergenoemde files of voeg een applicatie toe (bijv ca3.exe)
 3. run de file mapbrowser_64.reg voor een 64 bits of mapbrowser_32.reg voor en 32 bits machine(dubbel klikken)
 
 Updateinstructies
@@ -74,7 +61,7 @@ Updateinstructies
 
 Instructies voor het installeren van een nieuwe versie:
 
-1. Stop alle services en verwijder deze: ``crs-geoide stop`` en ``crs-geoide remove``.
+1. Stop alle services en verwijder deze: ``crs-geoide stop`` of ``ca-geoide stop`` en ``crs-geoide remove`` of ``ca-geoide remove``.
 2. Vervang de onderdelen die bijgewerkt moeten worden door gebruik te maken van bovenstaande installatieinstructies.
 3. Registreer en start de services opnieuw.
 
