@@ -1,12 +1,12 @@
 Installatieset Geoide CRS
 =========================
 
-- ``crs-geoide-[versie]-distribution.zip``: distributie van de geoide viewer.
+- ``crs-geoide-[versie]-distribution-**.zip``: distributie van de geoide viewer (crs of ca variant).
 - ``mapbrowser_64.reg`` / ``mapbrowser_32.reg``
-- ``cs-templates``: directory met print template files
-- ``geoide-crs-test.conf``: voorbeeld configuratie bestand
-- (optioneel) ``etc``: directory met configuratiebestanden voor verschillende crs-geoide instanties
-- (optioneel) ``bin``: directory met batch files voor verschillende crs-geoide instanties
+conf directory met:
+- ``templates``: directory met print template files
+- ``geoide-**.conf``: voorbeeld configuratie bestand (crs of ca variant)
+- kaart configuratie in een directory crs of ca
 
 Installatie JRE
 ===============
