@@ -1,7 +1,9 @@
 **Handmatige release procedure crs-geoide **
+
 Let erop dat bij alle maven commando's Eclipse gesloten is!
 
 **Geoide-commons (incl geoide-viewer):**
+
 1 Maak een nieuwe branch tbv release
 
 2 update het versie nummer in alle pom files in het hoofd project op de command line:
