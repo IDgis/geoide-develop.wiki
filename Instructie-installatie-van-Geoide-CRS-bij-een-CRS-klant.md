@@ -1,4 +1,4 @@
-# De installatieset van Geoide CRS bestaat uit de volgende onderdelen:
+## De installatieset van Geoide CRS bestaat uit de volgende onderdelen:
 
 - ``crs-geoide-[versie]-distribution-**.zip``: distributie van de geoide viewer (crs of ca variant).
 - ``mapbrowser_64.reg`` / ``mapbrowser_32.reg``
