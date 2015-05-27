@@ -27,13 +27,23 @@ Hier behoort tenminste Java versie 1.8 te worden teruggemeld.
 Installatiestappen Geoide-CRS
 =============================
 
+Onderstaande stappen hebben betrekking op het installeren van de productieomgeving. 
+1. Maak de map geoide-crs op een schijf op de server
 1. Pak de zip-file met de distributie van de viewerapplicatie uit direct op de ``c:``-schijf of in een applicatie specifieke directory (bijv. c:/ca-geoide-verhagen).
-2. Plaats de conf directory eveneens direct op de ``c:``-schijf of in de applicatie specifieke directory. 
+2. Plaats de conf directory in de map geoide-crs. 
 
 Configuratie:
 
 De viewer wordt geconfigureerd door middel van het ``crs-geoide.conf`` bestanden in de ``conf``-directory. 
 Controleer en wijzig waar nodig de configuratie file (poort nummers/padverwijzingen/database connectie parameters).
+- http.port
+- crs/services/port = port in geoide.service.app (geoide.service.default niet wijzigen)
+- paden?
+- crsJdbc/properties.url
+- crsJdbc/properties.username
+- crsJdbc/properties.password 
+
+Geoide-crs wordt geïnstalleerd als Windows service. Hiervoor zijn scripts meegeleverd.
 
 De Windows-service behorende bij de viewerapplicatie wordt beheerd middels een batch-file in de ``bin``-directory van de viewerdistributie. 
 
@@ -45,7 +55,7 @@ Het starten van de service kan via de windows service manager, of door het comma
 **Let wel:**
 De naam van de batchfile is ook de naam van de te registreren service. Om meerdere services op eenzelfde machine te kunnen registreren (bijvoorbeeld tbv meerdere landschappen en/of voor test, acceptatie en productie versies) dient de bat file in de bin map te worden gerenamed evenals het conf bestand in de etc map. De namen van deze bestanden dienen overeen komen.
 
-De installatie kan worden getest door de volgende URL te openen in de browser: http://localhost:[poort]/geoide/test/[kaartnaam], waarbij het poortnummer is opgenomen in de serviceconfiguratie (standaard 9000).
+De installatie kan worden getest door de volgende URL te openen in de browser: http://localhost:[poort]/geoide/test/[kaartnaam], waarbij het poortnummer het poortnummer is dat is opgenomen in de serviceconfiguratie (standaard 9000).
 
 Wijziging in de registry voor de juiste browser in Foxpro
 =========================================================
