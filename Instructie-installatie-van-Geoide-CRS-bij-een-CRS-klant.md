@@ -1,5 +1,5 @@
-Installatieset Geoide CRS
-=========================
+De installatieset van Geoide CRS bestaat uit de volgende onderdelen:
+====================================================================
 
 - ``crs-geoide-[versie]-distribution-**.zip``: distributie van de geoide viewer (crs of ca variant).
 - ``mapbrowser_64.reg`` / ``mapbrowser_32.reg``
@@ -25,9 +25,8 @@ Java HotSpot(TM) 64-Bit Server VM (build 25.31-b07, mixed mode)
 
 Hier behoort tenminste Java versie 1.8 te worden teruggemeld.
 
-Installatie viewerapplicatie
-============================
-Installatie:
+Installatiestappen Geoide-CRS
+=============================
 
 1. Pak de zip-file met de distributie van de viewerapplicatie uit direct op de ``c:``-schijf of in een applicatie specifieke directory (bijv. c:/ca-geoide-verhagen).
 2. Plaats de conf directory eveneens direct op de ``c:``-schijf of in de applicatie specifieke directory. 
