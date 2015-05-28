@@ -15,12 +15,17 @@ Let erop dat bij alle maven commando's Eclipse gesloten is!
 4 update (handmatig) de versie nummers van de geoide-commons modules in het geoide-viewer project
 	project/Common.scala
 
-5 run achtereenvolgens:
+5 tag de branch (lokaal), push de tag naar git (teamcity zorgt voor het builden en het wegschrijven naar Nexus)
+
+6 run achtereenvolgens:
+
 	activator clean
+
 	activator publishLocal (update de lokale ivy repository)
+
 	activator publishM2 (update de lokale maven repository)
 
-6 tag de branch (lokaal), push de tag naar git (teamcity zorgt voor het builden en het wegschrijven naar Nexus)
+
 	
 _**Geoide-web:**_
 
