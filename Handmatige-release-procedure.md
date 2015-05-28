@@ -57,14 +57,11 @@ _**Crs-geoide:**_
 
 3 Test of crs-geoide nog build dmv:
 	mvn clean install
-controleer of de juiste versie van onderliggende projecten zijn opgenomen in de deliverable (zip)
+controleer of de juiste versie van onderliggende projecten zijn opgenomen in de deliverable (zip) 
 
-4 Schrijf het crs-geoide project weg naar nexus in het hoofd project op de command line:
-	mvn deploy	 	 	 
+4 commit de versie wijzigingen naar SVN (TC zal het project vervolgens automatisch gaan builden en wegschrijven naar Nexus)
 
-5 commit de versie wijzigingen naar SVN
-
-6 maak in SVN handmatig een tag aan
+5 maak in SVN handmatig een tag aan
 
 ************************************************************************
 
