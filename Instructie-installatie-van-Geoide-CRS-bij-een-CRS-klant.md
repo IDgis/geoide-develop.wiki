@@ -69,7 +69,7 @@ Updateinstructies
 
 Instructies voor het installeren van een nieuwe versie:
 
-1. Stop alle services en verwijder deze: ``crs-geoide stop`` of ``ca-geoide stop`` en ``crs-geoide remove`` of ``ca-geoide remove``.
+1. Stop de windows service en verwijder deze: ``crs-geoide stop`` en ``crs-geoide remove`` .
 2. Vervang de onderdelen die bijgewerkt moeten worden door gebruik te maken van bovenstaande installatieinstructies.
 3. Registreer en start de services opnieuw.
 
