@@ -7,6 +7,8 @@
 - **conf directory met:**
   - ``templates``: directory met print template files
   - ``geoide-crs.conf``: voorbeeld configuratie bestand (crs of ca variant)
+  - map crs met kaart configuratie
+
 
 Installatie JRE
 ===============
@@ -37,6 +39,7 @@ Configuratie:
 De viewer wordt geconfigureerd door middel van het ``crs-geoide.conf`` bestanden in de ``conf``-directory. 
 Controleer en wijzig waar nodig de configuratie file (poort nummers/padverwijzingen/database connectie parameters).
 - http.port
+- geoide.map.configpath
 - geoide.services.print.templatepath
 - crs/services/port = port in geoide.service.app 
 - crsJdbc/properties.url
