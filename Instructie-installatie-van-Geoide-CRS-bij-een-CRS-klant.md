@@ -1,12 +1,12 @@
 ## De installatieset van Geoide CRS bestaat uit de volgende onderdelen:
 
-- ``crs-geoide-[versie]-distribution-**.zip``: distributie van de geoide viewer (crs of ca variant).
+- ``crs-geoide-[versie]-distribution-crs.zip``: distributie van de geoide viewer
+
 - ``mapbrowser_64.reg`` / ``mapbrowser_32.reg``
 
 - **conf directory met:**
   - ``templates``: directory met print template files
-  - ``geoide-**.conf``: voorbeeld configuratie bestand (crs of ca variant)
-  - kaart configuratie in een directory crs of ca
+  - ``geoide-crs.conf``: voorbeeld configuratie bestand (crs of ca variant)
 
 Installatie JRE
 ===============
@@ -29,16 +29,16 @@ Installatiestappen Geoide-CRS
 
 Onderstaande stappen hebben betrekking op het installeren van de productieomgeving. 
 1. Maak de map geoide-crs op een schijf op de server
-1. Pak de zip-file met de distributie van de viewerapplicatie uit direct op de ``c:``-schijf of in een applicatie specifieke directory (bijv. c:/ca-geoide-verhagen).
-2. Plaats de conf directory in de map geoide-crs. 
+2. Plaats de map crs-geoide-[versie] uit de zip file crs-geoide-[versie]-distribution-crs.zip in de map geoide-crs 
+2. Plaats eveneens de conf directory in de map geoide-crs. 
 
 Configuratie:
 
 De viewer wordt geconfigureerd door middel van het ``crs-geoide.conf`` bestanden in de ``conf``-directory. 
 Controleer en wijzig waar nodig de configuratie file (poort nummers/padverwijzingen/database connectie parameters).
 - http.port
-- crs/services/port = port in geoide.service.app (geoide.service.default niet wijzigen)
-- paden?
+- geoide.services.print.templatepath
+- crs/services/port = port in geoide.service.app 
 - crsJdbc/properties.url
 - crsJdbc/properties.username
 - crsJdbc/properties.password 
