@@ -37,8 +37,11 @@ _**Geoide-web:**_
 	project/Common.scala
 
 3 run achtereenvolgens:
+
 	activator clean
+
 	activator publishLocal (update de lokale ivy repository)
+
 	activator publishM2 (update de lokale maven repository)			
 
 4 commit de wijzigingen naar svn
