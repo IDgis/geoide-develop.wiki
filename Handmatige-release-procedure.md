@@ -20,11 +20,7 @@ Let erop dat bij alle maven commando's Eclipse gesloten is!
 	activator publishLocal (update de lokale ivy repository)
 	activator publishM2 (update de lokale maven repository)
 
-6 Schrijf het geoide-commons project weg naar nexus in het hoofd project op de command line:
-	mvn deploy
-Let wel een release in Nexus kan niet meer worden overschreven, deploy van een release doe je dus maar één keer!
-
-7 tag de branch (lokaal), push de tag naar git
+6 tag de branch (lokaal), push de tag naar git (teamcity zorgt voor het builden en het wegschrijven naar Nexus)
 	
 _**Geoide-web:**_
 
