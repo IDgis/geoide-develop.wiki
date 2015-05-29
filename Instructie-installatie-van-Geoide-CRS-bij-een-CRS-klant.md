@@ -51,7 +51,8 @@ Wijzig, waar nodig, de volgende settings in de configuratie file:
 - ``crs/services/port`` (de http poort waarop de kaartservice (WMS/WFS) draait, default 8080 en gelijk aan poort nummer in geoide.service.app)
 
 - ``crsJdbc/properties.url`` (jdbc url naar de database, default "jdbc:sqlserver://{servernaam}:1433;databasName={dbnaam})
-_**Wat zijn de bd namen bij de verschillende CRS klanten?**_
+
+_**Wat zijn de DB namen bij de verschillende CRS klanten?**_
 
 - ``crsJdbc/properties.username`` (gebruikersnaam voor de database)
 
