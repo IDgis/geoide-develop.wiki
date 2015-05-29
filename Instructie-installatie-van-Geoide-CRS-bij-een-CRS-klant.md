@@ -68,17 +68,29 @@ Voor het installeren van de viewerapplicatie:
 
 Het starten van de service kan ook via de windows service manager. De service wordt bij het opstarten van de machine automatisch gestart.
 
+***
+
 **Let wel:**
-De naam van de batchfile is ook de naam van de te registreren service (crs-geoide). Het is mogelijk om meerdere services op eenzelfde machine te registreren (bijvoorbeeld een service crs-geoide-test). De namen van deze bestanden dienen overeen komen.
+De naam van de batchfile is ook de naam van de te registreren service (crs-geoide). Het is mogelijk om meerdere services op eenzelfde machine te registreren.
 
-De installatie kan worden getest door de volgende URL te openen in de browser: http://localhost:[poort]/geoide/test/[kaartnaam], waarbij het poortnummer het poortnummer is dat is opgenomen in de serviceconfiguratie (standaard 9000).
+Voor bijvoorbeeld een service met de naam crs-geoide-test):
 
-Wijziging in de registry voor de juiste browser in Foxpro
+- Installeer de viewer sofware en configuratie in een map crs-geoide-test
+- wijzig de configuratie in crs-geoide-test/con/crs-geoide.conf. Let er met name op dat de gebruikte poortnummers niet gelijk mogen zijn.  
+- Verander de naam van de file crs-geoide-[versie]/bin/crs-geoide.bat naar crs-geoide-[versie]/bin/crs-geoide-test.bat
+- Verander de naam van de file crs-geoide-[versie]/etc/crs-geoide.conf naar crs-geoide-[versie]/etc/crs-geoide-test.conf
+- Installeer en start de service zoals hiervoor beschreven
+
+***
+
+De viewerinstallatie kan worden getest door de volgende URL te openen in een browser venster: http://localhost:[poort]/geoide/test/[kaartnaam], waarbij het poortnummer overeenkomt met de http.port uit de configuratie.
+_http://localhost:9000/geoide/test/afdelingen_
+
+Wijziging in de registry voor de juiste browser in CRS
 =========================================================
 
 1. Log in als system administrator
-2. wijzig eventueel de applicatie naam in ondergenoemde files of voeg een applicatie toe (bijv ca3.exe)
-3. run de file mapbrowser_64.reg voor een 64 bits of mapbrowser_32.reg voor en 32 bits machine(dubbel klikken)
+2. run de file mapbrowser_64.reg voor een 64 bits of mapbrowser_32.reg voor en 32 bits machine uit de installatie set door erop dubbel te klikken
 
 Updateinstructies
 =================
