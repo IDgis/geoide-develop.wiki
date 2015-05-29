@@ -57,10 +57,8 @@ Wijzig, waar nodig, de volgende settings in de configuratie file:
 
 Geoide-crs wordt geïnstalleerd als Windows service. Hiervoor zijn scripts meegeleverd.
 
-De Windows-service behorende bij de viewerapplicatie wordt beheerd middels een batch-file in de ``bin``-directory van de viewerdistributie. 
-
-Voor het installeren van de viewerapplicatie:
-
+De Windows-service behorende bij de viewerapplicatie wordt beheerd middels een batch-file (crs-geoide.bat).
+Voor het installeren en starten van de viewerapplicatie:
 - Open een cmd window met administrator rechten
 - navigeer naar de bin map van de applicatie software (../crs-geoide/crs-geoide-[versie]/bin)
 - installeer de service met het commando ``crs-geoide install``
@@ -71,11 +69,10 @@ Het starten van de service kan ook via de windows service manager. De service wo
 ***
 
 **Let wel:**
-De naam van de batchfile is ook de naam van de te registreren service (crs-geoide). Het is mogelijk om meerdere services op eenzelfde machine te registreren.
+De naam van de batchfile is de naam van de te registreren service (crs-geoide). Het is wel mogelijk om meerdere services op eenzelfde machine te registreren, volg hiervoor onderstaande stappen:
 
-Voor bijvoorbeeld een service met de naam crs-geoide-test):
-
-- Installeer de viewer sofware en configuratie in een map crs-geoide-test
+Installeren van een service met de naam crs-geoide-test:
+- Installeer de viewer sofware en configuratie in een map crs-geoide-test 
 - wijzig de configuratie in crs-geoide-test/con/crs-geoide.conf. Let er met name op dat de gebruikte poortnummers niet gelijk mogen zijn.  
 - Verander de naam van de file crs-geoide-[versie]/bin/crs-geoide.bat naar crs-geoide-[versie]/bin/crs-geoide-test.bat
 - Verander de naam van de file crs-geoide-[versie]/etc/crs-geoide.conf naar crs-geoide-[versie]/etc/crs-geoide-test.conf
