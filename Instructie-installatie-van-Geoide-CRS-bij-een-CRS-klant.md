@@ -6,7 +6,7 @@
 
 - **conf directory met:**
   - ``templates``: directory met print template files
-  - ``geoide-crs.conf``: voorbeeld configuratie bestand (crs of ca variant)
+  - ``geoide-crs.conf``: configuratie bestand met omgevings instellingen
   - map crs met kaart configuratie
 
 
