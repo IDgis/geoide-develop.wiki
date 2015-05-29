@@ -6,8 +6,8 @@
 
 - **conf directory met:**
   - ``templates``: directory met print template files
-  - ``geoide-crs.conf``: configuratie bestand met omgevings instellingen
-  - map crs met kaart configuratie
+  - ``geoide-crs.conf``: configuratie bestand met omgevingsinstellingen
+  - map crs met kaart configuratie bestanden
 
 
 Installatie JRE
@@ -36,15 +36,16 @@ Onderstaande stappen hebben betrekking op het installeren van de productieomgevi
 
 Configuratie:
 
-De viewer wordt geconfigureerd door middel van het ``crs-geoide.conf`` bestanden in de ``conf``-directory. 
-Controleer en wijzig waar nodig de configuratie file (poort nummers/padverwijzingen/database connectie parameters).
-- http.port
-- geoide.map.configpath
-- geoide.services.print.templatepath
-- crs/services/port = port in geoide.service.app 
-- crsJdbc/properties.url
-- crsJdbc/properties.username
-- crsJdbc/properties.password 
+De viewer wordt geconfigureerd door middel van het ``crs-geoide.conf`` bestanden in de ``conf``-map. 
+Wijzig, waar nodig, de volgende settings in de configuratie file:
+- http.port (de http poort waarop de viewer draait, default 9000)
+- geoide.map.configpath (het pad op de server naar de kaart configuratie, eindigt met /crs-geoide/conf/crs)
+- geoide.services.print.templatepath (het pad op de server naar de print templates, eindigt met /crs-geoide/conf/templates)
+- geoide.service.app (de url naar de kaartservice (WMS WFS), default "localhost:8080/crs-deegree-webservices"
+- crs/services/port (de http poort waarop de kaartservice (WMS/WFS) draait, default 8080 en gelijk aan poort nummer in geoide.service.app)
+- crsJdbc/properties.url (jdbc url naar de database, default "jdbc:sqlserver://{servernaam}:1433;databasName={dbnaam})
+- crsJdbc/properties.username (gebruikersnaam voor de database)
+- crsJdbc/properties.password (password voor de database)
 
 Geoide-crs wordt geïnstalleerd als Windows service. Hiervoor zijn scripts meegeleverd.
 
