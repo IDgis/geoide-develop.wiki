@@ -1,4 +1,4 @@
-## De installatieset van Geoide CRS bestaat uit de volgende onderdelen:
+### De installatieset van Geoide CRS bestaat uit de volgende onderdelen:
 
 - ``crs-geoide-[versie]-distribution-crs.zip``: distributie van de geoide viewer
 
@@ -10,8 +10,7 @@
   - ``crs``: map met viewer configuratie bestanden
 
 
-Installatie JRE
-===============
+### Installatie JRE
 
 Geoide CRS vereist een installatie van de 64 bits Java JRE 1.8 of hoger. Deze dient geïnstalleerd te worden conform de instructies van Oracle.
 
@@ -26,16 +25,14 @@ Java HotSpot(TM) 64-Bit Server VM (build 25.31-b07, mixed mode)
 
 Hier behoort tenminste Java versie 1.8 te worden teruggemeld.
 
-Installatiestappen Geoide-CRS
-=============================
-
+### Uitpakken installatieset
 Onderstaande stappen hebben betrekking op het installeren van de productieomgeving. 
 
 1. Maak de map geoide-crs op een schijf op de server
 1. Plaats de map crs-geoide-[versie] uit de zip file crs-geoide-[versie]-distribution-crs.zip in de map geoide-crs 
 1. Plaats eveneens de conf directory in de map geoide-crs. 
 
-Configuratie:
+### Configuratie
 
 De viewer wordt geconfigureerd door middel van het ``crs-geoide.conf`` bestanden in de ``conf``-map. 
 Wijzig de volgende settings in de configuratie file:
@@ -62,12 +59,13 @@ Onderstaande poortnummers moeten alleen aangepast worden als deze poortnummers a
 
 - ``crs/services/port`` (de http poort waarop de kaartservice (WMS/WFS) draait, default 8080 en gelijk aan poort nummer in geoide.service.app)
 
+### Installeren service
 Geoide-crs wordt geïnstalleerd als Windows service. Hiervoor zijn scripts meegeleverd.
 
 De Windows-service behorende bij de viewerapplicatie wordt beheerd middels een batch-file (crs-geoide.bat).
 Voor het installeren en starten van de viewerapplicatie:
 - Open een cmd window met administrator rechten
-- navigeer naar de bin map van de applicatie software (../crs-geoide/crs-geoide-[versie]/bin)
+- navigeer naar de bin map van de applicatie software (../crs-geoide-[versie]/bin)
 - installeer de service met het commando ``crs-geoide install``
 - start de service met het commando ``crs-geoide start``
 
@@ -79,8 +77,8 @@ Het starten van de service kan ook via de windows service manager. De service wo
 De naam van de batchfile is de naam van de te registreren service (crs-geoide). Het is mogelijk om meerdere services op eenzelfde machine te registreren, volg hiervoor onderstaande stappen:
 
 Installeren van een service met de naam crs-geoide-test:
-- Installeer de viewer sofware en configuratie in een map crs-geoide-test 
-- wijzig de configuratie in crs-geoide-test/con/crs-geoide.conf. Let er met name op dat de gebruikte poortnummers niet gelijk mogen zijn.  
+- Installeer de viewer sofware en configuratie in een map geoide-crs-test 
+- wijzig de configuratie in geoide-crs-test/conf/crs-geoide.conf. Let er met name op dat de gebruikte poortnummers niet gelijk mogen zijn.  
 - Verander de naam van de file crs-geoide-[versie]/bin/crs-geoide.bat naar crs-geoide-[versie]/bin/crs-geoide-test.bat
 - Verander de naam van de file crs-geoide-[versie]/etc/crs-geoide.conf naar crs-geoide-[versie]/etc/crs-geoide-test.conf
 - Installeer en start de service zoals hiervoor beschreven met dit verschil dat i.p.v. crs-geoide.bat het bestand crs-geoide-test.bat moet worden gebruikt.
@@ -107,5 +105,5 @@ Instructies voor het installeren van een nieuwe versie:
 
 1. Stop de windows service en verwijder deze: ``crs-geoide stop`` en ``crs-geoide remove`` .
 2. Vervang de onderdelen die bijgewerkt moeten worden door gebruik te maken van bovenstaande installatieinstructies.
-3. Registreer en start de services opnieuw.
+3. Installeer en start de services opnieuw.
 
