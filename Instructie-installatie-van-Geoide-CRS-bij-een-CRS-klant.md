@@ -45,8 +45,6 @@ De te gebruiken DB connectie parameters zijn op te vragen bij Meulenkamp Automat
 
 - ``crsJdbc/properties.url`` (jdbc url naar de database, default "jdbc:sqlserver://{servernaam}:1433;databasName={dbnaam})
 
-_**Wat zijn de DB namen bij de verschillende CRS klanten?**_
-
 - ``crsJdbc/properties.username`` (gebruikersnaam voor de database)
 
 - ``crsJdbc/properties.password`` (password voor de database)
