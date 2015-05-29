@@ -39,21 +39,21 @@ Configuratie:
 De viewer wordt geconfigureerd door middel van het ``crs-geoide.conf`` bestanden in de ``conf``-map. 
 Wijzig, waar nodig, de volgende settings in de configuratie file:
 
-- http.port (de http poort waarop de viewer draait, default 9000)
+- ``http.port`` (de http poort waarop de viewer draait, default 9000)
 
-- geoide.map.configpath (het pad op de server naar de kaart configuratie, eindigt met /crs-geoide/conf/crs)
+- ``geoide.map.configpath ``(het pad op de server naar de kaart configuratie, eindigt met /crs-geoide/conf/crs)
 
-- geoide.services.print.templatepath (het pad op de server naar de print templates, eindigt met /crs-geoide/conf/templates)
+- ``geoide.services.print.templatepath`` (het pad op de server naar de print templates, eindigt met /crs-geoide/conf/templates)
 
-- geoide.service.app (de url naar de kaartservice (WMS WFS), default "localhost:8080/crs-deegree-webservices"
+- ``geoide.service.app`` (de url naar de kaartservice (WMS WFS), default "localhost:8080/crs-deegree-webservices"
 
-- crs/services/port (de http poort waarop de kaartservice (WMS/WFS) draait, default 8080 en gelijk aan poort nummer in geoide.service.app)
+- ``crs/services/port`` (de http poort waarop de kaartservice (WMS/WFS) draait, default 8080 en gelijk aan poort nummer in geoide.service.app)
 
-- crsJdbc/properties.url (jdbc url naar de database, default "jdbc:sqlserver://{servernaam}:1433;databasName={dbnaam})
+- ``crsJdbc/properties.url`` (jdbc url naar de database, default "jdbc:sqlserver://{servernaam}:1433;databasName={dbnaam})
 
-- crsJdbc/properties.username (gebruikersnaam voor de database)
+- ``crsJdbc/properties.username`` (gebruikersnaam voor de database)
 
-- crsJdbc/properties.password (password voor de database)
+- ``crsJdbc/properties.password`` (password voor de database)
 
 Geoide-crs wordt geïnstalleerd als Windows service. Hiervoor zijn scripts meegeleverd.
 
@@ -85,6 +85,7 @@ _http://localhost:9000/geoide/test/afdelingen_
 
 Wijziging in de registry voor de juiste browser in CRS
 =========================================================
+Deze stappen moeten worden uitgevoerd op de machine waarop de CRS applicatie draait.
 
 1. Log in als system administrator
 2. run de file mapbrowser_64.reg voor een 64 bits of mapbrowser_32.reg voor en 32 bits machine uit de installatie set door erop dubbel te klikken
