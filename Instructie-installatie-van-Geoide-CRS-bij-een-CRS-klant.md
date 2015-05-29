@@ -81,8 +81,6 @@ Installeren van een service met de naam crs-geoide-test:
 - Verander de naam van de file crs-geoide-[versie]/etc/crs-geoide.conf naar crs-geoide-[versie]/etc/crs-geoide-test.conf
 - Installeer en start de service zoals hiervoor beschreven met dit verschil dat i.p.v. crs-geoide.bat het bestand crs-geoide-test.bat moet worden gebruikt.
 
-_**Moet de appName in conf/crs-geoide ook gewijzigd worden?**_
-
 ***
 
 De viewerinstallatie kan worden getest door de volgende URL te openen in een browser venster: http://localhost:[poort]/geoide/test/[kaartnaam], waarbij het poortnummer overeenkomt met de http.port uit de configuratie.
