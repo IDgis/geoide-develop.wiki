@@ -5,9 +5,9 @@
 - ``mapbrowser_64.reg`` / ``mapbrowser_32.reg``
 
 - **conf directory met:**
-  - ``templates``: directory met print template files
+  - ``templates``: map met print template files
   - ``geoide-crs.conf``: configuratie bestand met omgevingsinstellingen
-  - map crs met kaart configuratie bestanden
+  - ``crs``: map met viewer configuratie bestanden
 
 
 Installatie JRE
