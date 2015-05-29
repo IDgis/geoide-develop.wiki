@@ -87,6 +87,8 @@ De viewerinstallatie kan worden getest door de volgende URL te openen in een bro
 
 bijv. _http://localhost:9000/geoide/test/afdelingen_
 
+Geef de url naar de viewer, zijnde _http://localhost:9000/geoide_, door aan Meulenkamp Automatisering.
+
 Wijziging in de registry voor de juiste browser in CRS
 =========================================================
 Deze stappen moeten worden uitgevoerd op de machine waarop de CRS applicatie draait.
