@@ -72,6 +72,7 @@ Voor het installeren en starten van de viewerapplicatie:
 Het starten van de service kan ook via de windows service manager. De service wordt bij het opstarten van de machine automatisch gestart.
 
 ***
+### Installatie aparte testomgeving
 
 **Let wel:**
 De naam van de batchfile is de naam van de te registreren service (crs-geoide). Het is mogelijk om meerdere services op eenzelfde machine te registreren, volg hiervoor onderstaande stappen:
@@ -84,10 +85,12 @@ Installeren van een service met de naam crs-geoide-test:
 - Installeer en start de service zoals hiervoor beschreven met dit verschil dat i.p.v. crs-geoide.bat het bestand crs-geoide-test.bat moet worden gebruikt.
 
 ***
-
+### Testen van de installatie
 De viewerinstallatie kan worden getest door de volgende URL te openen in een browser venster: http://localhost:[poort]/geoide/test/[kaartnaam], waarbij het poortnummer overeenkomt met de http.port uit de configuratie.
 
 bijv. _http://localhost:9000/geoide/test/afdelingen_
+
+### Viewer url doorgeven aan CRS
 
 Geef de url naar de viewer, zijnde _http://localhost:[port]/geoide_, door aan Meulenkamp Automatisering.
 
