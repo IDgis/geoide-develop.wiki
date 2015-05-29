@@ -38,26 +38,38 @@ Configuratie:
 
 De viewer wordt geconfigureerd door middel van het ``crs-geoide.conf`` bestanden in de ``conf``-map. 
 Wijzig, waar nodig, de volgende settings in de configuratie file:
+
 - http.port (de http poort waarop de viewer draait, default 9000)
+
 - geoide.map.configpath (het pad op de server naar de kaart configuratie, eindigt met /crs-geoide/conf/crs)
+
 - geoide.services.print.templatepath (het pad op de server naar de print templates, eindigt met /crs-geoide/conf/templates)
+
 - geoide.service.app (de url naar de kaartservice (WMS WFS), default "localhost:8080/crs-deegree-webservices"
+
 - crs/services/port (de http poort waarop de kaartservice (WMS/WFS) draait, default 8080 en gelijk aan poort nummer in geoide.service.app)
+
 - crsJdbc/properties.url (jdbc url naar de database, default "jdbc:sqlserver://{servernaam}:1433;databasName={dbnaam})
+
 - crsJdbc/properties.username (gebruikersnaam voor de database)
+
 - crsJdbc/properties.password (password voor de database)
 
 Geoide-crs wordt geïnstalleerd als Windows service. Hiervoor zijn scripts meegeleverd.
 
 De Windows-service behorende bij de viewerapplicatie wordt beheerd middels een batch-file in de ``bin``-directory van de viewerdistributie. 
 
-De service voor een instantie wordt geregistreerd en gederegistreerd door middel van respectievelijk de commando's:
-``crs-geoide install`` of ``ca-geoide install``  en ``crs-geoide remove`` of ``ca-geoide remove``. Voer deze commando's uit in een terminal met administrator-rechten.
+Voor het installeren van de viewerapplicatie:
 
-Het starten van de service kan via de windows service manager, of door het commando ``crs-geoide start`` of ``ca-geoide start`` uit te voeren. Ook worden de services bij het opstarten van de machine automatisch gestart.
+- Open een cmd window met administrator rechten
+- navigeer naar de bin map van de applicatie software (../crs-geoide/crs-geoide-[versie]/bin)
+- installeer de service met het commando ``crs-geoide install``
+- start de service met het commando ``ca-geoide start``
+
+Het starten van de service kan ook via de windows service manager. De service wordt bij het opstarten van de machine automatisch gestart.
 
 **Let wel:**
-De naam van de batchfile is ook de naam van de te registreren service. Om meerdere services op eenzelfde machine te kunnen registreren (bijvoorbeeld tbv meerdere landschappen en/of voor test, acceptatie en productie versies) dient de bat file in de bin map te worden gerenamed evenals het conf bestand in de etc map. De namen van deze bestanden dienen overeen komen.
+De naam van de batchfile is ook de naam van de te registreren service (crs-geoide). Het is mogelijk om meerdere services op eenzelfde machine te registreren (bijvoorbeeld een service crs-geoide-test). De namen van deze bestanden dienen overeen komen.
 
 De installatie kan worden getest door de volgende URL te openen in de browser: http://localhost:[poort]/geoide/test/[kaartnaam], waarbij het poortnummer het poortnummer is dat is opgenomen in de serviceconfiguratie (standaard 9000).
 
