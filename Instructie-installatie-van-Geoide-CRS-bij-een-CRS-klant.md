@@ -13,7 +13,7 @@
 Installatie JRE
 ===============
 
-Geoide CRS vereist een installatie van de Java JRE 1.8 of hoger. Deze dient geïnstalleerd te worden conform de instructies van Oracle.
+Geoide CRS vereist een installatie van de 64 bits Java JRE 1.8 of hoger. Deze dient geïnstalleerd te worden conform de instructies van Oracle.
 
 Na installatie kan in een commandprompt / opdrachtprompt worden nagegaan dat de juiste versie is geïnstalleerd:
 
