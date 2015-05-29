@@ -31,8 +31,8 @@ Installatiestappen Geoide-CRS
 
 Onderstaande stappen hebben betrekking op het installeren van de productieomgeving. 
 1. Maak de map geoide-crs op een schijf op de server
-2. Plaats de map crs-geoide-[versie] uit de zip file crs-geoide-[versie]-distribution-crs.zip in de map geoide-crs 
-3. Plaats eveneens de conf directory in de map geoide-crs. 
+1. Plaats de map crs-geoide-[versie] uit de zip file crs-geoide-[versie]-distribution-crs.zip in de map geoide-crs 
+1. Plaats eveneens de conf directory in de map geoide-crs. 
 
 Configuratie:
 
