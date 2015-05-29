@@ -89,15 +89,14 @@ bijv. _http://localhost:9000/geoide/test/afdelingen_
 
 Geef de url naar de viewer, zijnde _http://localhost:[port]/geoide_, door aan Meulenkamp Automatisering.
 
-Wijziging in de registry voor de juiste browser in CRS
-=========================================================
+### Wijziging in de registry voor de juiste browser in CRS
+
 Deze stappen moeten worden uitgevoerd op de machine waarop de CRS applicatie draait.
 
 1. Log in als system administrator
 2. run de file mapbrowser_64.reg voor een 64 bits of mapbrowser_32.reg voor en 32 bits machine uit de installatie set door erop dubbel te klikken
 
-Updateinstructies
-=================
+### Updateinstructies
 
 Instructies voor het installeren van een nieuwe versie:
 
