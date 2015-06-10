@@ -90,6 +90,8 @@ De viewerinstallatie kan worden getest door de volgende URL te openen in een bro
 
 bijv. _http://localhost:9000/geoide/test/afdelingen_
 
+Bij eventuele problemen kan de oorzaak waarschijnlijk worden gevonden in de log bestanden in de map crs-geoide-[versie]/logs
+
 ### Viewer url doorgeven aan CRS
 
 Geef de url naar de viewer, zijnde _http://localhost:[port]/geoide_, door aan Meulenkamp Automatisering.
