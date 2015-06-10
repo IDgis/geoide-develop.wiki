@@ -71,6 +71,10 @@ Voor het installeren en starten van de viewerapplicatie:
 
 Het starten van de service kan ook via de windows service manager. De service wordt bij het opstarten van de machine automatisch gestart.
 
+### Netwerkinstellingen
+De poorten ``http.port`` en ``crs/services/port`` moeten toegankelijk zijn vanaf de (terminal) server waarop de CRS2 desktop applicatie draait. Pas hiervoor zo nodig de netwerkomgeving aan. 
+Verder moet de geoide-crs applicatie c.q. de server waarop geoide-crs draait, toegang tot het Internet hebben.
+
 ***
 ### Installatie aparte testomgeving
 
@@ -86,7 +90,7 @@ Installeren van een service met de naam crs-geoide-test:
 
 ***
 ### Testen van de installatie
-De viewerinstallatie kan worden getest door de volgende URL te openen in een browser venster: http://localhost:[poort]/geoide/test/[kaartnaam], waarbij het poortnummer overeenkomt met de http.port uit de configuratie.
+De viewerinstallatie kan lokaal worden getest door de volgende URL te openen in een browser venster: http://localhost:[poort]/geoide/test/[kaartnaam], waarbij het poortnummer overeenkomt met de http.port uit de configuratie.
 
 bijv. _http://localhost:9000/geoide/test/afdelingen_
 
