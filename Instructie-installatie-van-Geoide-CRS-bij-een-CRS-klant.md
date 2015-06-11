@@ -83,7 +83,7 @@ De naam van de batchfile is de naam van de te registreren service (crs-geoide). 
 
 Installeren van een service met de naam crs-geoide-test:
 - Installeer de viewer sofware en configuratie in een map geoide-crs-test 
-- wijzig de configuratie in geoide-crs-test/conf/crs-geoide.conf. Let er met name op dat de gebruikte poortnummers niet gelijk mogen zijn.  
+- wijzig de configuratie in geoide-crs-test/conf/crs-geoide.conf. Let er met name op dat de gebruikte poortnummers niet hetzelfde mogen zijn als die van de productieomgeving.
 - Verander de naam van de file crs-geoide-[versie]/bin/crs-geoide.bat naar crs-geoide-[versie]/bin/crs-geoide-test.bat
 - Verander de naam van de file crs-geoide-[versie]/etc/crs-geoide.conf naar crs-geoide-[versie]/etc/crs-geoide-test.conf
 - Installeer en start de service zoals hiervoor beschreven met dit verschil dat i.p.v. crs-geoide.bat het bestand crs-geoide-test.bat moet worden gebruikt.
