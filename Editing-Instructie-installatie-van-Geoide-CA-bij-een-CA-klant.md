@@ -1,6 +1,6 @@
 ### De installatieset van Geoide CA bestaat uit de volgende onderdelen:
 
-- ``ca-geoide-[versie]-distribution-ca.zip``: distributie van de geoide viewer
+- ``crs-geoide-[versie]-distribution-ca.zip``: distributie van de geoide viewer
 
 - ``mapbrowser_64.reg`` / ``mapbrowser_32.reg``
 
@@ -29,7 +29,7 @@ Hier behoort tenminste Java versie 1.8 te worden teruggemeld.
 Onderstaande stappen hebben betrekking op het installeren van de productieomgeving. 
 
 1. Maak de map geoide-ca op een schijf op de server
-1. Plaats de map ca-geoide-[versie] uit de zip file ca-geoide-[versie]-distribution-ca.zip in de map geoide-ca 
+1. Plaats de map crs-geoide-[versie] uit de zip file crs-geoide-[versie]-distribution-ca.zip in de map geoide-ca 
 1. Plaats eveneens de conf directory in de map geoide-ca. 
 
 ### Configuratie
@@ -45,11 +45,11 @@ Wijzig de volgende settings in de configuratie file:
 
 De te gebruiken DB connectie parameters zijn op te vragen bij Meulenkamp Automatisering
 
-- ``caJdbc/properties.url`` (jdbc url naar de database, default "jdbc:sqlserver://{servernaam}:1433;databasName={dbnaam})
+- ``crsJdbc/properties.url`` (jdbc url naar de database, default "jdbc:sqlserver://{servernaam}:1433;databasName={dbnaam})
 
-- ``caJdbc/properties.username`` (gebruikersnaam voor de database)
+- ``crsJdbc/properties.username`` (gebruikersnaam voor de database)
 
-- ``caJdbc/properties.password`` (password voor de database)
+- ``crsJdbc/properties.password`` (password voor de database)
 
 Onderstaande poortnummers moeten alleen aangepast worden als deze poortnummers al in gebruik zijn, bijvoorbeeld als op de server zowel een productie- als testomgeving van de applicatie draait.
 
@@ -65,7 +65,7 @@ Geoide-ca wordt geïnstalleerd als Windows service. Hiervoor zijn scripts meegel
 De Windows-service behorende bij de viewerapplicatie wordt beheerd middels een batch-file (ca-geoide.bat).
 Voor het installeren en starten van de viewerapplicatie:
 - Open een cmd window met administrator rechten
-- navigeer naar de bin map van de applicatie software (../ca-geoide-[versie]/bin)
+- navigeer naar de bin map van de applicatie software (../crs-geoide-[versie]/bin)
 - installeer de service met het commando ``ca-geoide install``
 - start de service met het commando ``ca-geoide start``
 
@@ -84,8 +84,8 @@ De naam van de batchfile is de naam van de te registreren service (ca-geoide). H
 Installeren van een service met de naam ca-geoide-test:
 - Installeer de viewer sofware en configuratie in een map geoide-ca-test 
 - wijzig de configuratie in geoide-ca-test/conf/ca-geoide.conf. Let er met name op dat de gebruikte poortnummers niet hetzelfde mogen zijn als die van de productieomgeving.
-- Verander de naam van de file ca-geoide-[versie]/bin/ca-geoide.bat naar ca-geoide-[versie]/bin/ca-geoide-test.bat
-- Verander de naam van de file ca-geoide-[versie]/etc/ca-geoide.conf naar ca-geoide-[versie]/etc/ca-geoide-test.conf
+- Verander de naam van de file crs-geoide-[versie]/bin/ca-geoide.bat naar ca-geoide-[versie]/bin/ca-geoide-test.bat
+- Verander de naam van de file crs-geoide-[versie]/etc/ca-geoide.conf naar ca-geoide-[versie]/etc/ca-geoide-test.conf
 - Installeer en start de service zoals hiervoor beschreven met dit verschil dat i.p.v. ca-geoide.bat het bestand ca-geoide-test.bat moet worden gebruikt.
 
 ***
@@ -96,7 +96,7 @@ bijv. _http://localhost:9000/geoide/test/afdelingen_
 
 Daarnaast is het aan te bevelen om te testen of de geoide-ca viewer toegankelijk is vanaf de terminal-server en/of werkstation waarop CA3 draait, door op dat systeem in te loggen en bovenstaande url in Internet Explorer in te voeren. Met dit verschil dat i.p.v. localhost de hostnaam van de server waarop de geoide-ca viewer draait wordt gebruikt.
 
-Bij eventuele problemen kan de oorzaak waarschijnlijk worden gevonden in de log bestanden in de map ca-geoide-[versie]/logs
+Bij eventuele problemen kan de oorzaak waarschijnlijk worden gevonden in de log bestanden in de map crs-geoide-[versie]/logs
 
 ### Viewer url doorgeven aan CA
 
@@ -116,3 +116,4 @@ Instructies voor het installeren van een nieuwe versie:
 1. Stop de windows service en verwijder deze: ``ca-geoide stop`` en ``ca-geoide remove`` .
 2. Vervang de onderdelen die bijgewerkt moeten worden door gebruik te maken van bovenstaande installatieinstructies.
 3. Installeer en start de services opnieuw.
+
