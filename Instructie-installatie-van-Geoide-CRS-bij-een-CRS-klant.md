@@ -75,6 +75,15 @@ Het starten van de service kan ook via de windows service manager. De service wo
 De poorten ``http.port`` en ``crs/services/port`` moeten toegankelijk zijn vanaf de (terminal) server en/of ieder werkstationwaarop de CRS2 desktop applicatie draait. Pas hiervoor zo nodig de netwerkomgeving aan. 
 Verder moet de geoide-crs applicatie c.q. de server waarop geoide-crs draait, toegang tot het Internet hebben.
 
+### Internet Explorer configureren
+
+Deze stappen moeten worden uitgevoerd op de machine waarop de CRS applicatie draait.
+
+1. Log in als system administrator
+2. Run de file mapbrowser_64.reg voor een 64 bits of mapbrowser_32.reg voor en 32 bits machine uit de installatie set door erop dubbel te klikken (dit regelt het gebruik van IA vanuit de browser-component in de CRS2-Foxpro applicatie)
+3. Voeg in IE de servernaam van de server waarop de CRS viewer draait, toe aan de lijst met vertrouwde websites
+4. Schakel in IE de optie "Intranetsites met de compatibiliteitsweergave weergeven" **uit**.
+
 ***
 ### Installatie aparte testomgeving
 
@@ -101,13 +110,6 @@ Bij eventuele problemen kan de oorzaak waarschijnlijk worden gevonden in de log 
 ### Viewer url doorgeven aan CRS
 
 Geef de url naar de viewer, zijnde _http://localhost:[port]/geoide_, door aan Meulenkamp Automatisering.
-
-### Wijziging in de registry voor de juiste browser in CRS
-
-Deze stappen moeten worden uitgevoerd op de machine waarop de CRS applicatie draait.
-
-1. Log in als system administrator
-2. run de file mapbrowser_64.reg voor een 64 bits of mapbrowser_32.reg voor en 32 bits machine uit de installatie set door erop dubbel te klikken
 
 ### Updateinstructies
 
