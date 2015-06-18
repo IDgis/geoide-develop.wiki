@@ -51,6 +51,8 @@ De te gebruiken DB connectie parameters zijn op te vragen bij Meulenkamp Automat
 
 - ``crsJdbc/properties.password`` (password voor de database)
 
+Opmerking: Er kan geen named-instance worden vermeld bij {servernaam}, in plaats daarvan gebruik de hostnaam als {servernaam} en het juiste poortnummer van de betreffende instance.
+
 Onderstaande poortnummers moeten alleen aangepast worden als deze poortnummers al in gebruik zijn, bijvoorbeeld als op de server zowel een productie- als testomgeving van de applicatie draait.
 
 - ``http.port`` (de http poort waarop de viewer draait, default 9000)
