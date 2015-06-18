@@ -90,7 +90,7 @@ Installeren van een service met de naam crs-geoide-test:
 
 ***
 ### Testen van de installatie
-De viewerinstallatie kan lokaal worden getest door de volgende URL te openen in een browser venster: http://localhost:[poort]/geoide/test/[kaartnaam], waarbij het poortnummer overeenkomt met de http.port uit de configuratie.
+De viewerinstallatie kan lokaal worden getest door de volgende URL te openen in een Internet Explorer venster: http://localhost:[poort]/geoide/test/[kaartnaam], waarbij het poortnummer overeenkomt met de http.port uit de configuratie.
 
 bijv. _http://localhost:9000/geoide/test/afdelingen_
 
