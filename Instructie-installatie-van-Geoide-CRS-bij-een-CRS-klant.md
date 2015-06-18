@@ -80,7 +80,7 @@ Verder moet de geoide-crs applicatie c.q. de server waarop geoide-crs draait, to
 Deze stappen moeten worden uitgevoerd op de machine waarop de CRS applicatie draait.
 
 1. Log in als system administrator
-2. Run de file mapbrowser_64.reg voor een 64 bits of mapbrowser_32.reg voor en 32 bits machine uit de installatie set door erop dubbel te klikken (dit regelt het gebruik van IA vanuit de browser-component in de CRS2-Foxpro applicatie)
+2. Run de file mapbrowser_64.reg voor een 64 bits of mapbrowser_32.reg voor en 32 bits machine uit de installatie set door erop dubbel te klikken (dit regelt het gebruik van IE vanuit de browser-component in de CRS2-Foxpro applicatie)
 3. Voeg in IE de servernaam van de server waarop de CRS viewer draait, toe aan de lijst met vertrouwde websites
 4. Schakel in IE de optie "Intranetsites met de compatibiliteitsweergave weergeven" **uit**.
 
