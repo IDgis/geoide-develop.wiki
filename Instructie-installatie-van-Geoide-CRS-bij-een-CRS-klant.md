@@ -75,7 +75,9 @@ Het starten van de service kan ook via de windows service manager. De service wo
 
 ### Netwerkinstellingen
 De poorten ``http.port`` en ``crs/services/port`` moeten toegankelijk zijn vanaf de (terminal) server en/of ieder werkstationwaarop de CRS2 desktop applicatie draait. Pas hiervoor zo nodig de netwerkomgeving aan. 
-Verder moet de geoide-crs applicatie c.q. de server waarop geoide-crs draait, toegang tot het Internet hebben.
+Verder moeten zowel de terminal/citrix server als de server waarop geoide-crs draait, toegang tot het Internet hebben, in ieder geval tot *.nationaalgeoregister.nl.
+
+![Geoide-CRS-netwerkkoppelingen](http://support.idgis.eu/CRS2/Geoide-CRS-netwerkkoppelingen.svg)
 
 ### Internet Explorer configureren
 
