@@ -12,7 +12,8 @@ crs-geoide-kroon	9040	   2560	    2561        8085		KROON
 
 crs-geoide-zeeland	9050	   2562     2563	8086		ZEELAND
 
+crs-geoide-test	        9001	   2568     2569	8090	        ZEELAND
 
 ca-geoide-verhagen	9080	   2564     2565	8088		VERHAGEN
 
-ca-geoide-overwater     9090            8089            OVERWATER
+ca-geoide-overwater     9090       2566     2567     8089            OVERWATER
