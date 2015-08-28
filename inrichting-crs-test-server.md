@@ -1,4 +1,4 @@
-**app 		 	httppoort 	servicepoort	dbnaam**
+**app 		 	httppoort playAkkaservicepoort	dbnaam**
 
 crs-geoide-limburg	9000		8081		LIMBURG
 
