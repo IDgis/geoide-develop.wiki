@@ -65,6 +65,8 @@ Onderstaande poortnummers moeten alleen aangepast worden als deze poortnummers a
 
 - ``akka.remote.netty.tcp.port`` = (de tcp poort waarop de akka service draait, default 2553)
 
+- Eventueel kan de log level worden aangepast met property ``geoide.service.akka.loglevel`` 
+
 Na correctie van eventuele fouten in de configuratie kan worden volstaan met het herstarten van de Windows service (zie hierna).
 
 ### Installeren service
