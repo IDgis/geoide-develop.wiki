@@ -17,3 +17,5 @@ crs-geoide-test	        9001	   2568     2569	8090	        ZEELAND
 ca-geoide-verhagen	9080	   2564     2565	8088		VERHAGEN
 
 ca-geoide-overwater     9090       2566     2567     8089            OVERWATER
+
+crs-geoide-frygea       9002       2570     2571     8091      FRYGEA
