@@ -5,8 +5,8 @@
 - ``mapbrowser_64.reg`` / ``mapbrowser_32.reg``
 
 - **conf directory met:**
-  - ``templates``: map met print template files
-  - ``geoide-crs.conf``: configuratie bestand met omgevingsinstellingen
+  - ``templates``: map met print template files en logo.png
+  - ``crs-geoide.conf``: configuratie bestand met omgevingsinstellingen
   - ``crs``: map met viewer configuratie bestanden
 
 
@@ -37,11 +37,9 @@ Onderstaande stappen hebben betrekking op het installeren van de productieomgevi
 De viewer wordt geconfigureerd door middel van het ``crs-geoide.conf`` bestanden in de ``conf``-map. 
 Wijzig de volgende settings in de configuratie file:
 
-- ``geoide.service.app`` De hostnaam en poort naar de kaartservice (WMS WFS), default "localhost:8080/crs-deegree-webservices". De verwijzing naar localhost moet altijd worden aangepast naar de hostnaam van de server waarop geoide-crs geïnstalleerd wordt. Het poortnummer hoeft alleen aangepast als dit nummer al in gebruik is.
+- ``crs.serviceEndpointBase`` De hostnaam en poort naar de kaartservice (WMS WFS), default "localhost:8080". De verwijzing naar localhost moet altijd worden aangepast naar de hostnaam van de server waarop geoide-crs geïnstalleerd wordt. Het poortnummer hoeft alleen aangepast als dit nummer al in gebruik is.
 
-- ``geoide.map.configpath `` Het pad op de server naar de kaart configuratie, eindigt met /conf/crs
-
-- ``geoide.services.print.templatepath`` Het pad op de server naar de print templates, eindigt met /conf/templates
+- ``geoide.service.components.print.templatepath`` Het pad op de server naar de print templates, eindigt met /conf/templates
 
 De te gebruiken DB connectie parameters zijn op te vragen bij Meulenkamp Automatisering
 
@@ -57,7 +55,11 @@ Onderstaande poortnummers moeten alleen aangepast worden als deze poortnummers a
 
 - ``http.port`` (de http poort waarop de viewer draait, default 9000)
 
-- ``crs/services/port`` (de http poort waarop de kaartservice (WMS/WFS) draait, default 8080 en gelijk aan poort nummer in geoide.service.app)
+- ``crs/services/port`` (de http poort waarop de kaartservice (WMS/WFS) draait, default 8080 en gelijk aan poort nummer in ``crs.serviceEndpointBase``)
+
+- ``geoide/service/akka/remote/netty/tcp/port`` (de tcp poort waarop de remote akka service draait, default 2552)
+
+- ``geoide/web/actors/serviceManager`` (de akka.tcp url waarop de serviceManager draait, default akka.tcp://service@127.0.0.1:2552/user/serviceManager poort nummer is gelijk aan ``geoide/service/akka/remote/netty/tcp/port``)
 
 Na correctie van eventuele fouten in de configuratie kan worden volstaan met het herstarten van de Windows service (zie hierna).
 
