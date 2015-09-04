@@ -37,9 +37,12 @@ Onderstaande stappen hebben betrekking op het installeren van de productieomgevi
 De viewer wordt geconfigureerd door middel van het ``crs-geoide.conf`` bestanden in de ``conf``-map. 
 Wijzig de volgende settings in de configuratie file:
 
-- ``crs.serviceEndpointBase`` De hostnaam en poort naar de kaartservice (WMS WFS), default "localhost:8080". De verwijzing naar localhost moet altijd worden aangepast naar de hostnaam van de server waarop geoide-crs geïnstalleerd wordt. Het poortnummer hoeft alleen aangepast als dit nummer al in gebruik is.
 
-- ``geoide.service.components.print.templatepath`` Het pad op de server naar de print templates, eindigt met /conf/templates
+- ``cgeoide.service.app`` De hostnaam, poort naar de kaartservice naam (WMS WFS), default "localhost:8080/crs-deegree-webservices". De verwijzing naar localhost moet altijd worden aangepast naar de hostnaam van de server waarop geoide-crs geïnstalleerd wordt. Het poortnummer hoeft alleen aangepast als dit nummer al in gebruik is.
+
+- ``geoide.services.print.templatepath`` Het pad op de server naar de print templates, eindigt met /conf/templates
+
+- ``geoide.map.configpath`` Het pad op de server naar de kaartconfiguratie, eindigt met /conf/crs
 
 De te gebruiken DB connectie parameters zijn op te vragen bij Meulenkamp Automatisering
 
