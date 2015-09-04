@@ -7,7 +7,6 @@
 - **conf directory met:**
   - ``templates``: map met print template files en logo.png
   - ``crs-geoide.conf``: configuratie bestand met omgevingsinstellingen
-  - ``crs``: map met viewer configuratie bestanden
 
 
 ### Installatie JRE
