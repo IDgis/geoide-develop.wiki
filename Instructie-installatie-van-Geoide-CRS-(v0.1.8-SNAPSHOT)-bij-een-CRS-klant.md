@@ -1,0 +1,132 @@
+### De installatieset van Geoide CRS bestaat uit de volgende onderdelen:
+
+- ``crs-geoide-[versie]-distribution-crs.zip``: distributie van de geoide viewer
+
+- ``mapbrowser_64.reg`` / ``mapbrowser_32.reg``
+
+- **conf directory met:**
+  - ``templates``: map met print template files en logo.png
+  - ``crs-geoide.conf``: configuratie bestand met omgevingsinstellingen
+  - ``crs``: map met viewer configuratie bestanden
+
+
+### Installatie JRE
+
+Geoide CRS vereist een installatie van de 64 bits Java JRE 1.8 of hoger. Deze dient geïnstalleerd te worden conform de instructies van Oracle.
+
+Na installatie kan in een commandprompt / opdrachtprompt worden nagegaan dat de juiste versie is geïnstalleerd:
+
+```
+C:\>java -version
+java version "1.8.0_31"
+Java(TM) SE Runtime Environment (build 1.8.0_31-b13)
+Java HotSpot(TM) 64-Bit Server VM (build 25.31-b07, mixed mode)
+```
+
+Hier behoort tenminste Java versie 1.8 te worden teruggemeld.
+
+### Uitpakken installatieset
+Onderstaande stappen hebben betrekking op het installeren van de productieomgeving. 
+
+1. Maak de map geoide-crs op een schijf op de server
+1. Plaats de map crs-geoide-[versie] uit de zip file crs-geoide-[versie]-distribution-crs.zip in de map geoide-crs 
+1. Plaats eveneens de conf directory in de map geoide-crs. 
+
+### Configuratie
+
+De viewer wordt geconfigureerd door middel van het ``crs-geoide.conf`` bestanden in de ``conf``-map. 
+Wijzig de volgende settings in de configuratie file:
+
+- ``crs.serviceEndpointBase`` De hostnaam en poort naar de kaartservice (WMS WFS), default "localhost:8080". De verwijzing naar localhost moet altijd worden aangepast naar de hostnaam van de server waarop geoide-crs geïnstalleerd wordt. Het poortnummer hoeft alleen aangepast als dit nummer al in gebruik is.
+
+- ``geoide.service.components.print.templatepath`` Het pad op de server naar de print templates, eindigt met /conf/templates
+
+De te gebruiken DB connectie parameters zijn op te vragen bij Meulenkamp Automatisering
+
+- ``crsJdbc/properties.url`` (jdbc url naar de database, default "jdbc:sqlserver://{servernaam}:1433;databasName={dbnaam})
+
+- ``crsJdbc/properties.username`` (gebruikersnaam voor de database)
+
+- ``crsJdbc/properties.password`` (password voor de database)
+
+Opmerking: Er kan geen named-instance worden vermeld bij {servernaam}, in plaats daarvan gebruik de hostnaam als {servernaam} en het juiste poortnummer van de betreffende instance.
+
+Onderstaande poortnummers moeten alleen aangepast worden als deze poortnummers al in gebruik zijn, bijvoorbeeld als op de server zowel een productie- als testomgeving van de applicatie draait.
+
+- ``http.port`` (de http poort waarop de viewer draait, default 9000)
+
+- ``crs/services/port`` (de http poort waarop de kaartservice (WMS/WFS) draait, default 8080 en gelijk aan poort nummer in ``crs.serviceEndpointBase``)
+
+- ``geoide/service/akka/remote/netty/tcp/port`` (de tcp poort waarop de remote akka geoide service draait, default 2552)
+
+- ``geoide/web/actors/serviceManager`` (de akka.tcp url waarop de serviceManager draait, default akka.tcp://service@127.0.0.1:2552/user/serviceManager poort nummer is gelijk aan ``geoide/service/akka/remote/netty/tcp/port``)
+
+- ``geoide/web/actors/remoteMethodServer `` (de akka.tcp url waarop de serviceManager draait, default akka.tcp://service@127.0.0.1:2554/user/remote-method-server poort nummer is gelijk aan ``geoide/service/akka/remote/netty/tcp/port``)
+
+- ``akka.remote.netty.tcp.port`` = (de tcp poort waarop de akka service draait, default 2553)
+
+- Eventueel kan de log level worden aangepast met property ``geoide.service.akka.loglevel`` 
+
+Na correctie van eventuele fouten in de configuratie kan worden volstaan met het herstarten van de Windows service (zie hierna).
+
+### Installeren service
+Geoide-crs wordt geïnstalleerd als Windows service. Hiervoor zijn scripts meegeleverd.
+
+De Windows-service behorende bij de viewerapplicatie wordt beheerd middels een batch-file (crs-geoide.bat).
+Voor het installeren en starten van de viewerapplicatie:
+- Open een cmd window met administrator rechten
+- navigeer naar de bin map van de applicatie software (../crs-geoide-[versie]/bin)
+- installeer de service met het commando ``crs-geoide install``
+- start de service met het commando ``crs-geoide start``
+
+Het starten van de service kan ook via de windows service manager. De service wordt bij het opstarten van de machine automatisch gestart.
+
+### Netwerkinstellingen
+De poorten ``http.port`` en ``crs/services/port`` moeten toegankelijk zijn vanaf de (terminal) server en/of ieder werkstationwaarop de CRS2 desktop applicatie draait. Pas hiervoor zo nodig de netwerkomgeving aan. 
+Verder moeten zowel de terminal/citrix server als de server waarop geoide-crs draait, toegang tot het Internet hebben, in ieder geval tot *.nationaalgeoregister.nl.
+
+![Geoide-CRS-netwerkkoppelingen](http://support.idgis.eu/CRS2/Geoide-CRS-netwerkkoppelingen.svg)
+
+### Internet Explorer configureren
+
+Deze stappen moeten worden uitgevoerd op de machine waarop de CRS applicatie draait.
+
+1. Log in als system administrator
+2. Run de file mapbrowser_64.reg voor een 64 bits of mapbrowser_32.reg voor en 32 bits machine uit de installatie set door erop dubbel te klikken (dit regelt het gebruik van IE vanuit de browser-component in de CRS2-Foxpro applicatie)
+3. Voeg in IE de servernaam van de server waarop de CRS viewer draait, toe aan de lijst met vertrouwde websites
+4. Schakel in IE de optie "Intranetsites met de compatibiliteitsweergave weergeven" **uit**.
+
+***
+### Installatie aparte testomgeving
+
+**Let wel:**
+De naam van de batchfile is de naam van de te registreren service (crs-geoide). Het is mogelijk om meerdere services op eenzelfde machine te registreren, volg hiervoor onderstaande stappen:
+
+Installeren van een service met de naam crs-geoide-test:
+- Installeer de viewer sofware en configuratie in een map geoide-crs-test 
+- wijzig de configuratie in geoide-crs-test/conf/crs-geoide.conf. Let er met name op dat de gebruikte poortnummers niet hetzelfde mogen zijn als die van de productieomgeving.
+- Verander de naam van de file crs-geoide-[versie]/bin/crs-geoide.bat naar crs-geoide-[versie]/bin/crs-geoide-test.bat
+- Verander de naam van de file crs-geoide-[versie]/etc/crs-geoide.conf naar crs-geoide-[versie]/etc/crs-geoide-test.conf
+- Installeer en start de service zoals hiervoor beschreven met dit verschil dat i.p.v. crs-geoide.bat het bestand crs-geoide-test.bat moet worden gebruikt.
+
+***
+### Testen van de installatie
+De viewerinstallatie kan lokaal worden getest door de volgende URL te openen in een Internet Explorer venster: http://localhost:[poort]/geoide/test/[kaartnaam], waarbij het poortnummer overeenkomt met de http.port uit de configuratie.
+
+bijv. _http://localhost:9000/geoide/test/afdelingen_
+
+Daarnaast is het aan te bevelen om te testen of de geoide-crs viewer toegankelijk is vanaf de terminal-server en/of werkstation waarop CRS2 draait, door op dat systeem in te loggen en bovenstaande url in Internet Explorer in te voeren. Met dit verschil dat i.p.v. localhost de hostnaam van de server waarop de geoide-crs viewer draait wordt gebruikt.
+
+Bij eventuele problemen kan de oorzaak waarschijnlijk worden gevonden in de log bestanden in de map crs-geoide-[versie]/logs
+
+### Viewer url doorgeven aan CRS
+
+Geef de url naar de viewer, zijnde _http://localhost:[port]/geoide_, door aan Meulenkamp Automatisering.
+
+### Updateinstructies
+
+Instructies voor het installeren van een nieuwe versie:
+
+1. Stop de windows service en verwijder deze: ``crs-geoide stop`` en ``crs-geoide remove`` .
+2. Vervang de onderdelen die bijgewerkt moeten worden door gebruik te maken van bovenstaande installatieinstructies.
+3. Installeer en start de services opnieuw.
