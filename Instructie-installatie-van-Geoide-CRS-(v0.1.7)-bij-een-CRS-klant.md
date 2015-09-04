@@ -57,15 +57,7 @@ Onderstaande poortnummers moeten alleen aangepast worden als deze poortnummers a
 
 - ``crs/services/port`` (de http poort waarop de kaartservice (WMS/WFS) draait, default 8080 en gelijk aan poort nummer in ``crs.serviceEndpointBase``)
 
-- ``geoide/service/akka/remote/netty/tcp/port`` (de tcp poort waarop de remote akka geoide service draait, default 2552)
-
-- ``geoide/web/actors/serviceManager`` (de akka.tcp url waarop de serviceManager draait, default akka.tcp://service@127.0.0.1:2552/user/serviceManager poort nummer is gelijk aan ``geoide/service/akka/remote/netty/tcp/port``)
-
-- ``geoide/web/actors/remoteMethodServer `` (de akka.tcp url waarop de serviceManager draait, default akka.tcp://service@127.0.0.1:2554/user/remote-method-server poort nummer is gelijk aan ``geoide/service/akka/remote/netty/tcp/port``)
-
-- ``akka.remote.netty.tcp.port`` = (de tcp poort waarop de akka service draait, default 2553)
-
-- Eventueel kan de log level worden aangepast met property ``geoide.service.akka.loglevel`` 
+Vervang de file logo.png in de templates map met een klanspecifiek logo.
 
 Na correctie van eventuele fouten in de configuratie kan worden volstaan met het herstarten van de Windows service (zie hierna).
 
@@ -82,7 +74,7 @@ Voor het installeren en starten van de viewerapplicatie:
 Het starten van de service kan ook via de windows service manager. De service wordt bij het opstarten van de machine automatisch gestart.
 
 ### Netwerkinstellingen
-De poorten ``http.port`` en ``crs/services/port`` moeten toegankelijk zijn vanaf de (terminal) server en/of ieder werkstationwaarop de CRS2 desktop applicatie draait. Pas hiervoor zo nodig de netwerkomgeving aan. 
+De poorten ``http.port`` en ``crs/services/port`` moeten toegankelijk zijn vanaf de (terminal) server en/of ieder werkstation waarop de CRS2 desktop applicatie draait. Pas hiervoor zo nodig de netwerkomgeving aan. 
 Verder moeten zowel de terminal/citrix server als de server waarop geoide-crs draait, toegang tot het Internet hebben, in ieder geval tot *.nationaalgeoregister.nl.
 
 ![Geoide-CRS-netwerkkoppelingen](http://support.idgis.eu/CRS2/Geoide-CRS-netwerkkoppelingen.svg)
