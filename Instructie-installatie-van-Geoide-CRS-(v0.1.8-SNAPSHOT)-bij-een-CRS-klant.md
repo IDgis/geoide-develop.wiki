@@ -8,7 +8,6 @@
   - ``templates``: map met print template files en logo.png
   - ``crs-geoide.conf``: configuratie bestand met omgevingsinstellingen
 
-
 ### Installatie JRE
 
 Geoide CRS vereist een installatie van de 64 bits Java JRE 1.8 of hoger. Deze dient geïnstalleerd te worden conform de instructies van Oracle.
@@ -65,6 +64,8 @@ Onderstaande poortnummers moeten alleen aangepast worden als deze poortnummers a
 - ``akka.remote.netty.tcp.port`` = (de tcp poort waarop de akka service draait, default 2553)
 
 - Eventueel kan de log level worden aangepast met property ``geoide.service.akka.loglevel`` 
+
+Vervang de file logo.png in de templates map met een klanspecifiek logo.
 
 Na correctie van eventuele fouten in de configuratie kan worden volstaan met het herstarten van de Windows service (zie hierna).
 
