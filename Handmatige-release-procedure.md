@@ -49,13 +49,17 @@ _**Geoide-web:**_
 5 maak in SVN handmatig een tag aan
 
 _**geoide-web-service:**_
-1 update het versie nummer in alle pom files in het hoofd project(=crs)op de command line:
+
+
+1 update het versie nummer in alle pom files in het hoofd project(=geoide)op de command line:
 	mvn versions:set -DnewVersion=<versie nummer zonder SNAPSHOT>
 
-2 Test of geoide-web-service nog build dmv:
+2 update handmatig de geoide-commons-version in de pom.xml
+
+3 Test of geoide-web-service nog build dmv:
 	mvn clean install
 
-3 commit de wijzigingen naar svn
+4 commit de wijzigingen naar svn
 
 4 maak in SVN handmatig een tag aan
 
