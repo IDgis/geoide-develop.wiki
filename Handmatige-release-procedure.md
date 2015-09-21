@@ -19,7 +19,7 @@ Let erop dat bij alle maven commando's Eclipse gesloten is!
 
 6 tag de branch (lokaal), push de tag naar git 
 
-7 run achtereenvolgens:
+7 run achtereenvolgens in het project geoide-viewer:
 
 	activator clean
 
