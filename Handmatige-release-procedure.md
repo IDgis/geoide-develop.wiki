@@ -56,7 +56,7 @@ _**geoide-web-service:**_
 
 2 update handmatig de geoide-commons-version in de pom.xml
 
-3 Test of geoide-web-service nog build dmv:
+3 Test of geoide-web-service nog build dmv op het hoofd project:
 	mvn clean install
 
 4 commit de wijzigingen naar svn
