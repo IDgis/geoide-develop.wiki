@@ -61,7 +61,9 @@ _**geoide-web-service:**_
 
 4 commit de wijzigingen naar svn
 
-4 maak in SVN handmatig een tag aan
+5 maak in SVN handmatig een tag aan
+
+6 run mvn deploy om de release weg te schrijven naar nexus
 
 _**Crs-geoide:**_
 
