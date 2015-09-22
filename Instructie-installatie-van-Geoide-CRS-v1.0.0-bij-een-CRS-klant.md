@@ -32,7 +32,8 @@ Onderstaande stappen hebben betrekking op het installeren van de productieomgevi
 
 ### Configuratie
 
-De viewer wordt geconfigureerd door middel van het ``crs-geoide.conf`` bestanden in de ``conf``-map. 
+De viewer wordt geconfigureerd door middel van het ``crs-geoide.conf`` bestanden in de ``conf``-map.
+Voor het installeren van de testomgeving zie ook betreffende paragraaf verderop in deze instructie. 
 Wijzig de volgende settings in de configuratie file:
 
 - ``crs.serviceEndpointBase`` De hostnaam en poort naar de kaartservice (WMS WFS), default "localhost:8080". De verwijzing naar localhost moet altijd worden aangepast naar de hostnaam van de server waarop geoide-crs geïnstalleerd wordt. Het poortnummer hoeft alleen aangepast als dit nummer al in gebruik is.
@@ -104,7 +105,7 @@ De naam van de batchfile is de naam van de te registreren service (crs-geoide). 
 
 Installeren van een service met de naam crs-geoide-test:
 - Installeer de viewer sofware en configuratie in een map geoide-crs-test 
-- wijzig de configuratie in geoide-crs-test/conf/crs-geoide.conf. Let er met name op dat de gebruikte poortnummers niet hetzelfde mogen zijn als die van de productieomgeving.
+- wijzig de configuratie in geoide-crs-test/conf/crs-geoide.conf. Let er met name op dat de gebruikte poortnummers niet hetzelfde mogen zijn als die van de productieomgeving. Dus wijzig de default poortnummers 9000, 8080, 2552 en 2553 in niet in gebruik zijnde poortnummers.
 - Verander de naam van de file crs-geoide-[versie]/bin/crs-geoide.bat naar crs-geoide-[versie]/bin/crs-geoide-test.bat
 - Verander de naam van de file crs-geoide-[versie]/etc/crs-geoide.conf naar crs-geoide-[versie]/etc/crs-geoide-test.conf
 - Installeer en start de service zoals hiervoor beschreven met dit verschil dat i.p.v. crs-geoide.bat het bestand crs-geoide-test.bat moet worden gebruikt.
