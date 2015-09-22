@@ -65,7 +65,7 @@ Onderstaande poortnummers moeten alleen aangepast worden als deze poortnummers a
 
 - Eventueel kan de log level worden aangepast met property ``geoide.service.akka.loglevel`` 
 
-Vervang de file logo.png in de templates map met een klanspecifiek logo.
+Vervang zo nodig de file logo.png in de templates map met een klanspecifiek logo.
 
 Na correctie van eventuele fouten in de configuratie kan worden volstaan met het herstarten van de Windows service (zie hierna).
 
