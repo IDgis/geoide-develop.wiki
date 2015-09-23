@@ -125,6 +125,21 @@ _**Geoide-web:**_
 
 4 commit de wijzigingen naar svn
 
+_**geoide-web-service:**_
+
+
+1 update het versie nummer in alle pom files in het hoofd project(=geoide)op de command line:
+	mvn versions:set -DnewVersion=<versie nummer met SNAPSHOT>
+
+2 update handmatig de geoide-commons-version in de pom.xml
+
+3 Test of geoide-web-service nog build dmv op het hoofd project:
+	mvn clean install
+
+4 commit de wijzigingen naar svn (ook de pom van het hoofdproject!) 
+(deployment naar Nexus gebeurd automatisch)
+
+
 _**Crs-geoide:**_
 
 1 update het versie nummer in alle pom files in het hoofd project(=crs)op de command line:
