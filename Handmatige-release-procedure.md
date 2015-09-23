@@ -97,8 +97,11 @@ _**Geoide-commons (incl geoide-viewer):**_
 4 Schrijf de nieuwe snapshot versie van het geoide-commons project weg naar nexus in het hoofd project op de command line: mvn deploy	
 
 5 run achtereenvolgens:
+
 	activator clean
+
 	activator publishLocal (update de lokale ivy repository)
+
 	activator publishM2 (update de lokale maven repository)
 
 6 commit en push de branch naar git
