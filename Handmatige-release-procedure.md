@@ -59,11 +59,12 @@ _**geoide-web-service:**_
 3 Test of geoide-web-service nog build dmv op het hoofd project:
 	mvn clean install
 
-4 commit de wijzigingen naar svn
+4 commit de wijzigingen naar svn (ook de pom van het hoofdproject!) 
+(deployment naar Nexus gebeurd automatisch)
 
 5 maak in SVN handmatig een tag aan
 
-6 run mvn deploy om de release weg te schrijven naar nexus
+
 
 _**Crs-geoide:**_
 
