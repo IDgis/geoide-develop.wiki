@@ -151,7 +151,4 @@ _**Crs-geoide:**_
 	mvn clean install
 	controleer of de juiste versie van onderliggende projecten zijn opgenomen in de deliverable (zip)
 
-4 Schrijf het crs-geoide project weg naar nexus in het hoofd project op de command line:
-	mvn deploy	 	 	 
-
-5 commit de versie wijzigingen naar SVN
+4 commit de versie wijzigingen naar SVN (TC zal het project vervolgens automatisch gaan builden en wegschrijven naar Nexus)
