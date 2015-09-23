@@ -94,12 +94,12 @@ _**Geoide-commons (incl geoide-viewer):**_
 3 update (handmatig) de versie nummers van de geoide-commons modules in het geoide-viewer project
 	project/Common.scala
 
-4 run achtereenvolgens:
+4 Schrijf de nieuwe snapshot versie van het geoide-commons project weg naar nexus in het hoofd project op de command line: mvn deploy	
+
+5 run achtereenvolgens:
 	activator clean
 	activator publishLocal (update de lokale ivy repository)
 	activator publishM2 (update de lokale maven repository)
-
-5 Schrijf de nieuwe snapshot versie van het geoide-commons project weg naar nexus in het hoofd project op de command line: mvn deploy	
 
 6 commit en push de branch naar git
 
@@ -113,8 +113,11 @@ _**Geoide-web:**_
 	project/Common.scala
 
 3 run achtereenvolgens:
+	
 	activator clean
+
 	activator publishLocal (update de lokale ivy repository)
+
 	activator publishM2 (update de lokale maven repository)			
 
 4 commit de wijzigingen naar svn
