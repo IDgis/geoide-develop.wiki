@@ -60,7 +60,7 @@ Onderstaande poortnummers moeten alleen aangepast worden als deze poortnummers a
 
 - ``geoide/web/actors/serviceManager`` (de akka.tcp url waarop de serviceManager draait, default akka.tcp://service@127.0.0.1:2552/user/serviceManager poort nummer is gelijk aan ``geoide/service/akka/remote/netty/tcp/port``)
 
-- ``geoide/web/actors/remoteMethodServer `` (de akka.tcp url waarop de serviceManager draait, default akka.tcp://service@127.0.0.1:2554/user/remote-method-server poort nummer is gelijk aan ``geoide/service/akka/remote/netty/tcp/port``)
+- ``geoide/web/actors/remoteMethodServer `` (de akka.tcp url waarop de serviceManager draait, default akka.tcp://service@127.0.0.1:2552/user/remote-method-server poort nummer is gelijk aan ``geoide/service/akka/remote/netty/tcp/port``)
 
 - ``akka.remote.netty.tcp.port`` = (de tcp poort waarop de akka service draait, default 2553)
 
