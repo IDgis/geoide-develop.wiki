@@ -25,19 +25,27 @@ Hier behoort tenminste Java versie 1.8 te worden teruggemeld.
 ### Uitpakken installatieset
 Onderstaande stappen hebben betrekking op het installeren van de productieomgeving. 
 
-1. Maak de map geoide-crs op een schijf op de server
+1. Maak een map geoide-crs op een schijf op de server
 1. Pak crs-geoide-[versie]-distribution-crs.zip uit in deze map 
-1. Plaats eveneens de conf directory in de map geoide-crs. 
+1. Maak een map conf in de map geoide-crs
+1. Kopieer de file crs-geoide-default.conf uit de map geoide-crs/crs-geoide-[versie] naar de conf map
+1. hernoem de file crs-geoide-default.conf naar geoide-crs.conf
+1. Maak een map crs-config op een schijf op de server
+1. Pak crs-geoide-[versie]-crs-config.zip uit in deze map 
 
 ### Configuratie
 
-De viewer wordt geconfigureerd door middel van het ``crs-geoide.conf`` bestanden in de ``conf``-map.
+De geoide applicatie wordt geconfigureerd door middel van het ``geoide-crs.conf`` bestand in de ``conf``-map.
 Voor het installeren van de testomgeving zie ook betreffende paragraaf verderop in deze instructie. 
-Wijzig de volgende settings in de configuratie file:
+Wijzig de de settings in de configuratie file. Zie hiervoor onderstaande instructies en de commentaarregels in de config file.
 
 - ``crs.serviceEndpointBase`` De hostnaam en poort naar de kaartservice (WMS WFS), default "localhost:8080". De verwijzing naar localhost moet altijd worden aangepast naar de hostnaam van de server waarop geoide-crs geïnstalleerd wordt. Het poortnummer hoeft alleen aangepast als dit nummer al in gebruik is.
 
-- ``geoide.service.components.print.templatepath`` Het pad op de server naar de print templates, eindigt met /conf/templates
+- ``geoide.service.components.print.templatepath`` Het pad op de server naar de print templates, , default = C:/crs-conf/templates
+
+- ``geoide.service.components.mapProvider.configDir`` Het pad op de server naar de kaart configuratie, , default = C:/crs-conf/maps
+
+- ``deegree.service.workspace.roo`` Het pad op de server naar de service (WMS/WFS) configuratie, default = C:/crs-conf
 
 De te gebruiken DB connectie parameters zijn op te vragen bij Meulenkamp Automatisering
 
@@ -65,7 +73,7 @@ Onderstaande poortnummers moeten alleen aangepast worden als deze poortnummers a
 
 - Eventueel kan de log level worden aangepast met property ``geoide.service.akka.loglevel`` 
 
-Vervang zo nodig de file logo.png in de templates map met een klanspecifiek logo.
+Vervang zo nodig de file logo.png in de templates map met een klantspecifiek logo.
 
 Na correctie van eventuele fouten in de configuratie kan worden volstaan met het herstarten van de Windows service (zie hierna).
 
