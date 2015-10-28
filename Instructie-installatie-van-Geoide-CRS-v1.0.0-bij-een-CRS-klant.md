@@ -23,7 +23,7 @@ Java HotSpot(TM) 64-Bit Server VM (build 25.31-b07, mixed mode)
 Hier behoort tenminste Java versie 1.8 te worden teruggemeld.
 
 ### Uitpakken installatieset
-Onderstaande stappen hebben betrekking op het initieel installeren van de productieomgeving. Zie voor het installeren van een update onder het kopje ### Updateinstructies en voor het installeren van een testomgeving onder het kopje ### Installatie aparte testomgeving
+Onderstaande stappen hebben betrekking op het initieel installeren van de productieomgeving. Zie voor het installeren van een update onder het kopje **Updateinstructies** en voor het installeren van een testomgeving onder het kopje **Installatie aparte testomgeving**
 
 1. Maak een map geoide-crs op een schijf op de server
 1. Pak crs-geoide-[versie]-distribution-crs.zip uit in deze map 
