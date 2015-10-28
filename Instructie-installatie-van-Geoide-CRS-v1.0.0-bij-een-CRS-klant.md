@@ -33,7 +33,7 @@ Onderstaande stappen hebben betrekking op het initieel installeren van de produc
 1. Maak een map crs-config op een schijf op de server
 1. Pak crs-geoide-[versie]-crs-config.zip uit in deze map 
 
-### Applicatie Configuratie
+### Geoide Configuratie
 
 De geoide applicatie wordt geconfigureerd door middel van het ``geoide-crs.conf`` bestand in de ``geoide-crs/conf``-map.
 Wijzig de de settings in de configuratie file. Zie hiervoor onderstaande instructies en de commentaarregels in de config file.
