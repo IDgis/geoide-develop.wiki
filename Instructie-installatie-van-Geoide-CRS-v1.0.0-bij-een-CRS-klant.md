@@ -140,4 +140,4 @@ Instructies voor het installeren van een nieuwe versie:
 
 1. Stop de windows service en verwijder deze: ``crs-geoide stop`` en ``crs-geoide remove``.
 1. Vervang de map geoide-crs/crs-geoide-[versie] met de zip uit distributie 
-3. Installeer en start de services opnieuw. 
+3. Installeer en start de services opnieuw: ``crs-geoide install`` en ``crs-geoide start``.
