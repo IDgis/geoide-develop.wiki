@@ -33,7 +33,7 @@ Onderstaande stappen hebben betrekking op het initieel installeren van de produc
 1. Maak een map crs-config op een schijf op de server
 1. Pak crs-geoide-[versie]-crs-config.zip uit in deze map 
 
-### Configuratie
+### Applicatie Configuratie
 
 De geoide applicatie wordt geconfigureerd door middel van het ``geoide-crs.conf`` bestand in de ``geoide-crs/conf``-map.
 Wijzig de de settings in de configuratie file. Zie hiervoor onderstaande instructies en de commentaarregels in de config file.
@@ -75,6 +75,10 @@ Onderstaande poortnummers moeten alleen aangepast worden als deze poortnummers a
 Vervang zo nodig de file logo.png in de templates map met een klantspecifiek logo.
 
 Na correctie van eventuele fouten in de configuratie kan worden volstaan met het herstarten van de Windows service (zie hierna).
+
+### Configuratie van viewer en services
+In de map crs-config staan de configuratie bestanden voor viewer en de WMS/WFS services. Deze configuratie bestanden kunnen, indien nodig, aangepast worden (voor bijvoorbeeld extra kaartlagen in de kaartviewer of voor styling van de WMS lagen). De file crs-config/templates/logo.png dient vervangen te worden door een klantspecifiek logo.
+ 
 
 ### Installeren service
 crs-geoide wordt geïnstalleerd als Windows service. Hiervoor zijn scripts meegeleverd.
