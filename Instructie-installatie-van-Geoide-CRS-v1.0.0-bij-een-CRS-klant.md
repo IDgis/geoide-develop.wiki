@@ -27,9 +27,9 @@ Onderstaande stappen hebben betrekking op het installeren van de productieomgevi
 
 1. Maak een map geoide-crs op een schijf op de server
 1. Pak crs-geoide-[versie]-distribution-crs.zip uit in deze map 
-1. Maak een map conf in de map geoide-crs
+1. Maak een map geoide-crs/conf
 1. Kopieer de file crs-geoide-default.conf uit de map geoide-crs/crs-geoide-[versie] naar de conf map
-1. hernoem de file crs-geoide-default.conf naar geoide-crs.conf
+1. hernoem de file crs-geoide-default.conf naar crs-geoide.conf
 1. Maak een map crs-config op een schijf op de server
 1. Pak crs-geoide-[versie]-crs-config.zip uit in deze map 
 
