@@ -132,8 +132,12 @@ Geef de url naar de viewer, zijnde _http://localhost:[port]/geoide_, door aan Me
 
 ### Updateinstructies
 
+### De installatieset van Geoide CRS update bestaat uit de volgende onderdelen:
+
+- ``crs-geoide-[versie]-distribution-crs.zip``: distributie van de geoide viewer
+
 Instructies voor het installeren van een nieuwe versie:
 
-1. Stop de windows service en verwijder deze: ``crs-geoide stop`` en ``crs-geoide remove`` .
-2. Vervang de onderdelen die bijgewerkt moeten worden door gebruik te maken van bovenstaande installatieinstructies.
-3. Installeer en start de services opnieuw.
+1. Stop de windows service en verwijder deze: ``crs-geoide stop`` en ``crs-geoide remove``.
+1. Vervang de map geoide-crs/crs-geoide-[versie] met de zip uit distributie 
+3. Installeer en start de services opnieuw. 
