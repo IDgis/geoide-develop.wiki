@@ -2,11 +2,10 @@
 
 - ``crs-geoide-[versie]-distribution-crs.zip``: distributie van de geoide viewer
 
+- ``crs-geoide-[versie]-crs-config.zip``: zip file met default viewer en services configuratie files
+
 - ``mapbrowser_64.reg`` / ``mapbrowser_32.reg``
 
-- **conf directory met:**
-  - ``templates``: map met print template files en logo.png
-  - ``crs-geoide.conf``: configuratie bestand met omgevingsinstellingen
 
 ### Installatie JRE
 
@@ -27,7 +26,7 @@ Hier behoort tenminste Java versie 1.8 te worden teruggemeld.
 Onderstaande stappen hebben betrekking op het installeren van de productieomgeving. 
 
 1. Maak de map geoide-crs op een schijf op de server
-1. Plaats de map crs-geoide-[versie] uit de zip file crs-geoide-[versie]-distribution-crs.zip in de map geoide-crs 
+1. Pak crs-geoide-[versie]-distribution-crs.zip uit in deze map 
 1. Plaats eveneens de conf directory in de map geoide-crs. 
 
 ### Configuratie
