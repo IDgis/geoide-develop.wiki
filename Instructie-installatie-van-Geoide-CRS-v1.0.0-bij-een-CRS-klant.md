@@ -23,7 +23,7 @@ Java HotSpot(TM) 64-Bit Server VM (build 25.31-b07, mixed mode)
 Hier behoort tenminste Java versie 1.8 te worden teruggemeld.
 
 ### Uitpakken installatieset
-Onderstaande stappen hebben betrekking op het installeren van de productieomgeving. 
+Onderstaande stappen hebben betrekking op het initieel installeren van de productieomgeving. Zie voor het installeren van een update onder het kopje ### Updateinstructies en voor het installeren van een testomgeving onder het kopje ### Installatie aparte testomgeving
 
 1. Maak een map geoide-crs op een schijf op de server
 1. Pak crs-geoide-[versie]-distribution-crs.zip uit in deze map 
@@ -35,8 +35,7 @@ Onderstaande stappen hebben betrekking op het installeren van de productieomgevi
 
 ### Configuratie
 
-De geoide applicatie wordt geconfigureerd door middel van het ``geoide-crs.conf`` bestand in de ``conf``-map.
-Voor het installeren van de testomgeving zie ook betreffende paragraaf verderop in deze instructie. 
+De geoide applicatie wordt geconfigureerd door middel van het ``geoide-crs.conf`` bestand in de ``geoide-crs/conf``-map.
 Wijzig de de settings in de configuratie file. Zie hiervoor onderstaande instructies en de commentaarregels in de config file.
 
 - ``crs.serviceEndpointBase`` De hostnaam en poort naar de kaartservice (WMS WFS), default "localhost:8080". De verwijzing naar localhost moet altijd worden aangepast naar de hostnaam van de server waarop geoide-crs geïnstalleerd wordt. Het poortnummer hoeft alleen aangepast als dit nummer al in gebruik is.
@@ -78,7 +77,7 @@ Vervang zo nodig de file logo.png in de templates map met een klantspecifiek log
 Na correctie van eventuele fouten in de configuratie kan worden volstaan met het herstarten van de Windows service (zie hierna).
 
 ### Installeren service
-Geoide-crs wordt geïnstalleerd als Windows service. Hiervoor zijn scripts meegeleverd.
+crs-geoide wordt geïnstalleerd als Windows service. Hiervoor zijn scripts meegeleverd.
 
 De Windows-service behorende bij de viewerapplicatie wordt beheerd middels een batch-file (crs-geoide.bat).
 Voor het installeren en starten van de viewerapplicatie:
