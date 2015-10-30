@@ -6,6 +6,8 @@
 
 - ``mapbrowser_64.reg`` / ``mapbrowser_32.reg``
 
+- ``[klantnaam-logo].png``
+
 
 ### Installatie JRE
 
@@ -28,9 +30,9 @@ Onderstaande stappen hebben betrekking op het initieel installeren van de produc
 1. Maak een map geoide-crs op een schijf op de server
 1. Pak crs-geoide-[versie]-distribution-crs.zip uit in deze map 
 1. Maak een map geoide-crs/conf
-1. Kopieer de file crs-geoide-default.conf uit de map geoide-crs/crs-geoide-[versie] naar de conf map
+1. Kopieer de file crs-geoide-default.conf uit de map geoide-crs/crs-geoide-[versie] naar de map geoide-crs/conf
 1. hernoem de file crs-geoide-default.conf naar crs-geoide.conf
-1. Maak een map crs-config op een schijf op de server
+1. Maak een map geoide-crs-config op een schijf op de server
 1. Pak crs-geoide-[versie]-crs-config.zip uit in deze map 
 
 ### Geoide Configuratie
@@ -72,12 +74,10 @@ Onderstaande poortnummers moeten alleen aangepast worden als deze poortnummers a
 
 - Eventueel kan de log level worden aangepast met property ``geoide.service.akka.loglevel`` 
 
-Vervang zo nodig de file logo.png in de templates map met een klantspecifiek logo.
-
 Na correctie van eventuele fouten in de configuratie kan worden volstaan met het herstarten van de Windows service (zie hierna).
 
 ### Configuratie van viewer en services
-In de map crs-config staan de configuratie bestanden voor viewer en de WMS/WFS services. Deze configuratie bestanden kunnen, indien nodig, aangepast worden (voor bijvoorbeeld extra kaartlagen in de kaartviewer of voor styling van de WMS lagen). De file crs-config/templates/logo.png dient vervangen te worden door een klantspecifiek logo.
+In de map geoide-crs-config staan de configuratie bestanden voor viewer en de WMS/WFS services. Deze configuratie bestanden kunnen, indien nodig, aangepast worden (voor bijvoorbeeld extra kaartlagen in de kaartviewer of voor styling van de WMS lagen). De file geoide-crs-config/templates/logo.png dient vervangen te worden door ``[klantnaam-logo].png``.
  
 
 ### Installeren service
@@ -114,10 +114,10 @@ Deze stappen moeten worden uitgevoerd op de machine waarop de CRS applicatie dra
 De naam van de batchfile is de naam van de te registreren service (crs-geoide). Het is mogelijk om meerdere services op eenzelfde machine te registreren, volg hiervoor onderstaande stappen:
 
 Installeren van een service met de naam crs-geoide-test:
-- Installeer de viewer sofware en configuratie in een map geoide-crs-test 
-- Kopieer de map crs-config naar een map crs-test-config
-- wijzig de configuratie in geoide-crs-test/conf/crs-geoide.conf. Let er met name op dat de gebruikte poortnummers niet hetzelfde mogen zijn als die van de productieomgeving. Dus wijzig de default poortnummers 9000, 8080, 2552 en 2553 in niet in gebruik zijnde poortnummers.
-- Pas ook de verwijzigen naar de crs-config map aan
+- Installeer de viewer software uit ``crs-geoide-[versie]-distribution-crs.zip`` in de aparte/nieuwe map geoide-crs-test 
+- Installeer de configuratie ``crs-geoide-[versie]-crs-config.zip`` in de aparte/nieuwe map geoide-crs-test-config
+- Configureer de applicatie zoals hierboven aangegeven voor de productieomgeving. Let er met name op dat de gebruikte poortnummers niet hetzelfde mogen zijn als die van de productieomgeving. Dus wijzig de default poortnummers 9000, 8080, 2552 en 2553 in niet in gebruik zijnde poortnummers.
+- Vul ook de juiste verwijzing in naar de map geoide-crs-test-config map aan
 - Verander de naam van de file crs-geoide-[versie]/bin/crs-geoide.bat naar crs-geoide-[versie]/bin/crs-geoide-test.bat
 - Verander de naam van de file crs-geoide-[versie]/etc/crs-geoide.conf naar crs-geoide-[versie]/etc/crs-geoide-test.conf
 
@@ -139,12 +139,12 @@ Geef de url naar de viewer, zijnde _http://localhost:[port]/geoide_, door aan Me
 
 ### Updateinstructies
 
-### De installatieset van Geoide CRS update bestaat uit de volgende onderdelen:
+De installatieset van Geoide CRS update bestaat uit:
 
 - ``crs-geoide-[versie]-distribution-crs.zip``: distributie van de geoide viewer
 
 Instructies voor het installeren van een nieuwe versie:
 
 1. Stop de windows service en verwijder deze: ``crs-geoide stop`` en ``crs-geoide remove``.
-1. Vervang de map geoide-crs/crs-geoide-[versie] met de zip uit distributie 
+1. Vervang de map geoide-crs/crs-geoide-[versie] met de inhoud van de hierboven genoemde zip.
 3. Installeer en start de services opnieuw: ``crs-geoide install`` en ``crs-geoide start``.
