@@ -46,7 +46,7 @@ Wijzig de de settings in de configuratie file. Zie hiervoor onderstaande instruc
 
 - ``geoide.service.components.mapProvider.configDir`` Het pad op de server naar de kaart configuratie, , default = C:/crs-conf/maps
 
-- ``deegree.service.workspace.roo`` Het pad op de server naar de service (WMS/WFS) configuratie, default = C:/crs-conf
+- ``deegree.service.workspace.root`` Het pad op de server naar de service (WMS/WFS) configuratie, default = C:/crs-conf
 
 De te gebruiken DB connectie parameters zijn op te vragen bij Meulenkamp Automatisering
 
