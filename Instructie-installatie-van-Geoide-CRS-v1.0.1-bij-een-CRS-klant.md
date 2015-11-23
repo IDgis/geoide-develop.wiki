@@ -6,8 +6,6 @@
 
 - ``mapbrowser_64.reg`` / ``mapbrowser_32.reg``
 
-- ``[klantnaam-logo].png``
-
 
 ### Installatie JRE
 
@@ -77,7 +75,7 @@ Onderstaande poortnummers moeten alleen aangepast worden als deze poortnummers a
 Na correctie van eventuele fouten in de configuratie kan worden volstaan met het herstarten van de Windows service (zie hierna).
 
 ### Configuratie van viewer en services
-In de map geoide-crs-config staan de configuratie bestanden voor viewer en de WMS/WFS services. Deze configuratie bestanden kunnen, indien nodig, aangepast worden (voor bijvoorbeeld extra kaartlagen in de kaartviewer of voor styling van de WMS lagen). De file geoide-crs-config/templates/logo.png dient vervangen te worden door ``[klantnaam-logo].png``.
+In de map geoide-crs-config staan de configuratie bestanden voor viewer en de WMS/WFS services. Deze configuratie bestanden kunnen, indien nodig, aangepast worden (voor bijvoorbeeld extra kaartlagen in de kaartviewer of voor styling van de WMS lagen). Rename de file ``[klantnaam-logo].png`` in de templates map naar logo.png, overschrijf het huidige bestand.
  
 
 ### Installeren service
