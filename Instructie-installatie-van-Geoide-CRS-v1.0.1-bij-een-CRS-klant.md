@@ -40,11 +40,11 @@ Wijzig de de settings in de configuratie file. Zie hiervoor onderstaande instruc
 
 - ``crs.serviceEndpointBase`` De hostnaam en poort naar de kaartservice (WMS WFS), default "localhost:8080". De verwijzing naar localhost moet altijd worden aangepast naar de hostnaam van de server waarop geoide-crs geïnstalleerd wordt. Het poortnummer hoeft alleen aangepast als dit nummer al in gebruik is.
 
-- ``geoide.service.components.print.templatepath`` Het pad op de server naar de print templates, , default = C:/crs-conf/templates
+- ``geoide.service.components.print.templatepath`` Het pad op de server naar de print templates
 
-- ``geoide.service.components.mapProvider.configDir`` Het pad op de server naar de kaart configuratie, , default = C:/crs-conf/maps
+- ``geoide.service.components.mapProvider.configDir`` Het pad op de server naar de kaart configuratie
 
-- ``deegree.service.workspace.root`` Het pad op de server naar de service (WMS/WFS) configuratie, default = C:/crs-conf
+- ``deegree.service.workspace.root`` Het pad op de server naar de service (WMS/WFS) configuratie
 
 De te gebruiken DB connectie parameters zijn op te vragen bij Meulenkamp Automatisering
 
