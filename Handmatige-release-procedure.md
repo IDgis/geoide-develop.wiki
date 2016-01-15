@@ -68,7 +68,7 @@ _**geoide-web-service:**_
 
 _**Crs-geoide:**_
 
-1 update het versie nummer in alle pom files in het hoofd project(=geoide)op de command line:
+1 update het versie nummer in alle pom files in het hoofd project(=crs)op de command line:
 	mvn versions:set -DnewVersion=<versie nummer zonder SNAPSHOT>
 
 2 update (handmatig) de property geoide-web.version in de pom van het hoofdproject (=crs)
