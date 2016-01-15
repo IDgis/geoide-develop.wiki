@@ -1,12 +1,12 @@
 ### De installatieset van Geoide CRS/CA bestaat uit de volgende onderdelen:
 
-- ``crs-geoide-[versie]-distribution-crs.zip``: distributie van de geoide viewer
+- ``**crs**-geoide-[versie]-distribution-vfp.zip``: distributie van de geoide viewer
 
-- ``crs-geoide-[versie]-[crs/ca]-config.zip``: zip file met default viewer en services configuratie files
+- ``**crs**-geoide-[versie]-[crs/ca]-config.zip``: zip file met default viewer en services configuratie files
 
 - ``mapbrowser_64.reg`` / ``mapbrowser_32.reg``
 
-De Geoide programmatuur is voor CRS en CA identiek. Alleen de kaartconfiguratie in crs-geoide-[versie]-[crs/ca]-config.zip is verschillend voor beide applicaties.
+De Geoide programmatuur is voor CRS en CA identiek. Alleen de kaartconfiguratie in crs-geoide-[versie]-[crs/ca]-config.zip is verschillend voor beide applicaties. Overal waar hieronder CRS staat kan ook CA worden gelezen, behalve de vetgedrukte vermeldingen van CRS
 
 ### Installatie JRE
 
@@ -27,7 +27,7 @@ Hier behoort tenminste Java versie 1.8 te worden teruggemeld.
 Onderstaande stappen hebben betrekking op het initieel installeren van de productieomgeving. Zie voor het installeren van een update onder het kopje **Updateinstructies** en voor het installeren van een testomgeving onder het kopje **Installatie aparte testomgeving**
 
 1. Maak een map geoide-crs op een schijf op de server
-1. Pak crs-geoide-[versie]-distribution-crs.zip uit in deze map 
+1. Pak crs-geoide-[versie]-distribution-vfp.zip uit in deze map 
 1. Maak een map geoide-crs/conf
 1. Kopieer de file crs-geoide-default.conf uit de map geoide-crs/crs-geoide-[versie] naar de map geoide-crs/conf
 1. hernoem de file crs-geoide-default.conf naar crs-geoide.conf
