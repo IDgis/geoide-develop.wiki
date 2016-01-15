@@ -46,7 +46,7 @@ _**Geoide-web:**_
 
 4 commit de wijzigingen naar svn
 
-5 maak in SVN handmatig een tag aan
+5 maak in SVN handmatig een tag aan (eventueel later op hoofdproject niveau samen met geoide-web-services)
 
 _**geoide-web-service:**_
 
