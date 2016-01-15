@@ -1,11 +1,12 @@
-### De installatieset van Geoide CRS bestaat uit de volgende onderdelen:
+### De installatieset van Geoide CRS/CA bestaat uit de volgende onderdelen:
 
 - ``crs-geoide-[versie]-distribution-crs.zip``: distributie van de geoide viewer
 
-- ``crs-geoide-[versie]-crs-config.zip``: zip file met default viewer en services configuratie files
+- ``crs-geoide-[versie]-[crs/ca]-config.zip``: zip file met default viewer en services configuratie files
 
 - ``mapbrowser_64.reg`` / ``mapbrowser_32.reg``
 
+De Geoide programmatuur is voor CRS en CA identiek. Alleen de kaartconfiguratie in crs-geoide-[versie]-[crs/ca]-config.zip is verschillend voor beide applicaties.
 
 ### Installatie JRE
 
@@ -101,7 +102,9 @@ Verder moeten zowel de terminal/citrix server als de server waarop geoide-crs dr
 Deze stappen moeten worden uitgevoerd op de machine waarop de CRS applicatie draait.
 
 1. Log in als system administrator
-2. Run de file mapbrowser_64.reg voor een 64 bits of mapbrowser_32.reg voor en 32 bits machine uit de installatie set door erop dubbel te klikken (dit regelt het gebruik van IE vanuit de browser-component in de CRS2-Foxpro applicatie)
+2. Registry aanpassing, dit regelt het gebruik van de juiste IE versie. Gebruik voor een 64 bits systeem mapbrowser_64.reg en voor een 32 bits systeem mapbrowser_32.reg
+* * Controleer of de juiste naam voor .exe is ingevuld. Voor CRS2 moet dit crs2.exe zijn en voor CA2, ca3.exe.
+* * Run de file mapbrowser_[32/64].reg door erop dubbel te klikken.
 3. Voeg in IE de servernaam van de server waarop de CRS viewer draait, toe aan de lijst met vertrouwde websites
 4. Schakel in IE de optie "Intranetsites met de compatibiliteitsweergave weergeven" **uit**.
 
