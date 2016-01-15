@@ -29,14 +29,14 @@ Onderstaande stappen hebben betrekking op het initieel installeren van de produc
 1. Maak een map geoide-crs op een schijf op de server
 1. Pak **crs**-geoide-[versie]-distribution-vfp.zip uit in deze map 
 1. Maak een map geoide-crs/conf
-1. Kopieer de file crs-geoide-default.conf uit de map geoide-crs/**crs**-geoide-[versie] naar de map geoide-crs/conf
-1. hernoem de file crs-geoide-default.conf naar crs-geoide.conf
+1. Kopieer de file **crs**-geoide-default.conf uit de map geoide-crs/**crs**-geoide-[versie] naar de map geoide-crs/conf
+1. hernoem de file **crs**-geoide-default.conf naar **crs**-geoide.conf
 1. Maak een map geoide-crs-config op een schijf op de server
-1. Pak crs-geoide-[versie]-crs-config.zip uit in deze map 
+1. Pak crs-geoide-[versie]-crs/ca-config.zip uit in deze map 
 
 ### Geoide Configuratie
 
-De geoide applicatie wordt geconfigureerd door middel van het ``geoide-crs.conf`` bestand in de ``geoide-crs/conf``-map.
+De geoide applicatie wordt geconfigureerd door middel van het geoide-**crs**.conf bestand in de ``geoide-crs/conf``-map.
 Wijzig de de settings in de configuratie file. Zie hiervoor onderstaande instructies en/of de commentaarregels in de config file.
 
 - ``crs.serviceEndpointBase`` De hostnaam en poort naar de kaartservice (WMS WFS), default "localhost:8080". De verwijzing naar localhost moet altijd worden aangepast naar de hostnaam van de server waarop geoide-crs geïnstalleerd wordt. Het poortnummer hoeft alleen aangepast als dit nummer al in gebruik is.
@@ -80,12 +80,13 @@ In de map geoide-crs-config staan de configuratie bestanden voor viewer en de WM
  
 
 ### Installeren service
-crs-geoide wordt geïnstalleerd als Windows service. Hiervoor zijn scripts meegeleverd.
+Geoide wordt geïnstalleerd als Windows service. Hiervoor zijn scripts meegeleverd.
 
 De Windows-service behorende bij de viewerapplicatie wordt beheerd middels een batch-file (crs-geoide.bat).
 Voor het installeren en starten van de viewerapplicatie:
 - Open een cmd window met administrator rechten
 - navigeer naar de bin map van de applicatie software (../crs-geoide-[versie]/bin)
+- wijzig in het geval van CA de naam van crs-geoide.bat in ca-geoide.bat en van etc/crs-geoide.conf in ca-geoide.conf
 - installeer de service met het commando ``crs-geoide install``
 - start de service met het commando ``crs-geoide start``
 
@@ -99,7 +100,7 @@ Verder moeten zowel de terminal/citrix server als de server waarop geoide-crs dr
 
 ### Internet Explorer configureren
 
-Deze stappen moeten worden uitgevoerd op de machine waarop de CRS applicatie draait.
+Deze stappen moeten worden uitgevoerd op de machine waarop de CRS/CA applicatie draait.
 
 1. Log in als system administrator
 2. Registry aanpassing, dit regelt het gebruik van de juiste IE versie. Gebruik voor een 64 bits systeem mapbrowser_64.reg en voor een 32 bits systeem mapbrowser_32.reg
@@ -112,7 +113,7 @@ Deze stappen moeten worden uitgevoerd op de machine waarop de CRS applicatie dra
 ### Installatie aparte testomgeving
 
 **Let wel:**
-De naam van de batchfile is de naam van de te registreren service (crs-geoide). Het is mogelijk om meerdere services op eenzelfde machine te registreren, volg hiervoor onderstaande stappen:
+De naam van de batchfile is de naam van de te registreren service (crs/ca-geoide). Het is mogelijk om meerdere services op eenzelfde machine te registreren, volg hiervoor onderstaande stappen:
 
 Installeren van een service met de naam crs-geoide-test:
 - Installeer de viewer software uit ``crs-geoide-[versie]-distribution-crs.zip`` in de aparte/nieuwe map geoide-crs-test 
@@ -142,7 +143,7 @@ Geef de url naar de viewer, zijnde _http://localhost:[port]/geoide_, door aan Me
 
 De installatieset van Geoide CRS update bestaat uit:
 
-- ``crs-geoide-[versie]-distribution-crs.zip``: distributie van de geoide viewer
+- ``crs-geoide-[versie]-distribution-vfp.zip``: distributie van de geoide viewer
 
 Instructies voor het installeren van een nieuwe versie:
 
