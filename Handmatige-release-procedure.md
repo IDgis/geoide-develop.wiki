@@ -75,6 +75,7 @@ _**Crs-geoide:**_
 
 3 Test of crs-geoide nog build dmv:
 	mvn clean install
+NB: Wacht hiermee totdat TC klaar is en artifacts van eerdere stappen weggeschreven zijn naar Nexusdmv:
 controleer of de juiste versie van onderliggende projecten zijn opgenomen in de deliverable (zip) 
 
 4 commit de versie wijzigingen naar SVN (TC zal het project vervolgens automatisch gaan builden en wegschrijven naar Nexus)
