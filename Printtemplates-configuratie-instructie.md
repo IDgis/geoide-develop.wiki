@@ -1,0 +1,2 @@
+## **Printemplate files en locatie**
+Een printtemplate bestaat uit een mapje met de naam van de template, in dit mapje ten minste twee files report.html en report.less. Dit mapje staat op het in geoide geconfigureerde pad naar de printtemplates, bijvoorbeeld C:/geoide-crs-config/templates/{templatenaam}. In de map templates moet zich ook een file grid.less bevinden die css oplevert ten behoeve van de grid lay-out van een template.
