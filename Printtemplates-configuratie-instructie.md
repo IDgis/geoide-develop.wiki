@@ -16,7 +16,7 @@ Een van de bestaande tempaktes kan als basis dienen om de gewenste aanpassingen 
 
 Een deel van de inhoud zal velden bevatten die worden gevuld via de programmatuur. Dit kan als volgt worden gedaan:
 
-<div class="block text" id="contractnr">Hier kan tekst </div>
+<pre><div class="block text" id="contractnr">Hier kan tekst </div></pre>
 
 Het resultaat zal zijn "Hier kan tekst "en daarachter de bijbehorende waarde van het betreffende veld (in dit geval "contractnr")
 
