@@ -21,10 +21,10 @@ Een deel van de inhoud zal velden bevatten die worden gevuld via de programmatuu
 Het resultaat zal zijn "Hier kan tekst "en daarachter de bijbehorende waarde van het betreffende veld (in dit geval "contractnr")
 
 Andere te gebruiken variabelen:
-\<div class="block text" id="objectnaam">Hier kan tekst </div>
+\<div class="block text" id="objectnaam">Hier kan tekst \</div>
 
-\<div class="block text" id="datum">Hier kan tekst </div>
+\<div class="block text" id="datum">Hier kan tekst \</div>
 
-\<div class="block text scale" id="main-scale-text" data-viewerstate-id="main">Hier kan tekst  </div>
+\<div class="block text scale" id="main-scale-text" data-viewerstate-id="main">Hier kan tekst  \</div>
 
 (lijst aanvullen)
