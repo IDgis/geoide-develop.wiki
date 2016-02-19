@@ -21,6 +21,7 @@ Een deel van de inhoud zal velden bevatten die worden gevuld via de programmatuu
 Het resultaat zal zijn "Hier kan tekst "en daarachter de bijbehorende waarde van het betreffende veld (in dit geval "contractnr")
 
 Andere te gebruiken variabelen:
+
 \<div class="block text" id="objectnaam">Hier kan tekst \</div>
 
 \<div class="block text" id="datum">Hier kan tekst \</div>
@@ -28,3 +29,15 @@ Andere te gebruiken variabelen:
 \<div class="block text scale" id="main-scale-text" data-viewerstate-id="main">Hier kan tekst  \</div>
 
 (lijst aanvullen)
+
+## Werkwijze
+
+1) op de test-server inloggen:
+
+test.crs2.nl
+
+2) Aanpassingen doen 
+
+3) Service herstarten: service restarten via windows services geoide-crs-"naam ;andschap" 
+
+4) crs applicatie openen template printen
