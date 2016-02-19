@@ -38,6 +38,6 @@ test.crs2.nl
 
 2) Aanpassingen doen 
 
-3) Service herstarten: service restarten via windows services geoide-crs-"naam ;andschap" 
+3) Service herstarten: service restarten via windows services geoide-crs-[naam Landschap] 
 
 4) crs applicatie openen template printen
