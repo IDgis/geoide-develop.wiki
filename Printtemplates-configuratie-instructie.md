@@ -41,3 +41,10 @@ test.crs2.nl
 3) Service herstarten: service restarten via windows services geoide-crs-[naam Landschap] 
 
 4) crs applicatie openen template printen
+
+
+## Layout met stempel overlay
+Om bijvoorbeeld een stempel over een kaart te kunnen tonen is de volgende werkwijze mogelijk:
+* Zet de kaart in een grid layout met 12 rijen en 12 kolommen
+* Maak een hierbuiten een grid layout voor het stempel (met bijv 4 rijen en 4 kolommen) en geef deze een aparte css class (bijv. overlay) mee in de col div
+* Geef deze css class een negatieve margin-top en een positieve margin-left en een z-index van 5 mee zodat de stempel op de juiste plek bovenop de kaart wordt getoond.  
