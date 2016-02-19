@@ -9,6 +9,20 @@ Dit mapje staat op het in geoide geconfigureerde pad naar de printtemplates, bij
 Voor de lay-out van printemplates wordt een zgn grid-layout gebruikt. 
 De printpagina is hiervoor onderverdeeld in vakken van 12 rijen en 12 kolommen.
 
-Een van de bestaande lay-outs kan als basis worden genomen om aan te passen.
 
-##Vrije opmaak en variabelen uit programmatuur**
+##**Lay-out aanpassen**
+
+Een van de bestaande tempaktes kan als basis dienen om de gewenste aanpassingen te doen.
+
+Een deel van de inhoud zal velden bevatten die worden gevuld via de programmatuur. Dit kan als volgt worden gedaan:
+
+<div class="block text" id="contractnr">Hier kan tekst </div>
+
+Het resultaat zal zijn "Hier kan tekst "en daarachter de bijbehorende waarde van het betreffende veld (in dit geval "contractnr")
+
+Andere te gebruiken variabelen:
+<div class="block text" id="objectnaam">Hier kan tekst </div>
+<div class="block text" id="datum">Hier kan tekst </div>
+<div class="block text scale" id="main-scale-text" data-viewerstate-id="main">Hier kan tekst  </div>
+
+(lijst aanvullen)
