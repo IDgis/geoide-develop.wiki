@@ -1,5 +1,5 @@
 ## **Printemplate files en locatie**
-Een printtemplate bestaat uit een mapje met de naam van het template, in dit mapje staan ten minste twee files 
+Een printtemplate bestaat uit een mapje met de naam van het template, in dit mapje staan tenminste twee files 
 * report.html en 
 * report.less. 
 
