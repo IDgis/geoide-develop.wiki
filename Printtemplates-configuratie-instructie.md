@@ -12,7 +12,7 @@ De printpagina is hiervoor onderverdeeld in vakken van 12 rijen en 12 kolommen.
 
 ##**Lay-out aanpassen**
 
-Een van de bestaande templates kan als basis dienen om de gewenste aanpassingen te doen.
+Een van de bestaande templates kan als basis dienen om de gewenste aanpassingen te doen. Dit kan bijvoorbeeld in Notepad++.
 
 Dit is verder gewone html en css. Een deel van de inhoud zal echter ook velden bevatten die worden gevuld via de programmatuur. Dit kan als volgt worden gedaan:
 
@@ -29,6 +29,12 @@ Andere te gebruiken variabelen:
 \<div class="block text scale" id="main-scale-text" data-viewerstate-id="main">Hier kan tekst  \</div>
 
 (lijst aanvullen)
+
+## Verwijzing naar plaatjes
+
+Plaatjes kunnen worden toegvoegd door gebruik te maken van relatieve paden. Om het hergebruik van de templates te vergemakkelijken hebben sommige plaatjes een geniereke naam, waarbij de inhoud dus wel "landschap"specifiek kan zijn.
+
+Dit zijn:
 
 ## Werkwijze
 
