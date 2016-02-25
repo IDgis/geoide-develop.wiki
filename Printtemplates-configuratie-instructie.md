@@ -32,7 +32,7 @@ Andere te gebruiken variabelen:
 
 ## Verwijzing naar plaatjes
 
-Plaatjes kunnen worden toegvoegd door gebruik te maken van relatieve paden. Om het hergebruik van de templates te vergemakkelijken hebben sommige plaatjes een geniereke naam, waarbij de inhoud dus wel "landschap"specifiek kan zijn.
+Plaatjes kunnen worden toegevoegd door gebruik te maken van relatieve paden. Om het hergebruik van de templates te vergemakkelijken hebben sommige plaatjes een generieke naam, waarbij de inhoud dus wel "landschap"specifiek kan zijn.
 
 Dit zijn:
 
@@ -42,11 +42,13 @@ Dit zijn:
 
 test.crs2.nl
 
-2) Aanpassingen doen 
+de testversies van crs zijn te openen via het bureaublad "Testversies CRS2" 
 
-3) Service herstarten: service restarten via windows services geoide-crs-[naam Landschap] 
+2) Aanpassingen doen. 
 
-4) crs applicatie openen template printen. 
+3) Service herstarten: service restarten via windows services geoide-crs-[naam Landschap]. 
+
+4) Een 'afdeling' selecteren via de linker kant(kaart zoomt automatisch naar de betreffende selectie) en vervolgens de template printen. Als de afdeling eenmaal geselecteerd is hoeft bij een volgende controle slag (na herstart services) alleen de print vernieuwd te worden. 
 
 
 ## Layout met stempel overlay
