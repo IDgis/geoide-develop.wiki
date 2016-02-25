@@ -12,9 +12,9 @@ De printpagina is hiervoor onderverdeeld in vakken van 12 rijen en 12 kolommen.
 
 ##**Lay-out aanpassen**
 
-Een van de bestaande tempaktes kan als basis dienen om de gewenste aanpassingen te doen.
+Een van de bestaande templates kan als basis dienen om de gewenste aanpassingen te doen.
 
-Een deel van de inhoud zal velden bevatten die worden gevuld via de programmatuur. Dit kan als volgt worden gedaan:
+Dit is verder gewone html en css. Een deel van de inhoud zal echter ook velden bevatten die worden gevuld via de programmatuur. Dit kan als volgt worden gedaan:
 
 \<div class="block text" id="contractnr">Hier kan tekst \</div>
 
@@ -40,7 +40,7 @@ test.crs2.nl
 
 3) Service herstarten: service restarten via windows services geoide-crs-[naam Landschap] 
 
-4) crs applicatie openen template printen
+4) crs applicatie openen template printen. 
 
 
 ## Layout met stempel overlay
