@@ -22,10 +22,13 @@ Het resultaat zal zijn "Hier kan tekst "en daarachter de bijbehorende waarde van
 
 Andere te gebruiken variabelen:
 
+Afdelings nummer printen:
 \<div class="block text" id="objectnaam">Hier kan tekst \</div>
 
+Datum printen:
 \<div class="block text" id="datum">Hier kan tekst \</div>
 
+Schaal printen:
 \<div class="block text scale" id="main-scale-text" data-viewerstate-id="main">Hier kan tekst  \</div>
 
 (lijst aanvullen)
@@ -35,6 +38,10 @@ Andere te gebruiken variabelen:
 Plaatjes kunnen worden toegevoegd door gebruik te maken van relatieve paden. Om het hergebruik van de templates te vergemakkelijken hebben sommige plaatjes een generieke naam, waarbij de inhoud dus wel "landschap"specifiek kan zijn.
 
 Dit zijn:
+
+* logo.png
+* noordpijl.png
+
 
 ## Werkwijze
 
