@@ -16,6 +16,12 @@ Een van de bestaande templates kan als basis dienen om de gewenste aanpassingen 
 
 Dit is verder gewone html en css. Een deel van de inhoud zal echter ook velden bevatten die worden gevuld via de programmatuur. Dit kan als volgt worden gedaan:
 
+### De kaart tonen
+
+<div class="block map outline1" data-scale-fixed=true data-border-width="0.3mm" data-viewerstate-id="main"></div>
+
+
+### Variabelen:
 \<div class="block text" id="contractnr">Hier kan tekst \</div>
 
 Het resultaat zal zijn "Hier kan tekst "en daarachter de bijbehorende waarde van het betreffende veld (in dit geval "contractnr")
@@ -33,11 +39,11 @@ Schaal printen:
 
 (lijst aanvullen)
 
-## Verwijzing naar plaatjes
+## Verwijzing naar afbeeldingen
 
-Plaatjes kunnen worden toegevoegd door gebruik te maken van relatieve paden. Om het hergebruik van de templates te vergemakkelijken hebben sommige plaatjes een generieke naam, waarbij de inhoud dus wel "landschap"specifiek kan zijn.
+Plaatjes kunnen worden toegevoegd door gebruik te maken van relatieve paden. Om het hergebruik van de templates te vergemakkelijken hebben sommige plaatjes een generieke naam, waarbij de inhoud dus wel "landschap" specifiek kan zijn.
 
-Dit zijn:
+Dit zijn (in  ..\templates\)
 
 * logo.png
 * noordpijl.png
