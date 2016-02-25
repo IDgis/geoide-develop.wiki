@@ -1,9 +1,28 @@
+## Werkwijze
+
+1) op de test-server inloggen:
+
+test.crs2.nl
+
+ De testversies van crs zijn vervolgens te openen via het bureaublad "Testversies CRS2" 
+
+2) Aanpassingen aan de printtemplate files doen. (Op de server zijn Notepad++ en Paintnet (voor beeldbewerking) geïnstalleerd).
+
+3) Service herstarten: service restarten via windows services geoide-crs-{naam Landschap}. 
+
+4) Een 'afdeling' selecteren via de linker kant(kaart zoomt automatisch naar de betreffende selectie) en vervolgens de template printen. Als de afdeling eenmaal geselecteerd is hoeft bij een volgende controle slag (na herstart services) alleen de print vernieuwd te worden. 
+
+
 ## **Printemplate files en locatie**
 Een printtemplate bestaat uit een mapje met de naam van het template, in dit mapje staan tenminste twee files 
 * report.html en 
 * report.less. 
 
-Dit mapje staat op het in geoide geconfigureerde pad naar de printtemplates, bijvoorbeeld C:/geoide-crs-config/templates/{templatenaam}. In de map templates moet zich ook een file grid.less bevinden die css oplevert ten behoeve van de grid lay-out van een template. De file report.html bevat de template html (grid lay-out) en report.less bevat specifieke template styling.
+Dit mapje staat op het in geoide geconfigureerde pad naar de printtemplates, bijvoorbeeld 
+
+C:/geoide-crs-config-{naamlandschap}/templates/{templatenaam}. 
+
+In de map templates moet zich ook een file grid.less bevinden die css oplevert ten behoeve van de grid lay-out van een template. De file report.html bevat de template html (grid lay-out) en report.less bevat specifieke template styling.
 
 ## **Report.html**
 Voor de lay-out van printemplates wordt een zgn grid-layout gebruikt. 
@@ -12,7 +31,7 @@ De printpagina is hiervoor onderverdeeld in vakken van 12 rijen en 12 kolommen.
 
 ##**Lay-out aanpassen**
 
-Een van de bestaande templates kan als basis dienen om de gewenste aanpassingen te doen. Dit kan bijvoorbeeld in Notepad++.
+Een van de bestaande templates kan als basis dienen om de gewenste aanpassingen te doen. 
 
 Dit is verder gewone html en css. Een deel van de inhoud zal echter ook velden bevatten die worden gevuld via de programmatuur. Dit kan als volgt worden gedaan:
 
@@ -28,13 +47,15 @@ Het resultaat zal zijn "Hier kan tekst "en daarachter de bijbehorende waarde van
 
 Andere te gebruiken variabelen:
 
-Afdelings nummer printen:
+* Afdelings nummer printen:
+
 \<div class="block text" id="objectnaam">Hier kan tekst \</div>
 
-Datum printen:
+* Datum printen:
+
 \<div class="block text" id="datum">Hier kan tekst \</div>
 
-Schaal printen:
+* Schaal printen:
 \<div class="block text scale" id="main-scale-text" data-viewerstate-id="main">Hier kan tekst  \</div>
 
 (lijst aanvullen)
@@ -47,21 +68,6 @@ Dit zijn (in  ..\templates\)
 
 * logo.png
 * noordpijl.png
-
-
-## Werkwijze
-
-1) op de test-server inloggen:
-
-test.crs2.nl
-
-de testversies van crs zijn te openen via het bureaublad "Testversies CRS2" 
-
-2) Aanpassingen doen. 
-
-3) Service herstarten: service restarten via windows services geoide-crs-[naam Landschap]. 
-
-4) Een 'afdeling' selecteren via de linker kant(kaart zoomt automatisch naar de betreffende selectie) en vervolgens de template printen. Als de afdeling eenmaal geselecteerd is hoeft bij een volgende controle slag (na herstart services) alleen de print vernieuwd te worden. 
 
 
 ## Layout met stempel overlay
