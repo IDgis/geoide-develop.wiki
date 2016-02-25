@@ -18,7 +18,7 @@ Dit is verder gewone html en css. Een deel van de inhoud zal echter ook velden b
 
 ### De kaart tonen
 
-<div class="block map outline1" data-scale-fixed=true data-border-width="0.3mm" data-viewerstate-id="main"></div>
+\<div class="block map outline1" data-scale-fixed=true data-border-width="0.3mm" data-viewerstate-id="main">\</div>
 
 
 ### Variabelen:
