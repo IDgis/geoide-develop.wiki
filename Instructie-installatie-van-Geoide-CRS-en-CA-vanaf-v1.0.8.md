@@ -28,11 +28,11 @@ Onderstaande stappen hebben betrekking op het initieel installeren van de produc
 
 1. Maak een map geoide-vfp op een schijf op de server
 1. Pak geoide-vfp-[versie].zip uit in deze map 
-1. Maak een map geoide-crs/conf
-1. Kopieer de file **crs**-geoide-default.conf uit de map geoide-crs/**crs**-geoide-[versie] naar de map geoide-crs/conf
+1. Maak een map geoide-vfp/conf
+1. Kopieer de file **crs**-geoide-default.conf uit de map geoide-vfp/geoide-vfp-[versie] naar de map geoide-vfp/conf
 1. hernoem de file **crs**-geoide-default.conf naar **crs**-geoide.conf
 1. Maak een map geoide-crs-config op een schijf op de server
-1. Pak crs-geoide-[versie]-crs/ca-config.zip uit in deze map 
+1. Pak geoide-vfp-[versie]-[crs/ca]-config.zip uit in deze map 
 
 ### Geoide Configuratie
 
@@ -82,19 +82,18 @@ In de map geoide-crs-config staan de configuratie bestanden voor viewer en de WM
 ### Installeren service
 Geoide wordt geïnstalleerd als Windows service. Hiervoor zijn scripts meegeleverd.
 
-De Windows-service behorende bij de viewerapplicatie wordt beheerd middels een batch-file (crs-geoide.bat).
+De Windows-service behorende bij de viewerapplicatie wordt beheerd middels een batch-file (geoide-vfp.bat).
 Voor het installeren en starten van de viewerapplicatie:
 - Open een cmd window met administrator rechten
-- navigeer naar de bin map van de applicatie software (../crs-geoide-[versie]/bin)
-- wijzig in het geval van CA de naam van crs-geoide.bat in ca-geoide.bat en van etc/crs-geoide.conf in ca-geoide.conf
-- installeer de service met het commando ``crs-geoide install``
-- start de service met het commando ``crs-geoide start``
+- navigeer naar de bin map van de applicatie software (../geoide-vfp-[versie]/bin)
+- installeer de service met het commando ``geoide-vfp install``
+- start de service met het commando ``geoide-vfp start``
 
 Het starten van de service kan ook via de windows service manager. De service wordt bij het opstarten van de machine automatisch gestart.
 
 ### Netwerkinstellingen
 De poorten ``http.port`` en ``crs/services/port`` moeten toegankelijk zijn vanaf de (terminal) server en/of ieder werkstationwaarop de CRS2 desktop applicatie draait. Pas hiervoor zo nodig de netwerkomgeving aan. 
-Verder moeten zowel de terminal/citrix server als de server waarop geoide-crs draait, toegang tot het Internet hebben, in ieder geval tot geodata.nationaalgeoregister.nl en geodata1.nationaalgeoregister.nl. Als deze domeinen niet toegankelijk zijn in Internet Explorer (blocked website) voeg deze domeinen dan toe in Internet Explorer aan de "Trusted Sites Zone".
+Verder moeten zowel de terminal/citrix server als de server waarop geoide-vfp draait, toegang tot het Internet hebben, in ieder geval tot geodata.nationaalgeoregister.nl en geodata1.nationaalgeoregister.nl. Als deze domeinen niet toegankelijk zijn in Internet Explorer (blocked website) voeg deze domeinen dan toe in Internet Explorer aan de "Trusted Sites Zone".
 
 ![Geoide-CRS-netwerkkoppelingen](http://support.idgis.eu/CRS2/Geoide-CRS-netwerkkoppelingen_v0.1.8.svg)
 
@@ -113,17 +112,17 @@ Deze stappen moeten worden uitgevoerd op de machine waarop de CRS/CA applicatie 
 ### Installatie aparte testomgeving
 
 **Let wel:**
-De naam van de batchfile is de naam van de te registreren service (crs/ca-geoide). Het is mogelijk om meerdere services op eenzelfde machine te registreren, volg hiervoor onderstaande stappen:
+De naam van de batchfile is de naam van de te registreren service (geoide-vfp). Het is mogelijk om meerdere services op eenzelfde machine te registreren, volg hiervoor onderstaande stappen:
 
-Installeren van een service met de naam crs-geoide-test:
+Installeren van een service met de naam geoide-vfp-test:
 - Installeer de viewer software uit ``crs-geoide-[versie]-distribution-crs.zip`` in de aparte/nieuwe map geoide-crs-test 
-- Installeer de configuratie ``crs-geoide-[versie]-crs-config.zip`` in de aparte/nieuwe map geoide-crs-test-config
+- Installeer de configuratie ``geoide-vfp-[versie]-crs-config.zip`` in de aparte/nieuwe map geoide-crs-test-config
 - Configureer de applicatie zoals hierboven aangegeven voor de productieomgeving. Let er met name op dat de gebruikte poortnummers niet hetzelfde mogen zijn als die van de productieomgeving. Dus wijzig de default poortnummers 9000, 8080, 2552 en 2553 in niet in gebruik zijnde poortnummers.
-- Vul ook de juiste verwijzing in naar de map geoide-crs-test-config map aan
-- Verander de naam van de file crs-geoide-[versie]/bin/crs-geoide.bat naar crs-geoide-[versie]/bin/crs-geoide-test.bat
-- Verander de naam van de file crs-geoide-[versie]/etc/crs-geoide.conf naar crs-geoide-[versie]/etc/crs-geoide-test.conf
+- Vul ook de juiste verwijzing in de file geoide-vfp/conf/geoide-crs.conf aan naar de map geoide-crs-test-config
+- Verander de naam van de file geoide-vfp-[versie]/bin/geoide-vfp.bat naar geoide-vfp-[versie]/bin/geoide-vfp-test.bat
+- Verander de naam van de file geoide-vfp-[versie]/etc/geoide-vfp.conf naar geoide-vfp-[versie]/etc/geoide-vfp-test.conf
 
-- Installeer en start de service zoals hiervoor beschreven met dit verschil dat i.p.v. crs-geoide.bat het bestand crs-geoide-test.bat moet worden gebruikt.
+- Installeer en start de service zoals hiervoor beschreven met dit verschil dat i.p.v. geoide-vfp.bat het bestand geoide--vfp-test.bat moet worden gebruikt.
 
 ***
 ### Testen van de installatie
@@ -147,13 +146,13 @@ De installatieset van Geoide CRS update bestaat uit:
 
 Instructies voor het installeren van een nieuwe versie:
 
-1. Stop de windows service en verwijder deze: ``crs-geoide stop`` en ``crs-geoide remove``.
-1. Vervang de map geoide-crs/crs-geoide-[versie] met de inhoud van de hierboven genoemde zip.
-3. Installeer en start de services opnieuw: ``crs-geoide install`` en ``crs-geoide start``.
+1. Stop de windows service en verwijder deze: ``geoide-vfp stop`` en ``geoide-vfp remove``.
+1. Vervang de map geoide-vfp/geoide-vfp-[versie] met de inhoud van de hierboven genoemde zip.
+3. Installeer en start de services opnieuw: ``geoide-vfp install`` en ``geoide-vfp start``.
 
 ### window services dependencies
 
-Bij een herstart van de server machine worden de windows services automatisch herstart. Wanneer de database en geoide-crs service beide op eenzelfde server geïnstalleerd staan, kan het voorkomen dat de database service nog niet in de lucht is terwijl geoide-crs probeert te starten. Dit resulteert in het niet juist starten van de crs-kaartlaag services waardoor het kaartbeeld in CRS2 leeg blijft. Om dit te voorkomen kun je de geoide-crs service laten dependen op de databaseservice om te bewerkstelligen dat de service pas start als de database service klaar is.
+Bij een herstart van de server machine worden de windows services automatisch herstart. Wanneer de database en geoide-vfp service beide op eenzelfde server geïnstalleerd staan, kan het voorkomen dat de database service nog niet in de lucht is terwijl geoide-vfp probeert te starten. Dit resulteert in het niet juist starten van de crs-kaartlaag services waardoor het kaartbeeld in CRS2 leeg blijft. Om dit te voorkomen kun je de geoide-vfp service laten dependen op de databaseservice om te bewerkstelligen dat de service pas start als de database service klaar is.
 
 In deze link staat beschreven hoe dit in zijn werk gaat:
 [ https://support.microsoft.com/en-us/kb/193888]( https://support.microsoft.com/en-us/kb/193888)
