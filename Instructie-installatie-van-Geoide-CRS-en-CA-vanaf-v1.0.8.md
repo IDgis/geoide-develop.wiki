@@ -152,7 +152,7 @@ Instructies voor het installeren van een nieuwe versie:
 
 ### window services dependencies
 
-Bij een herstart van de server machine worden de windows services automatisch herstart. Wanneer de database en geoide-vfp service beide op eenzelfde server geïnstalleerd staan, kan het voorkomen dat de database service nog niet in de lucht is terwijl geoide-vfp probeert te starten. Dit resulteert in het niet juist starten van de crs-kaartlaag services waardoor het kaartbeeld in CRS2 leeg blijft. Om dit te voorkomen kun je de geoide-vfp service laten dependen op de databaseservice om te bewerkstelligen dat de service pas start als de database service klaar is.
+Bij een herstart van de server machine worden de windows services automatisch herstart. Wanneer de database en geoide-vfp service beide op eenzelfde server geïnstalleerd staan, kan het voorkomen dat de database service nog niet in de lucht is terwijl geoide-vfp probeert te starten. Dit resulteert in het niet juist starten van de crs-kaartlaag services waardoor het kaartbeeld in CRS2 leeg blijft. Om dit te voorkomen kun je de geoide-vfp service laten dependen op de databaseservice (MSSQLSERVER) om te bewerkstelligen dat de service pas start als de database service klaar is.
 
 In deze link staat beschreven hoe dit in zijn werk gaat:
 [ https://support.microsoft.com/en-us/kb/193888]( https://support.microsoft.com/en-us/kb/193888)
