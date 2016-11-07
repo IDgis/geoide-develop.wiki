@@ -2,11 +2,7 @@
 
 - ``geoide-vfp-[versie].zip``: distributie van de geoide viewer
 
-- ``geoide-vfp-[versie]-[crs/ca]-config.zip``: zip file met default viewer en services configuratie files
-
 - ``mapbrowser_64.reg`` / ``mapbrowser_32.reg``
-
-De Geoide programmatuur is voor CRS en CA identiek. Alleen de kaartconfiguratie in geoide-vfp-[versie]-[crs/ca]-config.zip is verschillend voor beide applicaties. Overal waar hieronder CRS staat kan ook CA worden gelezen, behalve de vetgedrukte vermeldingen van CRS
 
 ### Installatie JRE
 
