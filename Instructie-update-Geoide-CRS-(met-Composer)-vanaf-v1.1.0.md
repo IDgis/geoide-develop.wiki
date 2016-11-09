@@ -11,11 +11,11 @@ De nieuwe versie staat naast de oude versie van de viewer programmatuur.
 3. Stop de windows service en verwijder deze: ``geoide-vfp stop`` en ``geoide-vfp remove``.
 4. Wijzig het configuratie bestand in de conf map (c:/geoide-vfp/conf/crs-geoide.conf). Hiervoor kan de file crs-geoide-default.conf uit de nieuwe programmatuur map als voorbeeld dienen:
 
-***
+   ***
 
-* Het pad op de server naar de kaart configuratie moet worden uitgecommentarieerd of weggehaald
-(bijv # geoide.service.components.mapProvider.configDir = "C:/geoide-crs-config/maps")
-* Hiervoor in de plaats komen de paden naar de bijbehorende GeoideComposer 
+   * Het pad op de server naar de kaart configuratie moet worden uitgecommentarieerd of weggehaald
+   (bijv # geoide.service.components.mapProvider.configDir = "C:/geoide-crs-config/maps")
+   * Hiervoor in de plaats komen de paden naar de bijbehorende GeoideComposer 
 
 ```
 geoide.service.components {
