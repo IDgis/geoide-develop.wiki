@@ -4,7 +4,7 @@
 
 Instructies voor het installeren van een nieuwe versie:
 
-1. Unzip de inhoud van bovenstaande zip in de installatie folder van de geoide viewer (geoide-vfp of crs-geoide)
+1. Unzip de inhoud van bovengenoemde zip in de installatie folder van de geoide viewer (geoide-vfp of crs-geoide)
 De nieuwe versie staat naast de oude versie van de viewer programmatuur.
 
 2. Open een command prompt als administrator en navigeer naar de bin folder van de oude geoideviewer programmatuur folder (bijv c:/geoide-vfp/geoide-vfp-{oude-versie}/bin) 
@@ -32,7 +32,7 @@ De nieuwe versie staat naast de oude versie van de viewer programmatuur.
    `geoide.service.components.imageProvider.dir = "C:/geoide-crs-config/images"`
  
    ***
-
+1. Copieer alle images (*.png) uit de map geoide-crs-config/maps naar geoide-crs-config/images
 5. Open een command prompt als administrator en navigeer naar de bin folder van de nieuwe geoideviewer programmatuur folder (bijv c:/geoide-vfp/geoide-vfp-{nieuwe-versie}/bin) 
 6. Installeer de windows service en start deze: ``geoide-vfp install`` en ``geoide-vfp start``.
 
