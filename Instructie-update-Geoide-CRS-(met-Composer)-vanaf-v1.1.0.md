@@ -7,9 +7,9 @@ Instructies voor het installeren van een nieuwe versie:
 1. Unzip de inhoud van bovengenoemde zip in de installatie folder van de geoide viewer (geoide-vfp of crs-geoide)
 De nieuwe versie staat naast de oude versie van de viewer programmatuur.
 
-2. Open een command prompt als administrator en navigeer naar de bin folder van de oude geoideviewer programmatuur folder (bijv c:/geoide-vfp/geoide-vfp-{oude-versie}/bin) 
-3. Stop de windows service en verwijder deze: ``geoide-vfp stop`` en ``geoide-vfp remove``.
-4. Wijzig het configuratie bestand in de conf map (c:/geoide-vfp/conf/crs-geoide.conf). Hiervoor kan de file crs-geoide-default.conf uit de nieuwe programmatuur map als voorbeeld dienen:
+2. Open een command prompt als administrator en navigeer naar de bin folder van de oude geoide-viewer programmatuur folder (bijv c:/geoide-vfp/geoide-vfp-{oude-versie}/bin of c:/crs-geoide/crs-geoide-{oude-versie}/bin) 
+3. Stop de windows service en verwijder deze: ``geoide-vfp stop`` en ``geoide-vfp remove`` of ``crs-geoide-vfp stop`` en ``crs-geoide remove`` (afhankelijk van de oude versie)
+4. Wijzig het configuratie bestand in de conf map (c:/geoide-vfp/conf/crs-geoide.conf of c:/crs-geoide/conf/crs-geoide.conf). Hiervoor kan de file crs-geoide-default.conf uit de nieuwe programmatuur map als voorbeeld dienen:
 
    ***
 
@@ -19,29 +19,29 @@ De nieuwe versie staat naast de oude versie van de viewer programmatuur.
 
    ```
    geoide.service.components {
-	mapProvider {
+         mapProvider {
 		resources.maps = "http://localhost:3010/json-gv-api-maps"
 		resources.services = "http://localhost:3010/json-gv-api-services"
 		resources.featureTypes = "http://localhost:3010/json-gv-api-featuretypes"
 		resources.serviceLayers = "http://localhost:3010/json-gv-api-servicelayers"
 		resources.layers = "http://localhost:3010/json-gv-api-layers"
-	}
+	 }
    }
    ```
-   * Voeg het pad naar de plaatjes map toe. Deze is gelijke aan de map in de composer configuratie 
+   * Voeg het pad naar de plaatjes map toe. Deze is gelijk aan de map in de composer configuratie 
    `geoide.service.components.imageProvider.dir = "C:/geoide-crs-config/images"`
  
    ***
-1. Copieer alle images (*.png) uit de map geoide-crs-config/maps naar geoide-crs-config/images
+1. Kopieer alle images (*.png) uit de map geoide-crs-config/maps naar geoide-crs-config/images
 5. Open een command prompt als administrator en navigeer naar de bin folder van de nieuwe geoideviewer programmatuur folder (bijv c:/geoide-vfp/geoide-vfp-{nieuwe-versie}/bin) 
 6. Installeer de windows service en start deze: ``geoide-vfp install`` en ``geoide-vfp start``.
 
-1. Test de nieuwe viewer in een browser scherm mbv http://localhost:9000/geoide/test/afdelingen
-   * Controleer de versie
+1. Test de nieuwe viewer in CRS2
+   * Controleer de versie dmv het about knopje in de viewer
    * Zijn de kaartlagen zichtbaar
    * Zijn de legenda plaatjes zichtbaar
+   * Werkt het zoeken
 
-1. Test de viewer binnen de CRS2 applicatie
 
 ### window services dependencies
 
