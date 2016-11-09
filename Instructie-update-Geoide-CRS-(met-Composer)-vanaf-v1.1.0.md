@@ -36,12 +36,12 @@ De nieuwe versie staat naast de oude versie van de viewer programmatuur.
 5. Open een command prompt als administrator en navigeer naar de bin folder van de nieuwe geoideviewer programmatuur folder (bijv c:/geoide-vfp/geoide-vfp-{nieuwe-versie}/bin) 
 6. Installeer de windows service en start deze: ``geoide-vfp install`` en ``geoide-vfp start``.
 
-Test de nieuwe viewer in een browser scherm mbv http://localhost:9000/geoide/test/afdelingen
-* Controleer de versie
-* Zijn de kaartlagen zichtbaar
-* Zijn de legenda plaatjes zichtbaar
+1. Test de nieuwe viewer in een browser scherm mbv http://localhost:9000/geoide/test/afdelingen
+   * Controleer de versie
+   * Zijn de kaartlagen zichtbaar
+   * Zijn de legenda plaatjes zichtbaar
 
-Test de viewer binnen de CRS2 applicatie
+1. Test de viewer binnen de CRS2 applicatie
 
 ### window services dependencies
 
