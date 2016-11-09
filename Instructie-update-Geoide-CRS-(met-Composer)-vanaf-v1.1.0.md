@@ -2,13 +2,15 @@
 
 - ``geoide-vfp-[versie].zip``: distributie van de geoide viewer
 
-Instructies voor het installeren van een nieuwe versie:
+Instructie voor het installeren van een nieuwe geoide-viewer versie:
 
 1. Unzip de inhoud van bovengenoemde zip in de installatie folder van de geoide viewer (geoide-vfp of crs-geoide)
 De nieuwe versie staat naast de oude versie van de viewer programmatuur.
 
 2. Open een command prompt als administrator en navigeer naar de bin folder van de oude geoide-viewer programmatuur (geoide-vfp-{oude-versie}/bin of crs-geoide-{oude-versie}/bin) 
+
 3. Stop de windows service en verwijder deze: ``geoide-vfp stop`` en ``geoide-vfp remove`` of ``crs-geoide-vfp stop`` en ``crs-geoide remove`` (afhankelijk van de versie)
+
 4. Wijzig het bestand crs-geoide.conf in de conf map. Hiervoor kan de file crs-geoide-default.conf uit de nieuwe programmatuur map als voorbeeld dienen:
 
    ***
@@ -20,15 +22,15 @@ De nieuwe versie staat naast de oude versie van de viewer programmatuur.
    ```
    geoide.service.components {
          mapProvider {
-		resources.maps = "http://localhost:3010/json-gv-api-maps"
-		resources.services = "http://localhost:3010/json-gv-api-services"
-		resources.featureTypes = "http://localhost:3010/json-gv-api-featuretypes"
-		resources.serviceLayers = "http://localhost:3010/json-gv-api-servicelayers"
-		resources.layers = "http://localhost:3010/json-gv-api-layers"
+		resources.maps = "http://<composer-server>:3010/json-gv-api-maps"
+		resources.services = "http://<composer-server>:3010/json-gv-api-services"
+		resources.featureTypes = "http://<composer-server>:3010/json-gv-api-featuretypes"
+		resources.serviceLayers = "http://<composer-server>:3010/json-gv-api-servicelayers"
+		resources.layers = "http://<composer-server>:3010/json-gv-api-layers"
 	 }
    }
    ```
-   * Voeg het pad naar de plaatjes folder toe. Deze is gelijk aan de upload locatie van de Composer 
+   * Voeg het pad naar de plaatjes folder toe aan de configuratie. (Deze is gelijk aan de upload locatie van de Composer.) 
    `geoide.service.components.imageProvider.dir = "C:/geoide-crs-config/images"`
  
    ***
