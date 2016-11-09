@@ -33,7 +33,7 @@ geoide.service.components {
  
 ***
 
-5.  Open een command prompt als administrator en navigeer naar de bin folder van de nieuwe geoideviewer programmatuur folder (bijv c:/geoide-vfp/geoide-vfp-{nieuwe-versie}/bin) 
+5. Open een command prompt als administrator en navigeer naar de bin folder van de nieuwe geoideviewer programmatuur folder (bijv c:/geoide-vfp/geoide-vfp-{nieuwe-versie}/bin) 
 6. Installeer de windows service en start deze: ``geoide-vfp install`` en ``geoide-vfp start``.
 
 Test de nieuwe viewer in een browser scherm mbv http://localhost:9000/geoide/test/afdelingen
