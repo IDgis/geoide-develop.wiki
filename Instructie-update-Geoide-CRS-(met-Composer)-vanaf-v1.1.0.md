@@ -7,9 +7,9 @@ Instructies voor het installeren van een nieuwe versie:
 1. Unzip de inhoud van bovengenoemde zip in de installatie folder van de geoide viewer (geoide-vfp of crs-geoide)
 De nieuwe versie staat naast de oude versie van de viewer programmatuur.
 
-2. Open een command prompt als administrator en navigeer naar de bin folder van de oude geoide-viewer programmatuur folder (bijv c:/geoide-vfp/geoide-vfp-{oude-versie}/bin of c:/crs-geoide/crs-geoide-{oude-versie}/bin) 
-3. Stop de windows service en verwijder deze: ``geoide-vfp stop`` en ``geoide-vfp remove`` of ``crs-geoide-vfp stop`` en ``crs-geoide remove`` (afhankelijk van de oude versie)
-4. Wijzig het configuratie bestand in de conf map (c:/geoide-vfp/conf/crs-geoide.conf of c:/crs-geoide/conf/crs-geoide.conf). Hiervoor kan de file crs-geoide-default.conf uit de nieuwe programmatuur map als voorbeeld dienen:
+2. Open een command prompt als administrator en navigeer naar de bin folder van de oude geoide-viewer programmatuur (geoide-vfp-{oude-versie}/bin of crs-geoide-{oude-versie}/bin) 
+3. Stop de windows service en verwijder deze: ``geoide-vfp stop`` en ``geoide-vfp remove`` of ``crs-geoide-vfp stop`` en ``crs-geoide remove`` (afhankelijk van de versie)
+4. Wijzig het bestand crs-geoide.conf in de conf map. Hiervoor kan de file crs-geoide-default.conf uit de nieuwe programmatuur map als voorbeeld dienen:
 
    ***
 
@@ -41,6 +41,7 @@ De nieuwe versie staat naast de oude versie van de viewer programmatuur.
    * Zijn de kaartlagen zichtbaar
    * Zijn de legenda plaatjes zichtbaar
    * Werkt het zoeken
+
 
 
 ### window services dependencies
