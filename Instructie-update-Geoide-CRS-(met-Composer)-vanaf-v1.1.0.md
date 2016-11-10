@@ -9,7 +9,7 @@ De nieuwe versie staat naast de oude versie van de viewer programmatuur.
 
 2. Open een command prompt als administrator en navigeer naar de bin folder van de oude geoide-viewer programmatuur (geoide-vfp-{oude-versie}/bin of crs-geoide-{oude-versie}/bin) 
 
-3. Stop de windows service en verwijder deze: ``geoide-vfp stop`` en ``geoide-vfp remove`` of ``crs-geoide-vfp stop`` en ``crs-geoide remove`` (afhankelijk van de versie)
+3. Stop de windows service en verwijder deze: ``geoide-vfp stop`` en ``geoide-vfp remove`` of ``crs-geoide stop`` en ``crs-geoide remove`` (afhankelijk van de versie)
 
 4. Wijzig het bestand crs-geoide.conf in de conf map. Hiervoor kan de file crs-geoide-default.conf uit de nieuwe programmatuur map als voorbeeld dienen:
 
