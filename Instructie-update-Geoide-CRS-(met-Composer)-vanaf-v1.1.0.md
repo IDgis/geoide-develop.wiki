@@ -22,11 +22,11 @@ De nieuwe versie staat naast de oude versie van de viewer programmatuur.
    ```
    geoide.service.components {
          mapProvider {
-		resources.maps = "http://<composer-server>:3010/json-gv-api-maps"
-		resources.services = "http://<composer-server>:3010/json-gv-api-services"
-		resources.featureTypes = "http://<composer-server>:3010/json-gv-api-featuretypes"
-		resources.serviceLayers = "http://<composer-server>:3010/json-gv-api-servicelayers"
-		resources.layers = "http://<composer-server>:3010/json-gv-api-layers"
+		resources.maps = "http://<composer-server>:3020/json-gv-api-maps"
+		resources.services = "http://<composer-server>:3020/json-gv-api-services"
+		resources.featureTypes = "http://<composer-server>:3020/json-gv-api-featuretypes"
+		resources.serviceLayers = "http://<composer-server>:3020/json-gv-api-servicelayers"
+		resources.layers = "http://<composer-server>:3020/json-gv-api-layers"
 	 }
    }
    ```
