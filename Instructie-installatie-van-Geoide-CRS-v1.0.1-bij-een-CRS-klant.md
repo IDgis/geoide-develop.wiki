@@ -26,12 +26,10 @@ Geoide CRS vereist een installatie van de 64 bits Java JRE 1.8 of hoger. Deze di
 Na installatie kan in een commandprompt / opdrachtprompt worden nagegaan dat de juiste versie is geïnstalleerd:
 
 ```
-C:\> cd C:\Program Files\zulu8.{version}-jdk8.0.{release}-win_x64\bin
-
->java -version
-java version "1.8.0_31"
-Java(TM) SE Runtime Environment (build 1.8.0_31-b13)
-Java HotSpot(TM) 64-Bit Server VM (build 25.31-b07, mixed mode)
+C:\Program Files\zulu8.23.0.3-jdk8.0.144-win_x64\bin>java -version
+openjdk version "1.8.0_144"
+OpenJDK Runtime Environment (Zulu 8.23.0.3-win64) (build 1.8.0_144-b01)
+OpenJDK 64-Bit Server VM (Zulu 8.23.0.3-win64) (build 25.144-b01, mixed mode)
 ```
 
 Hier behoort tenminste Java versie 1.8 te worden teruggemeld.
