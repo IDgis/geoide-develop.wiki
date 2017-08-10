@@ -9,6 +9,14 @@
 
 ### Installatie JRE
 
+**De Java distributie van Oracle bevat niet de benodigde PKI-overheidcertificaten. Deze certificaten worden wel meegeleverd in de OpenJDK distributie van Java (Zulu OpenJDK). Volg de volgende stappen**
+***
+1. Download de laatste release van de server-editie van de Zulu OpenJDK versie 8 van de pagina http://www.azul.com/downloads/zulu/zulu-windows/
+2. Pak de zip uit in de map C:\Program Files. De map "C:\Program Files\zulu8.21.0.1-jdk8.0.<release>-win_x64" wordt dan aangemaakt.
+3. Maak system-wide omgevingsvariable JAVA_HOME aan met de waarde C:\Program Files\zulu8.21.0.1-jdk8.0.<release>-win_x64 (Vervang <release> door het juiste releasenumer)
+
+
+
 Geoide CRS vereist een installatie van de 64 bits Java JRE 1.8 of hoger. Deze dient geïnstalleerd te worden conform de instructies van Oracle.
 
 Na installatie kan in een commandprompt / opdrachtprompt worden nagegaan dat de juiste versie is geïnstalleerd:
