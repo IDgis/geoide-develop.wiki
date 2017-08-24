@@ -1,5 +1,7 @@
 # Algemene instructies / inrichting
 
+Het builden van de verschillende onderdelen van het Geoide project gebeurt mbv Gradle.
+
 Gradle hoeft niet geïnstalleerd te zijn om er mee te kunnen werken: ieder Gradle project bevat een wrapper-script (``gradlew.bat``), vanuit dit script wordt de juiste versie van Gradle automatisch gedownload indien deze nog niet beschikbaar is lokaal.
 
 Gradle kan ook geïnstalleerd worden, dit is noodzakelijk wanneer een nieuw Gradle project wordt opgezet. Zorg in dat geval voor de meest recente (stabiele) versie van Gradle (2.6 op het moment van schrijven), of tenminste de versie die wordt genoemd in ``geoide-commons/gradle/wrapper/gradle-wrapper.properties``.
@@ -26,7 +28,7 @@ De volgende taken zijn relevant bij het werken met Geoide commons onder Gradle:
 
 ## Releasen
 
-Er wordt nog niet voorzien in een automatische releaseprocedure, het versienummer van Geoide commons is voor handmatig releasen echter te bewerken door deze in de ``build.gradle`` op het hoofdniveau aan te passen. Verdere aanpassingen zijn niet nodig. Voer vervolgens het commando ``gradlew clean uploadArtifacts`` uit om de applicatie te deployen naar Nexus. SNAPSHOT versie worden in Nexus overschreven een release versie (zonder SNAPSHOT) kan maar één keer naar Nexus worden geschreven.
+Er wordt nog niet voorzien in een automatische releaseprocedure, het versienummer van Geoide commons is voor handmatig releasen echter te bewerken door deze in de ``build.gradle`` op het hoofdniveau aan te passen. Verdere aanpassingen zijn niet nodig. Voer vervolgens het commando ``gradlew clean uploadArtifacts`` uit om de applicatie te deployen naar Nexus. SNAPSHOT versie worden in Nexus overschreven een release versie (zonder SNAPSHOT) kan maar één keer naar Nexus worden geschreven. 
 
 # Geoide web
 
