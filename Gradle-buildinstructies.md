@@ -26,7 +26,7 @@ De volgende taken zijn relevant bij het werken met Geoide commons onder Gradle:
 
 ## Releasen
 
-Er wordt nog niet voorzien in een automatische releaseprocedure, het versienummer van Geoide commons is voor handmatig releasen echter te bewerken door deze in de ``build.gradle`` op het hoofdniveau aan te passen. Verdere aanpassingen zijn niet nodig. Voer vervolgens het commando ``gradlew clean uploadArtifacts`` uit om de applicatie te deployen naar Nexus.
+Er wordt nog niet voorzien in een automatische releaseprocedure, het versienummer van Geoide commons is voor handmatig releasen echter te bewerken door deze in de ``build.gradle`` op het hoofdniveau aan te passen. Verdere aanpassingen zijn niet nodig. Voer vervolgens het commando ``gradlew clean uploadArtifacts`` uit om de applicatie te deployen naar Nexus. SNAPSHOT versie worden in Nexus overschreven een release versie (zonder SNAPSHOT) kan maar één keer naar Nexus worden geschreven.
 
 # Geoide web
 
@@ -41,7 +41,7 @@ Het project ``geoide`` en de deelprojecten (``geoide-web`` en ``geoide-web-servi
 
 ## Releasen
 
-Er wordt nog niet voorzien in een automatische releaseprocedure, het versienummer van Geoide is voor handmatig releasen echter te bewerken door deze in de ``build.gradle`` op het hoofdniveau aan te passen. Zorg ook dat de juiste geoideCommonsVersion staat geconfigureerd. Verdere aanpassingen zijn niet nodig. Voer vervolgens het commando ``gradlew clean uploadArtifacts`` uit om de applicatie te deployen naar Nexus.
+Er wordt nog niet voorzien in een automatische releaseprocedure, het versienummer van Geoide is voor handmatig releasen echter te bewerken door deze in de ``build.gradle`` op het hoofdniveau aan te passen. Zorg ook dat de juiste geoideCommonsVersion staat geconfigureerd. Verdere aanpassingen zijn niet nodig. Voer vervolgens het commando ``gradlew clean uploadArtifacts`` uit om de applicatie te deployen naar Nexus. SNAPSHOT versie worden in Nexus overschreven een release versie (zonder SNAPSHOT) kan maar één keer naar Nexus worden geschreven.
 
 # Geoide vfp
 
@@ -49,4 +49,4 @@ Dit project wrapt alle componenten en maakt een build voor distributie.
 
 ## Releasen
 
-Er wordt nog niet voorzien in een automatische releaseprocedure, het versienummer van Geoide vfp is voor handmatig releasen echter te bewerken door deze in de ``build.gradle`` op het hoofdniveau aan te passen. Zorg ook dat de juiste geoide-web staat geconfigureerd. Bij conventie wordt hetzelfde versie nummer voor geoide-vfp als voor geoide-web aangehouden. Verdere aanpassingen zijn niet nodig. Voer vervolgens het commando ``gradlew clean build`` uit om de applicatie te bouwen. Er worden 3 zip files voor distributie gemaakt in de map geoide-vfp/build/distributions. Voor CRS en CA een zip file met default configuratie en een zipfile met de programmatuur.
+Er wordt nog niet voorzien in een automatische releaseprocedure, het versienummer van Geoide vfp is voor handmatig releasen echter te bewerken door deze in de ``build.gradle`` op het hoofdniveau aan te passen. Zorg ook dat de juiste geoide-web staat geconfigureerd. Bij conventie wordt hetzelfde versie nummer voor geoide-vfp als voor geoide-web aangehouden. Verdere aanpassingen zijn niet nodig. Voer vervolgens het commando ``gradlew clean build`` uit om de applicatie te bouwen. Er worden 3 zip files voor distributie gemaakt in de map geoide-vfp/build/distributions. Voor CRS en CA een zip file met default configuratie en een zipfile met de programmatuur. 
