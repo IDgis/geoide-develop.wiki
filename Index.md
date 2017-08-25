@@ -10,9 +10,9 @@ Voor de geoide-crs viewer wordt gebruik gemaakt van lagen en featuretypes uit ee
 
 Voor het configureren van kaarten voor de viewer is een meteor applicatie GeoideComposer (geoide-admin) ontwikkeld. Deze GeoideComposer wordt door CRS2 klanten gebruikt. Voor CA3 wordt kaartconfiguratie in de vorm van json files in de installatieset meegeleverd.
 
-Bestaande CRS2 klanten zijn: Landschapen van Limburg, Brabant, Zeeland, Gelderland, Friesland en Groningen
+> Bestaande CRS2 klanten zijn: Landschapen van Limburg, Brabant, Zeeland, Gelderland, Friesland en Groningen
 
-Bestaande CA3 klanten zijn: diverse rentmeesters kantoren
+> Bestaande CA3 klanten zijn: diverse rentmeesters kantoren
 
 
 ## Architectuur
