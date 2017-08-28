@@ -169,6 +169,8 @@ Zie [[Build- en releaseinstructies]]
 
 
 ## CRS2 Testomgeving
+Voor het testen en demonstreren van geoide-crs en geoide-ca is een testserver ingericht (test.crs2.nl)
+Zie [[inrichting crs test server]] voor meer details
 
 ## Installeren op productieomgeving
 Voor installatie bij een klant zie [[Instructie installatie van Geoide CRS en CA vanaf v1.0.8]]
