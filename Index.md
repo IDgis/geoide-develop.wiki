@@ -124,11 +124,11 @@ geoide-vfp bevat:
 
 
 ## Builden en releasen
-
-Voor het builden van de Geoide5, geoide en geoide-vfp projecten wordt gebruik gemaakt van gradle. Zie hiervoor
-https://github.com/IDgis/CRS2-develop/wiki/Gradle-buildinstructies. 
-
-### geoide-vfp
-Ook voor 
+Voor het builden van de Geoide5, geoide en geoide-vfp projecten wordt gebruik gemaakt van gradle. 
+Zie https://github.com/IDgis/CRS2-develop/wiki/Build--en-releaseinstructies
 
 ## Printen met Geoide5
+Voor het printen met Geoide5 worden html templates gebruikt. Voor een instructie voor het maken van de templates zie:
+https://github.com/IDgis/CRS2-develop/wiki/Printtemplates-configuratie-instructie
+
+
