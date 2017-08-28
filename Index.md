@@ -9,7 +9,7 @@
     1. [geoide](#geoide)
         1. [Opzetten ontwikkel omgeving](#opzetten-ontwikkel-omgeving-1)
         1. [Testen in ontwikkel-omgeving](#testen-in-ontwikkel-omgeving-1)
-    1. [geoide-vfp}(#geoide-vfp)
+    1. [geoide-vfp](#geoide-vfp)
 1. [Builden en releasen](#builden-en-releasen)
 
 
