@@ -45,7 +45,7 @@ Geoide5 wordt ontwikkeld in 3 aparte projecten, met elk een eigen gitHub/SVN rep
 De issues van deze drie projecten worden bijgehouden in een gezamenlijk waffle board:
 https://waffle.io/idgis/geoide-commons
 
-Voor (technische)Issues van de CRS2/CA applicatie worden verzameld in een GitHub repositorie:
+(technische)Issues van de CRS2/CA applicatie worden verzameld in een GitHub repositorie:
 https://github.com/IDgis/CRS2-develop
 
 _**geoide-commons**_
@@ -72,6 +72,10 @@ Het geoide-commons project bestaat uit play modules en aantal pure java modules:
 * geoide-service
 * geoide-util
 
+Opzetten ontwikkel omgeving
+TODO
+
+_Testen in otwikkel-omgeving_
 De geoide-viewer module is bedoeld om nieuwe geoide-commons functionaliteit in een simpele viewer te kunnen testen. 
 Om de viewer te kunnen starten moet er een geoide-server actief zijn. Voor het starten van de service is een gradle project gemaakt: 
 
@@ -101,6 +105,10 @@ Het project bevat:
 * Viewer Controller voor opstarten Geoide viewer met of zonder test formulier
 * routes voor de geoide viewer incl routes uit commons projecten ( mapView, core, printService) 
 
+_Opzetten ontwikkel omgeving_
+TODO
+
+_Testen in ontwikkel omgeving_
 Om de CRS2viewer te kunnen starten moet er een geoide-server actief zijn. Voor het starten van de service is een gradle project gemaakt: `geoide-web`
 
 Het commando “gradlew :geoide-web-service:run” start een geoide-service met de configuratie uit application.conf. Dit project bevat ook een aantal java klassen die specifieke CRS2 functionaliteit aan de geoide-server toevoegen:
