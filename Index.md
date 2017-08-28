@@ -1,7 +1,7 @@
 ## Geoide5 voor CRS2 en CA
 
 ## Algemeen
-`Geoide5` is in eerste instantie opgezet als een viewer platform met een gelaagde structuur. De basis wordt gevormd door een generiek deel (geoide-commons) dat herbruikerbaar is bij het bouwen van verschillende viewer applicaties. In geoide-commons vindt je bijv model klassen voor kaart en lagen, services voor printen etc. De volgende laag is meer applicatie specifiek (geoide-web): bijvoorbeeld programmatuur voor verschillende knoppen in de viewer met bijbehorende functionaliteit. In eerste instantie was er nog een laag voorzien, die met name bedoeld was voor het stylen van de viewer. Deze laag is nooit gerealiseerd. De architectuur voorziet in een server- en een client kant. Waarbij de server gebouwd is met java en de client met js/html. 
+`Geoide5` is in eerste instantie opgezet als een viewer platform met een gelaagde structuur. De basis wordt gevormd door een generiek deel (geoide-commons) dat herbruikerbaar is bij het bouwen van verschillende viewer applicaties. In geoide-commons vindt je bijv model klassen voor kaart en lagen, services voor printen etc. De volgende laag is meer applicatie specifiek (geoide-web): bijvoorbeeld programmatuur voor verschillende knoppen in de viewer met bijbehorende functionaliteit. In eerste instantie was er nog een laag voorzien, die met name bedoeld was voor een viewer stijl (look and feel). Deze laag is nooit gerealiseerd. De architectuur voorziet in een server- en een client kant. Waarbij de server gebouwd is met java en de client met js/html. 
 Bij de ontwikkeling van Geoide5 wordt gebruik gemaakt van het Play framework. 
 
 Geoide5 wordt momenteel alleen gebruikt voor de `CRS2 en CA3` applicaties van Meulenkamp. De geoide-crs viewer draait binnen een VisualFoxpro desktop applicatie in een browser (IE9) die is geïntegreerd in een formulier. Het verkeer van en naar de CRS2/CA3 formulieren verloopt via een speciaal daarvoor ontwikkelde API.
@@ -71,6 +71,35 @@ In application.conf moet worden verwezen naar kaart- en layer- en servicesconfig
 De viewer kan vervolgens gestart worden met:
 > gradlew --continuous :geoide-viewer:runPlayBinary
 
+**_geoide_**
+Het Geoide project bestaat uit 1 play project (de viewer voor CRS2/CA). 
+Het project bevat:
+* een API klasse 
+* Code om de viewer te laten werken in Visual Foxpro
+* Code voor het aansturen van CRS lagen (zetten van selecties, filtering, labels etc)
+
+`js voor:`
+* FeatureInfo
+* Zoekresultaten
+* TOC
+* tools (knoppen in knoppenbalk)
+
+`verder:`
+* html/style 
+* Viewer Controller voor opstarten Geoide viewer met of zonder test formulier
+* routes voor de geoide viewer incl routes uit commons projecten ( mapView, core, printService) 
+
+Om de CRS2viewer te kunnen starten moet er een geoide-server actief zijn. Voor het starten van de service is een gradle project gemaakt: `geoide-web`
+
+Het commando “gradlew :geoide-web-service:run” start een geoide-service met de configuratie uit application.conf. Dit project bevat ook een aantal java klassen die specifieke CRS2 functionaliteit aan de geoide-server toevoegen:
+* CoSurveySQLLayerType.java
+* TOCCoSurveySQLLayerTypeTrait.java
+
+In application.conf moet worden verwezen naar kaart- en layer- en servicesconfiguratie. Ofwel als een map op de harde schijf, ofwel als url verwijzigen naar een draaiende GeoideComposer instantie.
+
+De viewer kan vervolgens gestart worden met:
+> gradlew --continuous :geoide-web:runPlayBinary --stacktrace
+
 ### Geoide-admin (GeoideComposer)
 Geoide-admin is gebouwd met meteorjs. Naast de geoide-admin GitHub repositorie is er een repositorie voor de deployment van geoide-admin.
 * `GeoideComposer` https://github.com/IDgis/geoide-admin
@@ -79,11 +108,27 @@ Geoide-admin is gebouwd met meteorjs. Naast de geoide-admin GitHub repositorie i
 De GeoideComposer issues worden bijgehouden in een waffle board:
 https://waffle.io/IDgis/geoide-admin
 
-## Builden en releasen
-### Geoide5
-Voor het builden van de Geoide5 projecten wordt gebruik gemaakt van gradle. Zie hiervoor
-https://github.com/IDgis/CRS2-develop/wiki/Gradle-buildinstructies.
+**_geoide-vfp_**
+Wrapper project voor het maken van distributies voor CRS2 en CA. Recentelijk is er aan dit project niets meer ontwikkeld.
 
-## Wrappen 
+Het project valt uiteen in de volgende onderdelen:
+* crs-deegree
+* geoide-vfp
+
+crs-deegree bevat code om deegree uit te breiden met een zogenaamde crs-sql-featurestore. Dit is een dynamische sql feature store die kan worden geparametriseerd met een query en een envelope.
+
+geoide-vfp bevat:
+* een java main voor het initialiseren van geoide-crs
+* default configuratie voor crs/ca
+* wrapper voor windows om geoide-crs als windows service te kunnen draaien
+
+
+## Builden en releasen
+
+Voor het builden van de Geoide5, geoide en geoide-vfp projecten wordt gebruik gemaakt van gradle. Zie hiervoor
+https://github.com/IDgis/CRS2-develop/wiki/Gradle-buildinstructies. 
+
+### geoide-vfp
+Ook voor 
 
 ## Printen met Geoide5
