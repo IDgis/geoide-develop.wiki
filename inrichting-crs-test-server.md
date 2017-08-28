@@ -1,6 +1,4 @@
-## Inrichting geoide-crs testomgeving 
-
-
+Op de test server zijn de volgende omgevingen ingericht:
 
 > crs-geoide-limburg:9000:2552:2553:8081:LIMBURG
 
@@ -21,8 +19,11 @@ Omgeving bedoeld voor geoide demo door IDgis (niet VFP versie)
 *)app naam :http poort:play Akka poort:service Akka poort:deegree poort:dbnaam
 
 limburg omgeving werkt met een GeoideComposer op localhost:3030
+
 test omgeving werkt met een Geoide-Composer op localhost:3050
+
 ca omgeving werkt met configuratie uit de map C:/geoide-ca-demo-config
+
 geoide-web omgeving werkt met een Geoide-Composer op localhost:3060
 
 De geoide web omgeving is van buiten te benaderen met http://viewer-demo.geoide.nl/geoide/demo-ozhz-publiek-ev (laatste deel url is de kaartnaam) en http://composer-demo.geoide.nl/
