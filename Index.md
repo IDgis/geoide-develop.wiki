@@ -39,6 +39,7 @@ https://github.com/IDgis/CRS2-develop
 
 _**geoide-commons**_
 Het geoide-commons project bestaat uit play modules en aantal pure java modules:
+
 `play modules:`
 * geoide-core
 * geoide-mapview
