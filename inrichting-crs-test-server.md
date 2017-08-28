@@ -1,21 +1,22 @@
-**app 		 	httppoort playAkka serviceAkka service	dbnaam**
+## Inrichting geoide-crs testomgeving 
 
-crs-geoide-limburg	9000	   2552     2553	8081		LIMBURG
+**app:httppoort:playAkka:serviceAkka:deegreepoort:dbnaam**
 
-crs-geoide-brabant	9010	   2554	    2555        8082		BRABANT
+> crs-geoide-limburg:9000:2552:2553:8081:LIMBURG
+Omgeving bedoeld voor geoide-crs2 demo/test door Meulenkamp
+> crs-geoide-test:9001:2568:2569:8090:variabel
+Omgeving bedoeld voor geoide test door IDgis
+> geoide-ca-demo:9081:2775:2576:8092:CA3DEMO
+Omgeving bedoeld voor geoide-ca demo/test door Meulenkamp
+> geoide-web
+Omgeving bedoeld voor geoide demo door IDgis (niet VFP versie)
 
-crs-geoide-gelderland	9020	   2556     2557        8083		GELDER
+limburg omgeving werkt met een GeoideComposer op localhost:3030
+test omgeving werkt met een Geoide-Composer op localhost:3050
+ca omgeving werkt met configuratie uit de map C:/geoide-ca-demo-config
+geoide-web omgeving werkt met een Geoide-Composer op localhost:3060
 
-crs-geoide- groningen	9030	   2558     2559        8084		GRONING
+De geoide web omgeving is van buiten te benaderen met http://viewer-demo.geoide.nl/geoide/demo-ozhz-publiek-ev (laatste deel url is de kaartnaam) en http://composer-demo.geoide.nl/
 
-crs-geoide-kroon	9040	   2560	    2561        8085		KROON
+Voor de Geoide-composer omgevingen is op de test server een speciale gebruiker aangemaakt waarbinnen meteor en mongo-db zijn geïnstalleerd en een drietal composer instanties.
 
-crs-geoide-zeeland	9050	   2562     2563	8086		ZEELAND
-
-crs-geoide-test	        9001	   2568     2569	8090	        ZEELAND
-
-ca-geoide-verhagen	9080	   2564     2565	8088		VERHAGEN
-
-ca-geoide-overwater     9090       2566     2567     8089            OVERWATER
-
-crs-geoide-frygea       9002       2570     2571     8091      FRYGEA
