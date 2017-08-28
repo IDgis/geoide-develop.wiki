@@ -1,14 +1,14 @@
 ## Geoide5 voor CRS2 en CA
 
 ## Algemeen
-`Geoide5` is in eerste instantie opgezet als een viewer platform met een gelaagde structuur. De basis wordt gevormd door een generiek deel (geoide-commons) dat herbruikerbaar is bij het bouwen van verschillende viewer applicaties. In geoide-commons vindt je bijv model klassen voor kaart en lagen, services voor printen etc. De volgende laag is meer applicatie specifiek (geoide-web): bijvoorbeeld programmatuur voor verschillende knoppen in de viewer met bijbehorende functionaliteit. In eerste instantie was er nog een laag voorzien, die met name bedoeld was voor het stylen van de viewer. Deze laag is nooit gerealiseerd. De architectuur voorziet in een server- en een client kant. Waarbij de server gebouwd is met java en de client met js/html.
+`Geoide5` is in eerste instantie opgezet als een viewer platform met een gelaagde structuur. De basis wordt gevormd door een generiek deel (geoide-commons) dat herbruikerbaar is bij het bouwen van verschillende viewer applicaties. In geoide-commons vindt je bijv model klassen voor kaart en lagen, services voor printen etc. De volgende laag is meer applicatie specifiek (geoide-web): bijvoorbeeld programmatuur voor verschillende knoppen in de viewer met bijbehorende functionaliteit. In eerste instantie was er nog een laag voorzien, die met name bedoeld was voor het stylen van de viewer. Deze laag is nooit gerealiseerd. De architectuur voorziet in een server- en een client kant. Waarbij de server gebouwd is met java en de client met js/html. 
 Bij de ontwikkeling van Geoide5 wordt gebruik gemaakt van het Play framework. 
 
 Geoide5 wordt momenteel alleen gebruikt voor de `CRS2 en CA3` applicaties van Meulenkamp. De geoide-crs viewer draait binnen een VisualFoxpro desktop applicatie in een browser (IE9) die is geïntegreerd in een formulier. Het verkeer van en naar de CRS2/CA3 formulieren verloopt via een speciaal daarvoor ontwikkelde API.
 
 Voor de geoide-crs viewer wordt gebruik gemaakt van lagen en featuretypes uit een aangepaste deegree installatie. 
 
-Voor het configureren van kaarten voor de viewer is een meteor applicatie `GeoideComposer` (geoide-admin) ontwikkeld. Deze GeoideComposer wordt door CRS2 klanten gebruikt. Voor CA3 wordt kaartconfiguratie in de vorm van json files in de installatieset meegeleverd.
+Voor het configureren van kaarten voor de viewer is een meteor applicatie `GeoideComposer` (geoide-admin) ontwikkeld. Deze GeoideComposer wordt door CRS2 klanten gebruikt. Voor CA3 klanten wordt kaartconfiguratie in de vorm van json files in de installatieset meegeleverd.
 
 > Bestaande CRS2 klanten zijn: Landschapen van Limburg, Brabant, Zeeland, Gelderland, Friesland en Groningen
 
@@ -16,6 +16,11 @@ Voor het configureren van kaarten voor de viewer is een meteor applicatie `Geoid
 
 
 ## Architectuur
+In het (verouderde) plaatje P:/Geoide5/ProjectInrichting/overzicht projecten.graphml staat een overzicht van de verschillende projecten in de oorspronkelijke opzet. De onderste laag in dit plaatje is nooit gerealiseerd, bovendien zijn verschillende delen van de applicatie uit elkaar getrokken om de buildtijden in de hand te kunnen houden en om dependency-conflicten tussen play en deegree te omzeilen. Dit heeft tot gevolg gehad dat veel communicatie over een ingewikkeld Akka kanaal loopt. Om het ontwikkelen te vereenvoudigen is er een facade gebouwd geoide-remote genaamd. Zie voor een plaatje van de architectuur van deze oplossing: P:/Geoide5/remote api architecture.graphml
+
+Het oorspronkelijk idee van Geoide5 was om onderdelen herbruikbaar te maken en als onafhankelijke pijlers al dan niet te kunnen gebruiken voor een bepaalde viewer applicatie (bijv. Search, Identify, Legend, Printen). Dit heeft in sommige gevallen geleid tot ingewikkelde contructies. Zo wordt op een aantal plekken gebruik gemaakt van het java Traits mechanisme "Traits give you the ability to compose and share behaviour in a clean and reusable way." Zie verder https://opencredo.com/traits-java-8-default-methods/
+
+
 
 ## Ontwikkel omgeving 
 
