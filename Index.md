@@ -1,5 +1,15 @@
 ## Geoide5 voor CRS2 en CA
 
+1. [Algemeen](#algemeen)
+1. [Architectuur](#Architectuur)
+1. [Ontwikkel omgeving](#ontwikkel-omgeving)  
+    1. [geoide-commons](#geoide-commons)
+        1. [Opzetten ontwikkel omgeving](#opzetten-ontwikkel-omgeving)
+        1. [Testen in ontwikkel-omgeving](#testen-in-ontwikkel-omgeving
+    1. [geoide](#geoide)
+
+
+
 ## Algemeen
 `Geoide5` is in eerste instantie opgezet als een viewer platform met een gelaagde structuur. De basis wordt gevormd door een generiek deel (geoide-commons) dat herbruikerbaar is bij het bouwen van verschillende viewer applicaties. In geoide-commons vindt je bijv model klassen voor kaart en lagen, services voor printen etc. De volgende laag is meer applicatie specifiek (geoide-web): bijvoorbeeld programmatuur voor verschillende knoppen in de viewer met bijbehorende functionaliteit. In eerste instantie was er nog een laag voorzien, die met name bedoeld was voor een viewer stijl (look and feel). Deze laag is nooit gerealiseerd. De architectuur voorziet in een server- en een client kant. Waarbij de server gebouwd is met java en de client met js/html. 
 Bij de ontwikkeling van Geoide5 wordt gebruik gemaakt van het Play framework. 
@@ -36,8 +46,7 @@ Geoide wordt ontwikkeld met:
 Voor het builden van de projecten wordt de gradle plugin gebruikt:
 com.github.houbie:lesscss-gradle-plugin:1.0.3-less-1.7.0
 
-### Geoide5
-Geoide5 wordt ontwikkeld in 3 aparte projecten, met elk een eigen gitHub/SVN repositorie:
+`Geoide5` wordt ontwikkeld in 3 aparte projecten, met elk een eigen gitHub/SVN repositorie:
 * `geoide-commons` https://github.com/IDgis/geoide-commons
 * `geoide` repos.idgis.eu/cosurvey/geoide
 * `geoide-vfp` repos.idgis.eu/cosurvey/geoide-vfp
@@ -48,7 +57,7 @@ https://waffle.io/idgis/geoide-commons
 (technische)Issues van de CRS2/CA applicatie worden verzameld in een GitHub repositorie:
 https://github.com/IDgis/CRS2-develop
 
-_**geoide-commons**_
+### geoide-commons
 
 Het geoide-commons project bestaat uit play modules en aantal pure java modules:
 
@@ -73,11 +82,11 @@ Het geoide-commons project bestaat uit play modules en aantal pure java modules:
 * geoide-service
 * geoide-util
 
-_Opzetten ontwikkel omgeving_
+#### Opzetten ontwikkel omgeving
 
 TODO
 
-_Testen in otwikkel-omgeving_
+#### Testen in ontwikkel-omgeving
 
 De geoide-viewer module is bedoeld om nieuwe geoide-commons functionaliteit in een simpele viewer te kunnen testen. 
 Om de viewer te kunnen starten moet er een geoide-server actief zijn. Voor het starten van de service is een gradle project gemaakt: `geoide-app`
@@ -88,7 +97,7 @@ In application.conf moet worden verwezen naar kaart- en layer- en servicesconfig
 De viewer kan vervolgens gestart worden met:
 > gradlew --continuous :geoide-viewer:runPlayBinary
 
-**_geoide_**
+### geoide
 
 Het Geoide project bestaat uit 1 play project (de viewer voor CRS2/CA). 
 Het project bevat:
@@ -107,11 +116,11 @@ Het project bevat:
 * Viewer Controller voor opstarten Geoide viewer met of zonder test formulier
 * routes voor de geoide viewer incl routes uit commons projecten ( mapView, core, printService) 
 
-_Opzetten ontwikkel omgeving_
+#### Opzetten ontwikkel omgeving
 
 TODO
 
-_Testen in ontwikkel omgeving_
+#### Testen in ontwikkel omgeving
 
 Om de CRS2viewer te kunnen starten moet er een geoide-server actief zijn. Voor het starten van de service is een gradle project gemaakt: `geoide-web`
 
