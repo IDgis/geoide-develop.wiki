@@ -167,6 +167,12 @@ https://waffle.io/IDgis/geoide-admin
 Voor het builden van de Geoide5, geoide en geoide-vfp projecten wordt gebruik gemaakt van gradle. 
 Zie https://github.com/IDgis/CRS2-develop/wiki/Build--en-releaseinstructies
 
+
+## CRS2 Testomgeving
+
+## Installeren op productieomgeving
+Voor installatie bij een klant zie [[#blub]]
+
 ## Printen met Geoide5
 Zie P:\Geoide5\Printen\geoidePrintTO.odt voor een Technisch Ontwerp. Niet alle functionaliteit die in dit document wordt beschreven is gerealiseerd, zoals het printen van FeatureInfo of een Legenda werkt nog niet.
 
