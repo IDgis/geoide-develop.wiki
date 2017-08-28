@@ -24,7 +24,18 @@ In het (verouderde) plaatje P:/Geoide5/ProjectInrichting/overzicht projecten.gra
 
 Het oorspronkelijk idee van Geoide5 was om onderdelen zoveel mogelijk herbruikbaar te maken. Het idee was om functionaliteit te ontwikkelen als onafhankelijke pijlers. Voorbeelden van pijlers zijn bijv. Search, Identify, Legend of Printen. Afhankelijk van de applicatie eisen konden de verschillende pijlers al dan niet worden meegenomen in een uitrol.  Dit pijler mechanisme heeft in sommige gevallen geleid tot ingewikkelde constructies. Zo wordt op een aantal plekken gebruik gemaakt van het java Traits mechanisme "Traits give you the ability to compose and share behaviour in a clean and reusable way." Zie verder https://opencredo.com/traits-java-8-default-methods/
 
+
 ## Ontwikkel omgeving 
+Geoide wordt ontwikkeld met:
+* java8, akka v2.3 en play v2.4 
+* js met dojo v1.10
+(Omdat de dojo webjar nogal groot is, is er tbv geoide een subset van dojo als webjar gedeployed (nl.idgis.webjars:dojo-base:1.10.0-1)
+* html5,css2, less, bootstrap en font-awesome
+* ol3
+
+Voor het builden van de projecten wordt de gradle plugin gebruikt:
+com.github.houbie:lesscss-gradle-plugin:1.0.3-less-1.7.0
+
 ### Geoide5
 Geoide5 wordt ontwikkeld in 3 aparte projecten, met elk een eigen gitHub/SVN repositorie:
 * `geoide-commons` https://github.com/IDgis/geoide-commons
@@ -62,8 +73,9 @@ Het geoide-commons project bestaat uit play modules en aantal pure java modules:
 * geoide-util
 
 De geoide-viewer module is bedoeld om nieuwe geoide-commons functionaliteit in een simpele viewer te kunnen testen. 
-Om de viewer te kunnen starten moet er een geoide-server actief zijn. Voor het starten van de service is een gradle project gemaakt: `geoide-app `
+Om de viewer te kunnen starten moet er een geoide-server actief zijn. Voor het starten van de service is een gradle project gemaakt: 
 
+`geoide-app`
 Het commando “gradlew :geoide-app:run” start een geoide-service met de configuratie uit application.conf
 
 In application.conf moet worden verwezen naar kaart- en layer- en servicesconfiguratie. Ofwel als een map op de harde schijf, ofwel als url verwijzigen naar een draaiende GeoideComposer instantie.
