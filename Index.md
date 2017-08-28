@@ -5,8 +5,10 @@
 1. [Ontwikkel omgeving](#ontwikkel-omgeving)  
     1. [geoide-commons](#geoide-commons)
         1. [Opzetten ontwikkel omgeving](#opzetten-ontwikkel-omgeving)
-        1. [Testen in ontwikkel-omgeving](#testen-in-ontwikkel-omgeving
+        1. [Testen in ontwikkel-omgeving](#testen-in-ontwikkel-omgeving)
     1. [geoide](#geoide)
+        1. [Opzetten ontwikkel omgeving](#opzetten-ontwikkel-omgeving-1)
+        1. [Testen in ontwikkel-omgeving](#testen-in-ontwikkel-omgeving-1)
 
 
 
