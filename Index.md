@@ -17,6 +17,7 @@ Voor het configureren van kaarten voor de viewer is een meteor applicatie `Geoid
 In Github staat beschreven wat er nog verbetert zou kunnen worden tav geoide-commons
 https://github.com/IDgis/CRS2-develop/wiki/Verbeterpunten-Geoide-commons. Met name punt 3 maakt het gehele project waarschijnlijk (weer) een stuk eenvoudiger.
 
+Alle ontwerp documenten, plaatjes, en schattingen die in de loop van de tijd voor dit project gemaakt zijn te vinden in de map P:/Geoide5.
 
 ## Architectuur
 In het (verouderde) plaatje P:/Geoide5/ProjectInrichting/overzicht projecten.graphml staat een overzicht van de verschillende projecten in de oorspronkelijke opzet. De onderste laag in dit plaatje (CRS) is nooit gerealiseerd, bovendien zijn verschillende delen van de applicatie uit elkaar getrokken om de buildtijden in de hand te kunnen houden en om dependency-conflicten tussen play en deegree te omzeilen. Dit heeft tot gevolg gehad dat veel communicatie over een ingewikkeld Akka kanaal loopt. Om het ontwikkelen te vereenvoudigen is er een facade gebouwd geoide-remote genaamd. Zie voor een plaatje van de architectuur van deze oplossing: P:/Geoide5/remote api architecture.graphml
@@ -29,13 +30,50 @@ Geoide5 wordt ontwikkeld in 3 aparte projecten, met elk een eigen gitHub/SVN rep
 * `geoide-commons` https://github.com/IDgis/geoide-commons
 * `geoide` repos.idgis.eu/cosurvey/geoide
 * `geoide-vfp` repos.idgis.eu/cosurvey/geoide-vfp
-
-De issues van deze drie projecten worden gezamenlijk bijgehouden in een waffle board:
+ 
+De issues van deze drie projecten worden bijgehouden in een gezamenlijk waffle board:
 https://waffle.io/idgis/geoide-commons
 
+Voor (technische)Issues van de CRS2/CA applicatie worden verzameld in een GitHub repositorie:
+https://github.com/IDgis/CRS2-develop
+
+_**geoide-commons**_
+Het geoide-commons project bestaat uit play modules en aantal pure java modules:
+`play modules:`
+* geoide-core
+* geoide-mapview
+* geoide-print-service
+* geoide-toc
+* geoide-viewer
+`pure java modules:`
+* geoide-config
+* geoide-document-cache
+* geoide-domain
+* geoide-http-client
+* geoide-layer
+* geoide-main
+* geoide-map
+* geoide-ogc-client
+* geoide-print
+* geoide-remote
+* geoide-service
+* geoide-util
+
+De geoide-viewer module is bedoeld om nieuwe functionaliteit in een simpele viewer te kunnen testen.  
+
+
 ### Geoide-admin (GeoideComposer)
+Geoide-admin is gebouwd met meteorjs. Naast de geoide-admin GitHub repositorie is er een repositorie voor de deployment van geoide-admin.
+* `GeoideComposer` https://github.com/IDgis/geoide-admin
+* deployment https://github.com/IDgis/geoide-admin-deployment
+
+De GeoideComposer issues worden bijgehouden in een waffle board:
+https://waffle.io/IDgis/geoide-admin
 
 ## Builden en releasen
+### Geoide5
+Voor het builden van de Geoide5 projecten wordt gebruik gemaakt van gradle. Zie hiervoor
+https://github.com/IDgis/CRS2-develop/wiki/Gradle-buildinstructies.
 
 ## Wrappen 
 
