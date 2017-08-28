@@ -17,7 +17,7 @@ Voor het configureren van kaarten voor de viewer is een meteor applicatie `Geoid
 In Github staat beschreven wat er nog verbetert zou kunnen worden tav geoide-commons
 https://github.com/IDgis/CRS2-develop/wiki/Verbeterpunten-Geoide-commons. Met name punt 3 maakt het gehele project waarschijnlijk (weer) een stuk eenvoudiger.
 
-Alle ontwerp documenten, plaatjes, en schattingen die in de loop van de tijd voor dit project gemaakt zijn te vinden in de map P:/Geoide5.
+Alle ontwerp documenten, plaatjes, en schattingen die in de loop van de tijd voor dit project gemaakt zijn te vinden in de map P:\Geoide5.
 
 ## Architectuur
 In het (verouderde) plaatje P:/Geoide5/ProjectInrichting/overzicht projecten.graphml staat een overzicht van de verschillende projecten in de oorspronkelijke opzet. De onderste laag in dit plaatje (CRS) is nooit gerealiseerd, bovendien zijn verschillende delen van de applicatie uit elkaar getrokken om de buildtijden in de hand te kunnen houden en om dependency-conflicten tussen play en deegree te omzeilen. Dit heeft tot gevolg gehad dat veel communicatie over een ingewikkeld Akka kanaal loopt. Om het ontwikkelen te vereenvoudigen is er een facade gebouwd geoide-remote genaamd. Zie voor een plaatje van de architectuur van deze oplossing: P:/Geoide5/remote api architecture.graphml
@@ -152,6 +152,8 @@ Voor het builden van de Geoide5, geoide en geoide-vfp projecten wordt gebruik ge
 Zie https://github.com/IDgis/CRS2-develop/wiki/Build--en-releaseinstructies
 
 ## Printen met Geoide5
+Zie P:\Geoide5\Printen\geoidePrintTO.odt voor een Technisch Ontwerp. Niet alle functionaliteit die in dit document wordt beschreven is gerealiseerd, zoals het printen van FeatureInfo of een Legenda werkt nog niet.
+
 Voor het printen met Geoide5 worden html templates gebruikt. Voor een instructie voor het maken van de templates zie:
 https://github.com/IDgis/CRS2-develop/wiki/Printtemplates-configuratie-instructie
 
