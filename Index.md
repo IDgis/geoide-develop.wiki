@@ -30,7 +30,7 @@ Geoide wordt ontwikkeld met:
 * java8, akka v2.3 en play v2.4 
 * js met dojo v1.10
 (Omdat de dojo webjar nogal groot is, is er tbv geoide een subset van dojo als webjar gedeployed (nl.idgis.webjars:dojo-base:1.10.0-1)
-* html5,css2, less, bootstrap en font-awesome
+* html5, css2, less, bootstrap en font-awesome
 * ol3
 
 Voor het builden van de projecten wordt de gradle plugin gebruikt:
