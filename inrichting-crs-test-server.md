@@ -1,15 +1,24 @@
 ## Inrichting geoide-crs testomgeving 
 
-**app:httppoort:playAkka:serviceAkka:deegreepoort:dbnaam**
+
 
 > crs-geoide-limburg:9000:2552:2553:8081:LIMBURG
+
 Omgeving bedoeld voor geoide-crs2 demo/test door Meulenkamp
+
 > crs-geoide-test:9001:2568:2569:8090:variabel
+
 Omgeving bedoeld voor geoide test door IDgis
+
 > geoide-ca-demo:9081:2775:2576:8092:CA3DEMO
+
 Omgeving bedoeld voor geoide-ca demo/test door Meulenkamp
-> geoide-web
+
+> geoide-web:9003:2572:2573:nvt:nvt
+
 Omgeving bedoeld voor geoide demo door IDgis (niet VFP versie)
+
+*)app naam :http poort:play Akka poort:service Akka poort:deegree poort:dbnaam
 
 limburg omgeving werkt met een GeoideComposer op localhost:3030
 test omgeving werkt met een Geoide-Composer op localhost:3050
