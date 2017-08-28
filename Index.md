@@ -9,6 +9,8 @@
     1. [geoide](#geoide)
         1. [Opzetten ontwikkel omgeving](#opzetten-ontwikkel-omgeving-1)
         1. [Testen in ontwikkel-omgeving](#testen-in-ontwikkel-omgeving-1)
+    1. [geoide-vfp}(#geoide-vfp)
+1. [Builden en releasen](#builden-en-releasen)
 
 
 
@@ -135,7 +137,7 @@ In application.conf moet worden verwezen naar kaart- en layer- en servicesconfig
 De viewer kan vervolgens gestart worden met:
 > gradlew --continuous :geoide-web:runPlayBinary --stacktrace
 
-**_geoide-vfp_**
+### geoide-vfp
 
 Wrapper project voor het maken van distributies voor CRS2 en CA. Recentelijk is er aan dit project niets meer ontwikkeld.
 
