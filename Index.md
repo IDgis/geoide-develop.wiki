@@ -49,6 +49,7 @@ https://waffle.io/idgis/geoide-commons
 https://github.com/IDgis/CRS2-develop
 
 _**geoide-commons**_
+
 Het geoide-commons project bestaat uit play modules en aantal pure java modules:
 
 `play modules:`
@@ -72,14 +73,14 @@ Het geoide-commons project bestaat uit play modules en aantal pure java modules:
 * geoide-service
 * geoide-util
 
-Opzetten ontwikkel omgeving
+_Opzetten ontwikkel omgeving_
+
 TODO
 
 _Testen in otwikkel-omgeving_
-De geoide-viewer module is bedoeld om nieuwe geoide-commons functionaliteit in een simpele viewer te kunnen testen. 
-Om de viewer te kunnen starten moet er een geoide-server actief zijn. Voor het starten van de service is een gradle project gemaakt: 
 
-`geoide-app`
+De geoide-viewer module is bedoeld om nieuwe geoide-commons functionaliteit in een simpele viewer te kunnen testen. 
+Om de viewer te kunnen starten moet er een geoide-server actief zijn. Voor het starten van de service is een gradle project gemaakt: `geoide-app`
 Het commando “gradlew :geoide-app:run” start een geoide-service met de configuratie uit application.conf
 
 In application.conf moet worden verwezen naar kaart- en layer- en servicesconfiguratie. Ofwel als een map op de harde schijf, ofwel als url verwijzigen naar een draaiende GeoideComposer instantie.
@@ -88,6 +89,7 @@ De viewer kan vervolgens gestart worden met:
 > gradlew --continuous :geoide-viewer:runPlayBinary
 
 **_geoide_**
+
 Het Geoide project bestaat uit 1 play project (de viewer voor CRS2/CA). 
 Het project bevat:
 * een API klasse 
@@ -106,9 +108,11 @@ Het project bevat:
 * routes voor de geoide viewer incl routes uit commons projecten ( mapView, core, printService) 
 
 _Opzetten ontwikkel omgeving_
+
 TODO
 
 _Testen in ontwikkel omgeving_
+
 Om de CRS2viewer te kunnen starten moet er een geoide-server actief zijn. Voor het starten van de service is een gradle project gemaakt: `geoide-web`
 
 Het commando “gradlew :geoide-web-service:run” start een geoide-service met de configuratie uit application.conf. Dit project bevat ook een aantal java klassen die specifieke CRS2 functionaliteit aan de geoide-server toevoegen:
@@ -120,15 +124,8 @@ In application.conf moet worden verwezen naar kaart- en layer- en servicesconfig
 De viewer kan vervolgens gestart worden met:
 > gradlew --continuous :geoide-web:runPlayBinary --stacktrace
 
-### Geoide-admin (GeoideComposer)
-Geoide-admin is gebouwd met meteorjs. Naast de geoide-admin GitHub repositorie is er een repositorie voor de deployment van geoide-admin.
-* `GeoideComposer` https://github.com/IDgis/geoide-admin
-* deployment https://github.com/IDgis/geoide-admin-deployment
-
-De GeoideComposer issues worden bijgehouden in een waffle board:
-https://waffle.io/IDgis/geoide-admin
-
 **_geoide-vfp_**
+
 Wrapper project voor het maken van distributies voor CRS2 en CA. Recentelijk is er aan dit project niets meer ontwikkeld.
 
 Het project valt uiteen in de volgende onderdelen:
@@ -142,6 +139,13 @@ geoide-vfp bevat:
 * default configuratie voor crs/ca
 * wrapper voor windows om geoide-crs als windows service te kunnen draaien
 
+### Geoide-admin (GeoideComposer)
+Geoide-admin is gebouwd met meteorjs. Naast de geoide-admin GitHub repositorie is er een repositorie voor de deployment van geoide-admin.
+* `GeoideComposer` https://github.com/IDgis/geoide-admin
+* deployment https://github.com/IDgis/geoide-admin-deployment
+
+De GeoideComposer issues worden bijgehouden in een waffle board:
+https://waffle.io/IDgis/geoide-admin
 
 ## Builden en releasen
 Voor het builden van de Geoide5, geoide en geoide-vfp projecten wordt gebruik gemaakt van gradle. 
