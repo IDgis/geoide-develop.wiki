@@ -23,9 +23,17 @@ In het (verouderde) plaatje P:/Geoide5/ProjectInrichting/overzicht projecten.gra
 
 Het oorspronkelijk idee van Geoide5 was om onderdelen zoveel mogelijk herbruikbaar te maken. Het idee was om functionaliteit te ontwikkelen als onafhankelijke pijlers. Voorbeelden van pijlers zijn bijv. Search, Identify, Legend of Printen. Afhankelijk van de applicatie eisen konden de verschillende pijlers al dan niet worden meegenomen in een uitrol.  Dit pijler mechanisme heeft in sommige gevallen geleid tot ingewikkelde constructies. Zo wordt op een aantal plekken gebruik gemaakt van het java Traits mechanisme "Traits give you the ability to compose and share behaviour in a clean and reusable way." Zie verder https://opencredo.com/traits-java-8-default-methods/
 
-
-
 ## Ontwikkel omgeving 
+### Geoide5
+Geoide5 wordt ontwikkeld in 3 aparte projecten, met elk een eigen gitHub/SVN repositorie:
+* `geoide-commons` https://github.com/IDgis/geoide-commons
+* `geoide` repos.idgis.eu/cosurvey/geoide
+* `geoide-vfp` repos.idgis.eu/cosurvey/geoide-vfp
+
+De issues van deze drie projecten worden gezamenlijk bijgehouden in een waffle board:
+https://waffle.io/idgis/geoide-commons
+
+### Geoide-admin (GeoideComposer)
 
 ## Builden en releasen
 
