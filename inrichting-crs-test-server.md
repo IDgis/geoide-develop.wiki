@@ -28,5 +28,5 @@ geoide-web omgeving werkt met een Geoide-Composer op localhost:3060
 
 De geoide web omgeving is van buiten te benaderen met http://viewer-demo.geoide.nl/geoide/demo-ozhz-publiek-ev (laatste deel url is de kaartnaam) en http://composer-demo.geoide.nl/
 
-Voor de Geoide-composer omgevingen is op de test server een speciale gebruiker aangemaakt waarbinnen meteor en mongo-db zijn geïnstalleerd en een drietal composer instanties.
+Voor de Geoide-composer omgevingen is op de test server een speciale gebruiker (ComposerMeteor) aangemaakt waarbinnen meteor en mongo-db zijn geïnstalleerd en een drietal composer instanties.
 
