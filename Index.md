@@ -46,6 +46,7 @@ Het geoide-commons project bestaat uit play modules en aantal pure java modules:
 * geoide-print-service
 * geoide-toc
 * geoide-viewer
+
 `pure java modules:`
 * geoide-config
 * geoide-document-cache
@@ -60,8 +61,15 @@ Het geoide-commons project bestaat uit play modules en aantal pure java modules:
 * geoide-service
 * geoide-util
 
-De geoide-viewer module is bedoeld om nieuwe functionaliteit in een simpele viewer te kunnen testen.  
+De geoide-viewer module is bedoeld om nieuwe geoide-commons functionaliteit in een simpele viewer te kunnen testen. 
+Om de viewer te kunnen starten moet er een geoide-server actief zijn. Voor het starten van de service is een gradle project gemaakt: `geoide-app `
 
+Het commando “gradlew :geoide-app:run” start een geoide-service met de configuratie uit application.conf
+
+In application.conf moet worden verwezen naar kaart- en layer- en servicesconfiguratie. Ofwel als een map op de harde schijf, ofwel als url verwijzigen naar een draaiende GeoideComposer instantie.
+
+De viewer kan vervolgens gestart worden met:
+> gradlew --continuous :geoide-viewer:runPlayBinary
 
 ### Geoide-admin (GeoideComposer)
 Geoide-admin is gebouwd met meteorjs. Naast de geoide-admin GitHub repositorie is er een repositorie voor de deployment van geoide-admin.
