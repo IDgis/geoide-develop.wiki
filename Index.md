@@ -11,8 +11,8 @@
         1. [Testen in ontwikkel-omgeving](#testen-in-ontwikkel-omgeving-1)
     1. [geoide-vfp](#geoide-vfp)
 1. [Builden en releasen](#builden-en-releasen)
-1. [CRS2 Testomgeving]
-1. [Installeren op productieomgeving]
+1. [CRS2 Testomgeving](#crs2-testomgeving)
+1. [Installeren op productieomgeving](#installeren-op-productieomgeving)
 1. [Printen met Geoide5](#printen-met-geoide5)
 
 
@@ -165,13 +165,13 @@ https://waffle.io/IDgis/geoide-admin
 
 ## Builden en releasen
 Voor het builden van de Geoide5, geoide en geoide-vfp projecten wordt gebruik gemaakt van gradle. 
-Zie https://github.com/IDgis/CRS2-develop/wiki/Build--en-releaseinstructies
+Zie [[Build- en releaseinstructies]]
 
 
 ## CRS2 Testomgeving
 
 ## Installeren op productieomgeving
-Voor installatie bij een klant zie [[Instructie installatie van Geoide-CRS en -CA vanaf v1.0.8]]
+Voor installatie bij een klant zie [[Instructie installatie van Geoide CRS en CA vanaf v1.0.8]]
 
 ## Printen met Geoide5
 Zie P:\Geoide5\Printen\geoidePrintTO.odt voor een Technisch Ontwerp. Niet alle functionaliteit die in dit document wordt beschreven is gerealiseerd, zoals het printen van FeatureInfo of een Legenda werkt nog niet.
