@@ -91,7 +91,7 @@ Het geoide-commons project bestaat uit play modules en aantal pure java modules:
 
 #### Opzetten ontwikkel omgeving
 Check de master branch uit vanuit gitHub in de lokale IDE (bijv Eclipse). Zie verder 
-[[Build en releaseinstructies]] om het project te kunnen builden
+[[Build- en releaseinstructies]] om het project te kunnen builden
 
 #### Testen in ontwikkel-omgeving
 
@@ -125,7 +125,8 @@ Het project bevat:
 
 #### Opzetten ontwikkel omgeving
 
-TODO
+Check de master branch uit vanuit SVN in de lokale IDE (bijv Eclipse). Zie verder 
+[[Build- en releaseinstructies]] om het project te kunnen builden
 
 #### Testen in ontwikkel omgeving
 
@@ -147,6 +148,9 @@ Wrapper project voor het maken van distributies voor CRS2 en CA. Recentelijk is 
 Het project valt uiteen in de volgende onderdelen:
 * crs-deegree
 * geoide-vfp
+
+Check de master branch uit vanuit SVN in de lokale IDE (bijv Eclipse). Zie verder 
+[[Build- en releaseinstructies]] om het project te kunnen builden.
 
 crs-deegree bevat code om deegree uit te breiden met een zogenaamde crs-sql-featurestore. Dit is een dynamische sql feature store die kan worden geparametriseerd met een query en een envelope.
 
