@@ -34,9 +34,10 @@ De nieuwe versie staat naast de oude versie van de viewer programmatuur.
    `geoide.service.components.imageProvider.dir = "C:/geoide-crs-config/images"`
  
    ***
-1. Kopieer alle images (*.png) uit de map geoide-crs-config/maps naar geoide-crs-config/images
 5. Open een command prompt als administrator en navigeer naar de bin folder van de nieuwe geoide-viewer programmatuur (/geoide-vfp-{nieuwe-versie}/bin) 
 6. Installeer de windows service en start deze: ``geoide-vfp install`` en ``geoide-vfp start``.
+7. Pas de hostnaam aan bij de crs wms en wfs service in Geoide-Composer.
+8. Pas de url van de brtachtergrondkaart en luchtfoto aan conform de aanwijzingen van PDOK
 
 1. Test de nieuwe viewer in CRS2
    * Controleer de versie dmv het about knopje in de viewer
