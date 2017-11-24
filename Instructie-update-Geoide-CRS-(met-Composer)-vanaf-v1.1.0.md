@@ -1,5 +1,5 @@
 ### Inleiding
-Deze instructie is een aanvulling op [de instructie van Geoide CRS zonder Composer](https://github.com/IDgis/CRS2-develop/wiki/Instructie-installatie-van-Geoide-CRS-v1.0.1-bij-een-CRS-klant). Zie voor installatie van Java, instellen van het conf-bestand, e.d. de instructie voor installatie zonder Composer.
+Deze instructie is een aanvulling op [de instructie van Geoide CRS zonder Composer](https://github.com/IDgis/CRS2-develop/wiki/Instructie-installatie-van-Geoide-CRS-v1.0.1-bij-een-CRS-klant). Zie voor installatie van Java, instellen van het conf-bestand, e.d. die instructie voor installatie zonder Composer.
 
 ### De installatieset voor de update van Geoide CRS bestaat uit: 
 
