@@ -45,7 +45,7 @@ Het project ``geoide`` en de deelprojecten (``geoide-web`` en ``geoide-web-servi
 ## Releasen
 
 Er wordt nog niet voorzien in een automatische releaseprocedure, het versienummer van Geoide is voor handmatig releasen echter te bewerken door deze in de ``build.gradle`` op het hoofdniveau aan te passen. Zorg ook dat de juiste geoideCommonsVersion staat geconfigureerd. Verdere aanpassingen zijn niet nodig. Voer vervolgens het commando ``gradlew clean uploadArtifacts`` uit om de applicatie te deployen naar Nexus. SNAPSHOT versie worden in Nexus overschreven een release versie (zonder SNAPSHOT) kan maar één keer naar Nexus worden geschreven.
-Bij een nieuwe (niet snapshot release) moet er handmatig in SVN een nieuwe (release)tag gemaakt worden.
+Bij een nieuwe (niet snapshot release) moet er handmatig in gitHub een nieuwe (release)tag gemaakt worden.
 
 # Geoide vfp
 
