@@ -53,11 +53,14 @@ Geoide wordt ontwikkeld met:
 Voor het builden van de projecten wordt de gradle plugin gebruikt:
 com.github.houbie:lesscss-gradle-plugin:1.0.3-less-1.7.0
 
-`Geoide5` wordt ontwikkeld in 3 aparte projecten, met elk een eigen gitHub/SVN repositorie:
+`Geoide5` wordt ontwikkeld in 4 aparte projecten, met elk eigen gitHub repositories:
 * `geoide-commons` https://github.com/IDgis/geoide-commons
-* `geoide` repos.idgis.eu/cosurvey/geoide
-* `geoide-vfp` repos.idgis.eu/cosurvey/geoide-vfp
- 
+* `geoide-web` https://github.com/IDgis/geoide-web
+* `geoide-web-service` https://github.com/IDgis/geoide-web-service
+* `geoide-vfp` https://github.com/IDgis/geoide-vfp
+
+De trunk van geoide-web, geoide-web-service en geoide-vfp zijn van een svn repository naar github gemigreerd. (Oude) tags en branches zijn nog terug te vinden in svn ('repos.idgis.eu/cosurvey')
+
 De issues van deze drie projecten worden bijgehouden in een gezamenlijk waffle board:
 https://waffle.io/idgis/geoide-commons
 
@@ -125,7 +128,7 @@ Het project bevat:
 
 #### Opzetten ontwikkel omgeving
 
-Check de master branch uit vanuit SVN in de lokale IDE (bijv Eclipse). Zie verder 
+Check de master branch uit vanuit gitHub in de lokale IDE (bijv Eclipse). Zie verder 
 [[Build- en releaseinstructies]] om het project te kunnen builden
 
 #### Testen in ontwikkel omgeving
@@ -149,7 +152,7 @@ Het project valt uiteen in de volgende onderdelen:
 * crs-deegree
 * geoide-vfp
 
-Check de master branch uit vanuit SVN in de lokale IDE (bijv Eclipse). Zie verder 
+Check de master branch uit vanuit gitHub in de lokale IDE (bijv Eclipse). Zie verder 
 [[Build- en releaseinstructies]] om het project te kunnen builden.
 
 crs-deegree bevat code om deegree uit te breiden met een zogenaamde crs-sql-featurestore. Dit is een dynamische sql feature store die kan worden geparametriseerd met een query en een envelope.
