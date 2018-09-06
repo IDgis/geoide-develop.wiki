@@ -4,21 +4,24 @@
 
 - ``geoide-vfp-[versie]-[crs/ca]-config.zip``: zip file met default viewer en services configuratie files
 
-- ``mapbrowser_64.reg`` / ``mapbrowser_32.reg``
 
 De Geoide programmatuur is voor CRS en CA identiek. Alleen de kaartconfiguratie in geoide-vfp-[versie]-[crs/ca]-config.zip is verschillend voor beide applicaties. Overal waar hieronder CRS staat kan ook CA worden gelezen, behalve de vetgedrukte vermeldingen van CRS
 
 ### Installatie JRE
 
-Geoide CRS vereist een installatie van de 64 bits Java JRE 1.8 of hoger. Deze dient geïnstalleerd te worden conform de instructies van Oracle.
+Geoide CRS vereist een installatie van de 64 bits Java JRE 1.8 of hoger. Vanwege de vereiste PKI-certificaten van de overheid die niet aanwezig zijn in de Java van Oracle maar wel in die van Azul, gebruiken we de ZULU versie van java:
+https://www.azul.com/downloads/zulu/zulu-windows/
+
+Deze dient geïnstalleerd te worden conform de installatiehandleidingvan Azul: http://zulu.org/zulu-community/zuludocs/.
+Het is van belang om JAVA_HOME en de PATH variabelen goed in te stellen. Lees hiervoor het "Post Installation Tasks" hoofdstuk van de installatiehandleiding van Azul.
 
 Na installatie kan in een commandprompt / opdrachtprompt worden nagegaan dat de juiste versie is geïnstalleerd:
 
 ```
 C:\>java -version
-java version "1.8.0_31"
-Java(TM) SE Runtime Environment (build 1.8.0_31-b13)
-Java HotSpot(TM) 64-Bit Server VM (build 25.31-b07, mixed mode)
+openjdk version "1.8.0_131"
+OpenJDK Runtime Environment (Zulu 8.21.0.1-win64) (build 1.8.0_131-b11)
+OpenJDK 64-Bit Server VM (Zulu 8.21.0.1-win64) (build 25.131-b11, mixed mode)
 ```
 
 Hier behoort tenminste Java versie 1.8 te worden teruggemeld.
@@ -26,20 +29,28 @@ Hier behoort tenminste Java versie 1.8 te worden teruggemeld.
 ### Uitpakken installatieset
 Onderstaande stappen hebben betrekking op het initieel installeren van de productieomgeving. Zie voor het installeren van een update onder het kopje **Updateinstructies** en voor het installeren van een testomgeving onder het kopje **Installatie aparte testomgeving**
 
+De standaardconfiguratie gaat ervan uit dat de mappen worden aangemaakt in de root van de C-schijf.
+
 1. Maak een map geoide-vfp op een schijf op de server
 1. Pak geoide-vfp-[versie].zip uit in deze map 
-1. Maak een map geoide-vfp/conf
-1. Kopieer de file **crs**-geoide-default.conf uit de map geoide-vfp/geoide-vfp-[versie] naar de map geoide-vfp/conf
+1. Maak een map geoide-vfp\conf
+1. Kopieer de file **crs**-geoide-default.conf uit de map geoide-vfp\geoide-vfp-[versie] naar de map geoide-vfp\conf
 1. hernoem de file **crs**-geoide-default.conf naar **crs**-geoide.conf
 1. Maak een map geoide-crs-config op een schijf op de server
 1. Pak geoide-vfp-[versie]-[crs/ca]-config.zip uit in deze map 
 
+Als het goed is heb je nu de volgende mappen/bestanden:
+C:\geoide-vfp\conf\crs-geoide.conf
+C:\geoide-vfp\geoide-vfp-versie\[bin, etc, lib, ...]
+C:\geoide-vfp-config\[crs-deegree-webservices, images, maps, templates]
+
+
 ### Geoide Configuratie
 
-De geoide applicatie wordt geconfigureerd door middel van het geoide-**crs**.conf bestand in de ``geoide-crs/conf``-map.
+De geoide applicatie wordt geconfigureerd door middel van het **crs**-geoide.conf bestand in de ``geoide-vfp/conf``-map.
 Wijzig de de settings in de configuratie file. Zie hiervoor onderstaande instructies en/of de commentaarregels in de config file.
 
-- ``crs.serviceEndpointBase`` De hostnaam en poort naar de kaartservice (WMS WFS), default "localhost:8080". De verwijzing naar localhost moet altijd worden aangepast naar de hostnaam van de server waarop geoide-crs geïnstalleerd wordt. Het poortnummer hoeft alleen aangepast als dit nummer al in gebruik is.
+- ``crs.serviceEndpointBase`` De hostnaam en poort naar de kaartservice (WMS WFS), default "localhost:8080". De verwijzing naar localhost moet altijd worden aangepast naar de hostnaam van de server waarop geoide-vfp geïnstalleerd wordt. Het poortnummer hoeft alleen aangepast als dit nummer al in gebruik is. Als dit niet wordt gedaan, werkt de service wel lokaal, maar niet vanaf buiten.
 
 - ``geoide.service.components.print.templatepath`` Het pad op de server naar de print templates
 
@@ -98,6 +109,9 @@ Verder moeten zowel de terminal/citrix server als de server waarop geoide-vfp dr
 ![Geoide-CRS-netwerkkoppelingen](http://support.idgis.eu/CRS2/Geoide-CRS-netwerkkoppelingen_v0.1.8.svg)
 
 ### Internet Explorer configureren
+
+
+- ``mapbrowser_64.reg`` / ``mapbrowser_32.reg``: Deze zijn te vinden in de map Meulenkamp.
 
 Deze stappen moeten worden uitgevoerd op de machine waarop de CRS/CA applicatie draait.
 
