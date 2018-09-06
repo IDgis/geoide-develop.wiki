@@ -1,3 +1,18 @@
+### Inhoudsopgave:
+- Onderdelen
+- Installatie JRE
+- Uitpakken bestanden Geoide
+- Geoide Configuratie
+- Degree webservice configuratie
+- Installeren Geoide service
+- Netwerkinstellingen
+- Internet Explorer configureren
+- Testen van de installatie
+- Viewer url doorgeven aan CRS
+- Windows services afhankelijkheden
+- Installatie aparte testomgeving
+- Updateinstructies
+
 ### De installatieset van Geoide CRS/CA bestaat uit de volgende onderdelen:
 
 - ``geoide-vfp-[versie].zip``: distributie van de geoide viewer
@@ -5,7 +20,7 @@
 - ``geoide-vfp-[versie]-[crs/ca]-config.zip``: zip file met default viewer en services configuratie files
 
 
-De Geoide programmatuur is voor CRS en CA identiek. Alleen de kaartconfiguratie in geoide-vfp-[versie]-[crs/ca]-config.zip is verschillend voor beide applicaties. Overal waar hieronder CRS staat kan ook CA worden gelezen, behalve de vetgedrukte vermeldingen van CRS
+De Geoide programmatuur is voor CRS en CA identiek. Vandaar zie je vaak CRS staan. Dit kan geen kwaad. Alleen de kaartconfiguratie in geoide-vfp-[versie]-[crs/ca]-config.zip is verschillend voor beide applicaties. 
 
 ### Installatie JRE
 
@@ -26,7 +41,7 @@ OpenJDK 64-Bit Server VM (Zulu 8.21.0.1-win64) (build 25.131-b11, mixed mode)
 
 Hier behoort tenminste Java versie 1.8 te worden teruggemeld.
 
-### Uitpakken installatieset
+### Uitpakken bestanden Geoide
 Onderstaande stappen hebben betrekking op het initieel installeren van de productieomgeving. Zie voor het installeren van een update onder het kopje **Updateinstructies** en voor het installeren van een testomgeving onder het kopje **Installatie aparte testomgeving**
 
 De standaardconfiguratie gaat ervan uit dat de mappen worden aangemaakt in de root van de C-schijf.
@@ -34,8 +49,8 @@ De standaardconfiguratie gaat ervan uit dat de mappen worden aangemaakt in de ro
 1. Maak een map geoide-vfp op een schijf op de server
 1. Pak geoide-vfp-[versie].zip uit in deze map 
 1. Maak een map geoide-vfp\conf
-1. Kopieer de file **crs**-geoide-default.conf uit de map geoide-vfp\geoide-vfp-[versie] naar de map geoide-vfp\conf
-1. hernoem de file **crs**-geoide-default.conf naar **crs**-geoide.conf
+1. Kopieer de file crs-geoide-default.conf uit de map geoide-vfp\geoide-vfp-[versie] naar de map geoide-vfp\conf
+1. hernoem de file crs-geoide-default.conf naar crs-geoide.conf
 1. Maak een map geoide-crs-config op een schijf op de server
 1. Pak geoide-vfp-[versie]-[crs/ca]-config.zip uit in deze map 
 
@@ -47,7 +62,7 @@ Als het goed is heb je nu de volgende mappen/bestanden:
 
 ### Geoide Configuratie
 
-De geoide applicatie wordt geconfigureerd door middel van het **crs**-geoide.conf bestand in de ``geoide-vfp/conf``-map.
+De geoide applicatie wordt geconfigureerd door middel van het crs-geoide.conf bestand in de ``geoide-vfp/conf``-map.
 Wijzig de de settings in de configuratie file. Zie hiervoor onderstaande instructies en/of de commentaarregels in de config file.
 
 - Let vooral op de paden. Deze moeten verwijzen naar de aangemaakte mappen in C:\geoide-vfp-config\
@@ -84,11 +99,11 @@ Onderstaande poortnummers moeten alleen aangepast worden als deze poortnummers a
 
 Na correctie van eventuele fouten in de configuratie kan worden volstaan met het herstarten van de Windows service (zie hierna).
 
-### Configuratie van viewer en services
+### Degree webservice configuratie
 In de map geoide-vfp-config staan de configuratie bestanden voor viewer en de WMS/WFS services. Deze configuratie bestanden kunnen, indien nodig, aangepast worden (voor bijvoorbeeld extra kaartlagen in de kaartviewer of voor styling van de WMS lagen). Wanneer de klant een eigen logo wenst, kopieer dan een *.png bestand naar de map  templates. Hernoem dit bestand logo.png, waarbij het oude logo.png bestand kan worden overschreven of verwijderd.
  
 
-### Installeren service
+### Installeren Geoide service
 Geoide wordt geïnstalleerd als Windows service. Hiervoor zijn scripts meegeleverd.
 
 De Windows-service behorende bij de viewerapplicatie wordt beheerd middels een batch-file (geoide-vfp.bat).
@@ -105,7 +120,6 @@ De poorten ``http.port`` en ``crs/services/port`` moeten toegankelijk zijn vanaf
 Verder moeten zowel de terminal/citrix server als de server waarop geoide-vfp draait, toegang tot het Internet hebben, in ieder geval tot geodata.nationaalgeoregister.nl en geodata1.nationaalgeoregister.nl. Als deze domeinen niet toegankelijk zijn in Internet Explorer (blocked website) voeg deze domeinen dan toe in Internet Explorer aan de "Trusted Sites Zone".
 
 ### Internet Explorer configureren
-
 Deze stappen moeten worden uitgevoerd op de machine waarop de CRS/CA applicatie draait.
 
 1. Log in als system administrator
@@ -115,6 +129,25 @@ Deze stappen moeten worden uitgevoerd op de machine waarop de CRS/CA applicatie 
 3. Voeg in IE de servernaam van de server waarop de CRS viewer draait, toe aan de lijst met vertrouwde websites
 4. Schakel in IE de optie "Intranetsites met de compatibiliteitsweergave weergeven" **uit**.
 
+### Testen van de installatie
+De viewerinstallatie kan lokaal worden getest door de volgende URL te openen in een Internet Explorer venster: http://localhost:[poort]/geoide/test/afdelingen, waarbij het poortnummer overeenkomt met de http.port uit de configuratie. 
+
+bijv. _http://localhost:9000/geoide/test/afdelingen_
+
+Daarnaast is het aan te bevelen om te testen of de geoide-vfp viewer toegankelijk is vanaf de terminal-server en/of werkstation waarop CRS/CA draait, door op dat systeem in te loggen en bovenstaande url in Internet Explorer in te voeren. Met dit verschil dat i.p.v. localhost de hostnaam van de server waarop de geoide-vfp viewer draait, wordt gebruikt.
+
+Bij eventuele problemen kan de oorzaak waarschijnlijk worden gevonden in de log bestanden in de map geoide-vfp-[versie]/logs
+
+### Viewer url doorgeven aan CRS
+Geef de url naar de viewer, zijnde _http://[localhost|servernaam]:[port]/geoide_, door aan Meulenkamp Automatisering.
+
+***
+### Windows services afhankelijkheden
+Bij een herstart van de server machine worden de windows services automatisch herstart. Wanneer de database en geoide-vfp service beide op eenzelfde server geïnstalleerd staan, kan het voorkomen dat de database service nog niet in de lucht is terwijl geoide-vfp probeert te starten. Dit resulteert in het niet juist starten van de geoide-kaartlaag services waardoor het kaartbeeld in CRS/CA leeg blijft. Om dit te voorkomen kun je de geoide-vfp service laten dependen op de databaseservice (bv. MSSQLSERVER) om te bewerkstelligen dat de service pas start als de database service klaar is.
+
+In deze link staat beschreven hoe dit in zijn werk gaat:
+[ https://support.microsoft.com/en-us/kb/193888]( https://support.microsoft.com/en-us/kb/193888)
+
 ***
 ### Installatie aparte testomgeving
 
@@ -122,44 +155,30 @@ Deze stappen moeten worden uitgevoerd op de machine waarop de CRS/CA applicatie 
 De naam van de batchfile is de naam van de te registreren service (geoide-vfp). Het is mogelijk om meerdere services op eenzelfde machine te registreren, volg hiervoor onderstaande stappen:
 
 Installeren van een service met de naam geoide-vfp-test:
-- Installeer de viewer software uit ``crs-geoide-[versie]-distribution-crs.zip`` in de aparte/nieuwe map geoide-crs-test 
-- Installeer de configuratie ``geoide-vfp-[versie]-crs-config.zip`` in de aparte/nieuwe map geoide-crs-test-config
+- Installeer de viewer software uit ``geoide-vfp-[versie].zip`` in de aparte/nieuwe map geoide-vfp-test 
+- Installeer de configuratie ``geoide-vfp-[versie]-[crs/ca]-config.zip`` in de aparte/nieuwe map geoide-vfp-test-config
+- Hernoem de map C:\geoide-vfp-test-config\crs-deegree-webservice naar C:\geoide-vfp-test-config\crs-deegree-webservice-test.
+- Verander ``crs.services.contexts.crsDeegreeWebservices.path`` naar de aangepaste mapnaam: '/crs-deegree-webservice-test'
 - Configureer de applicatie zoals hierboven aangegeven voor de productieomgeving. Let er met name op dat de gebruikte poortnummers niet hetzelfde mogen zijn als die van de productieomgeving. Dus wijzig de default poortnummers 9000, 8080, 2552 en 2553 in niet in gebruik zijnde poortnummers.
-- Vul ook de juiste verwijzing in de file geoide-vfp/conf/geoide-crs.conf aan naar de map geoide-crs-test-config
+- Vul ook de juiste verwijzing in de file geoide-vfp/conf/crs-geoide.conf aan naar de map geoide-vfp-test-config
 - Verander de naam van de file geoide-vfp-[versie]/bin/geoide-vfp.bat naar geoide-vfp-[versie]/bin/geoide-vfp-test.bat
 - Verander de naam van de file geoide-vfp-[versie]/etc/geoide-vfp.conf naar geoide-vfp-[versie]/etc/geoide-vfp-test.conf
 
 - Installeer en start de service zoals hiervoor beschreven met dit verschil dat i.p.v. geoide-vfp.bat het bestand geoide--vfp-test.bat moet worden gebruikt.
 
 ***
-### Testen van de installatie
-De viewerinstallatie kan lokaal worden getest door de volgende URL te openen in een Internet Explorer venster: http://localhost:[poort]/geoide/test/[kaartnaam], waarbij het poortnummer overeenkomt met de http.port uit de configuratie.
-
-bijv. _http://localhost:9000/geoide/test/afdelingen_
-
-Daarnaast is het aan te bevelen om te testen of de geoide-crs viewer toegankelijk is vanaf de terminal-server en/of werkstation waarop CRS2 draait, door op dat systeem in te loggen en bovenstaande url in Internet Explorer in te voeren. Met dit verschil dat i.p.v. localhost de hostnaam van de server waarop de geoide-crs viewer draait wordt gebruikt.
-
-Bij eventuele problemen kan de oorzaak waarschijnlijk worden gevonden in de log bestanden in de map crs-geoide-[versie]/logs
-
-### Viewer url doorgeven aan CRS
-
-Geef de url naar de viewer, zijnde _http://localhost:[port]/geoide_, door aan Meulenkamp Automatisering.
 
 ### Updateinstructies
 
 De installatieset van Geoide CRS update bestaat uit:
 
-- ``crs-geoide-[versie]-distribution-vfp.zip``: distributie van de geoide viewer
+- ``geoide-vfp-[versie].zip``: distributie van de geoide viewer
+- ``geoide-vfp-[verise]-[crs/ca]-config.zip``: zip file met default viewer en services configuratie files
 
 Instructies voor het installeren van een nieuwe versie:
 
 1. Stop de windows service en verwijder deze: ``geoide-vfp stop`` en ``geoide-vfp remove``.
-1. Vervang de map geoide-vfp/geoide-vfp-[versie] met de inhoud van de hierboven genoemde zip.
+1. Vervang de map geoide-vfp/geoide-vfp-[versie] met de inhoud van de ``geoide-vfp-[versie].zip``.
+1. Vervang op dezelfde manier ook de configuratie.
 3. Installeer en start de services opnieuw: ``geoide-vfp install`` en ``geoide-vfp start``.
 
-### window services dependencies
-
-Bij een herstart van de server machine worden de windows services automatisch herstart. Wanneer de database en geoide-vfp service beide op eenzelfde server geïnstalleerd staan, kan het voorkomen dat de database service nog niet in de lucht is terwijl geoide-vfp probeert te starten. Dit resulteert in het niet juist starten van de crs-kaartlaag services waardoor het kaartbeeld in CRS2 leeg blijft. Om dit te voorkomen kun je de geoide-vfp service laten dependen op de databaseservice (MSSQLSERVER) om te bewerkstelligen dat de service pas start als de database service klaar is.
-
-In deze link staat beschreven hoe dit in zijn werk gaat:
-[ https://support.microsoft.com/en-us/kb/193888]( https://support.microsoft.com/en-us/kb/193888)
