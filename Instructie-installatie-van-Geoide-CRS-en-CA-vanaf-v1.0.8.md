@@ -9,13 +9,10 @@
 - Internet Explorer configureren
 - Testen van de installatie
 - Windows services afhankelijkheden
-
-
 - Installatie aparte testomgeving
 - Updateinstructies
 
 ### De installatieset van Geoide CRS/CA bestaat uit de volgende onderdelen:
-
 - ``geoide-vfp-[versie].zip``: distributie van de geoide viewer
 
 - ``geoide-vfp-[versie]-[crs/ca]-config.zip``: zip file met default viewer en services configuratie files
@@ -24,7 +21,6 @@
 De Geoide programmatuur is voor CRS en CA identiek. Vandaar zie je vaak CRS staan. Dit kan geen kwaad. Alleen de kaartconfiguratie in geoide-vfp-[versie]-[crs/ca]-config.zip is verschillend voor beide applicaties. 
 
 ### Installatie JRE
-
 Geoide CRS vereist een installatie van de 64 bits Java JRE 1.8 of hoger. Vanwege de vereiste PKI-certificaten van de overheid die niet aanwezig zijn in de Java van Oracle maar wel in die van Azul, gebruiken we de ZULU versie van java:
 https://www.azul.com/downloads/zulu/zulu-windows/
 
@@ -62,7 +58,6 @@ Als het goed is heb je nu de volgende mappen/bestanden:
 
 
 ### Geoide Configuratie
-
 De geoide applicatie wordt geconfigureerd door middel van het crs-geoide.conf bestand in de ``geoide-vfp/conf``-map.
 Wijzig de de settings in de configuratie file. Zie hiervoor onderstaande instructies en/of de commentaarregels in de config file.
 
@@ -148,7 +143,6 @@ In deze link staat beschreven hoe dit in zijn werk gaat:
 
 ***
 ### Installatie aparte testomgeving
-
 **Let wel:**
 De naam van de batchfile is de naam van de te registreren service (geoide-vfp). Het is mogelijk om meerdere services op eenzelfde machine te registreren, volg hiervoor onderstaande stappen:
 
@@ -165,18 +159,15 @@ Installeren van een service met de naam geoide-vfp-test:
 - Installeer en start de service zoals hiervoor beschreven met dit verschil dat i.p.v. geoide-vfp.bat het bestand geoide--vfp-test.bat moet worden gebruikt.
 
 ***
-
 ### Updateinstructies
-
 De installatieset van Geoide CRS update bestaat uit:
 
 - ``geoide-vfp-[versie].zip``: distributie van de geoide viewer
 - ``geoide-vfp-[verise]-[crs/ca]-config.zip``: zip file met default viewer en services configuratie files
 
 Instructies voor het installeren van een nieuwe versie:
-
 1. Stop de windows service en verwijder deze: ``geoide-vfp stop`` en ``geoide-vfp remove``.
 1. Vervang de map geoide-vfp/geoide-vfp-[versie] met de inhoud van de ``geoide-vfp-[versie].zip``.
 1. Vervang op dezelfde manier ook de configuratie.
-3. Installeer en start de services opnieuw: ``geoide-vfp install`` en ``geoide-vfp start``.
+1. Installeer en start de services opnieuw: ``geoide-vfp install`` en ``geoide-vfp start``.
 
