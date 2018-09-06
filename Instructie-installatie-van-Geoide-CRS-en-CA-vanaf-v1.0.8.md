@@ -40,9 +40,9 @@ De standaardconfiguratie gaat ervan uit dat de mappen worden aangemaakt in de ro
 1. Pak geoide-vfp-[versie]-[crs/ca]-config.zip uit in deze map 
 
 Als het goed is heb je nu de volgende mappen/bestanden:
-C:\geoide-vfp\conf\crs-geoide.conf
-C:\geoide-vfp\geoide-vfp-versie\[bin, etc, lib, ...]
-C:\geoide-vfp-config\[crs-deegree-webservices, images, maps, templates]
+-C:\geoide-vfp\conf\crs-geoide.conf
+-C:\geoide-vfp\geoide-vfp-versie\[bin, etc, lib, ...]
+-C:\geoide-vfp-config\[crs-deegree-webservices, images, maps, templates]
 
 
 ### Geoide Configuratie
