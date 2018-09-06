@@ -40,9 +40,9 @@ De standaardconfiguratie gaat ervan uit dat de mappen worden aangemaakt in de ro
 1. Pak geoide-vfp-[versie]-[crs/ca]-config.zip uit in deze map 
 
 Als het goed is heb je nu de volgende mappen/bestanden:
--C:\geoide-vfp\conf\crs-geoide.conf
--C:\geoide-vfp\geoide-vfp-versie\[bin, etc, lib, ...]
--C:\geoide-vfp-config\[crs-deegree-webservices, images, maps, templates]
+- C:\geoide-vfp\conf\crs-geoide.conf
+- C:\geoide-vfp\geoide-vfp-versie\[bin, etc, lib, ...]
+- C:\geoide-vfp-config\[crs-deegree-webservices, images, maps, templates]
 
 
 ### Geoide Configuratie
@@ -50,13 +50,11 @@ Als het goed is heb je nu de volgende mappen/bestanden:
 De geoide applicatie wordt geconfigureerd door middel van het **crs**-geoide.conf bestand in de ``geoide-vfp/conf``-map.
 Wijzig de de settings in de configuratie file. Zie hiervoor onderstaande instructies en/of de commentaarregels in de config file.
 
-- ``crs.serviceEndpointBase`` De hostnaam en poort naar de kaartservice (WMS WFS), default "localhost:8080". De verwijzing naar localhost moet altijd worden aangepast naar de hostnaam van de server waarop geoide-vfp geïnstalleerd wordt. Het poortnummer hoeft alleen aangepast als dit nummer al in gebruik is. Als dit niet wordt gedaan, werkt de service wel lokaal, maar niet vanaf buiten.
+- Let vooral op de paden. Deze moeten verwijzen naar de aangemaakte mappen in C:\geoide-vfp-config\
 
-- ``geoide.service.components.print.templatepath`` Het pad op de server naar de print templates
+- Voor CA klanten wordt geen composer gebruikt. Bij de setting ``geoide.service.components.mapProvider.configDir`` moet daarom het # worden weggehaald. De gehele setting ``geoide.service.components`` moet dan juist wel worden voorzien van een #. Voor CRS klanten moet in de setting ``geoide.service.components`` de locatie en poort van de composer-service worden ingevuld.
 
-- ``geoide.service.components.mapProvider.configDir`` Het pad op de server naar de kaart configuratie
-
-- ``deegree.service.workspace.root`` Het pad op de server naar de service (WMS/WFS) configuratie
+- ``crs.serviceEndpointBase`` De hostnaam en poort naar de kaartservice (WMS/WFS), default "localhost:8080". De verwijzing naar localhost moet altijd worden aangepast naar de hostnaam van de server waarop geoide-vfp geïnstalleerd wordt. Als dit niet wordt gedaan, werkt de service wel lokaal, maar niet vanaf buiten. Het poortnummer hoeft alleen aangepast als dit nummer al in gebruik is. 
 
 De te gebruiken DB connectie parameters zijn op te vragen bij Meulenkamp Automatisering
 
@@ -87,7 +85,7 @@ Onderstaande poortnummers moeten alleen aangepast worden als deze poortnummers a
 Na correctie van eventuele fouten in de configuratie kan worden volstaan met het herstarten van de Windows service (zie hierna).
 
 ### Configuratie van viewer en services
-In de map geoide-crs-config staan de configuratie bestanden voor viewer en de WMS/WFS services. Deze configuratie bestanden kunnen, indien nodig, aangepast worden (voor bijvoorbeeld extra kaartlagen in de kaartviewer of voor styling van de WMS lagen). Rename de file ``[klantnaam-logo].png`` in de templates map naar logo.png, overschrijf het huidige bestand.
+In de map geoide-vfp-config staan de configuratie bestanden voor viewer en de WMS/WFS services. Deze configuratie bestanden kunnen, indien nodig, aangepast worden (voor bijvoorbeeld extra kaartlagen in de kaartviewer of voor styling van de WMS lagen). Wanneer de klant een eigen logo wenst, kopieer dan een *.png bestand naar de map  templates. Hernoem dit bestand logo.png, waarbij het oude logo.png bestand kan worden overschreven of verwijderd.
  
 
 ### Installeren service
@@ -103,20 +101,15 @@ Voor het installeren en starten van de viewerapplicatie:
 Het starten van de service kan ook via de windows service manager. De service wordt bij het opstarten van de machine automatisch gestart.
 
 ### Netwerkinstellingen
-De poorten ``http.port`` en ``crs/services/port`` moeten toegankelijk zijn vanaf de (terminal) server en/of ieder werkstationwaarop de CRS2 desktop applicatie draait. Pas hiervoor zo nodig de netwerkomgeving aan. 
+De poorten ``http.port`` en ``crs/services/port`` moeten toegankelijk zijn vanaf de (terminal) server en/of ieder werkstation waarop de CRS/CA desktop applicatie draait. Pas hiervoor zo nodig de netwerkomgeving aan. 
 Verder moeten zowel de terminal/citrix server als de server waarop geoide-vfp draait, toegang tot het Internet hebben, in ieder geval tot geodata.nationaalgeoregister.nl en geodata1.nationaalgeoregister.nl. Als deze domeinen niet toegankelijk zijn in Internet Explorer (blocked website) voeg deze domeinen dan toe in Internet Explorer aan de "Trusted Sites Zone".
 
-![Geoide-CRS-netwerkkoppelingen](http://support.idgis.eu/CRS2/Geoide-CRS-netwerkkoppelingen_v0.1.8.svg)
-
 ### Internet Explorer configureren
-
-
-- ``mapbrowser_64.reg`` / ``mapbrowser_32.reg``: Deze zijn te vinden in de map Meulenkamp.
 
 Deze stappen moeten worden uitgevoerd op de machine waarop de CRS/CA applicatie draait.
 
 1. Log in als system administrator
-2. Registry aanpassing, dit regelt het gebruik van de juiste IE versie. Gebruik voor een 64 bits systeem mapbrowser_64.reg en voor een 32 bits systeem mapbrowser_32.reg
+2. Registry aanpassing, dit regelt het gebruik van de juiste IE versie. Gebruik voor een 64 bits systeem mapbrowser_64.reg en voor een 32 bits systeem mapbrowser_32.reg. Deze bestanden zijn te vinden in de map Meulenkamp.
 * * Controleer of de juiste naam voor .exe is ingevuld. Voor CRS2 moet dit crs2.exe zijn en voor CA2, ca3.exe.
 * * Run de file mapbrowser_[32/64].reg door erop dubbel te klikken.
 3. Voeg in IE de servernaam van de server waarop de CRS viewer draait, toe aan de lijst met vertrouwde websites
