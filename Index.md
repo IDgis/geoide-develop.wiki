@@ -53,7 +53,8 @@ Geoide wordt ontwikkeld met:
 Voor het builden van de projecten wordt de gradle plugin gebruikt:
 com.github.houbie:lesscss-gradle-plugin:1.0.3-less-1.7.0
 
-`Geoide5` wordt ontwikkeld in 4 aparte projecten, met elk eigen gitHub repositories:
+`Geoide5` wordt ontwikkeld in 4 aparte projecten, met elk eigen gitHub repositories: 
+(Edit Michiel: Is dit nog zo? 'Geoide-web' en 'geoide-web-service' lijken te zijn samengevoegd in 'geoide5' https://github.com/IDgis/geoide5)
 * `geoide-commons` https://github.com/IDgis/geoide-commons
 * `geoide-web` https://github.com/IDgis/geoide-web
 * `geoide-web-service` https://github.com/IDgis/geoide-web-service
