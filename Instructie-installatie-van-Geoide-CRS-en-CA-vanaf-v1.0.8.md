@@ -8,8 +8,8 @@
 - Netwerkinstellingen
 - Internet Explorer configureren
 - Testen van de installatie
-- Viewer url doorgeven aan CRS
 - Windows services afhankelijkheden
+
 - Installatie aparte testomgeving
 - Updateinstructies
 
@@ -137,9 +137,6 @@ bijv. _http://localhost:9000/geoide/test/afdelingen_
 Daarnaast is het aan te bevelen om te testen of de geoide-vfp viewer toegankelijk is vanaf de terminal-server en/of werkstation waarop CRS/CA draait, door op dat systeem in te loggen en bovenstaande url in Internet Explorer in te voeren. Met dit verschil dat i.p.v. localhost de hostnaam van de server waarop de geoide-vfp viewer draait, wordt gebruikt.
 
 Bij eventuele problemen kan de oorzaak waarschijnlijk worden gevonden in de log bestanden in de map geoide-vfp-[versie]/logs
-
-### Viewer url doorgeven aan CRS
-Geef de url naar de viewer, zijnde _http://[localhost|servernaam]:[port]/geoide_, door aan Meulenkamp Automatisering.
 
 ***
 ### Windows services afhankelijkheden
