@@ -96,7 +96,7 @@ Onderstaande poortnummers moeten alleen aangepast worden als deze poortnummers a
 Na correctie van eventuele fouten in de configuratie kan worden volstaan met het herstarten van de Windows service (zie hierna).
 
 ### Degree webservice configuratie
-In de map geoide-vfp-config staan de configuratie bestanden voor viewer en de WMS/WFS services. Deze configuratie bestanden kunnen, indien nodig, aangepast worden (voor bijvoorbeeld extra kaartlagen in de kaartviewer of voor styling van de WMS lagen). Wanneer de klant een eigen logo wenst, kopieer dan een *.png bestand naar de map  templates. Hernoem dit bestand logo.png, waarbij het oude logo.png bestand kan worden overschreven of verwijderd.
+In de map geoide-vfp-config staan de configuratie bestanden voor viewer en de WMS/WFS services. Deze configuratie bestanden kunnen, indien nodig, aangepast worden (voor bijvoorbeeld extra kaartlagen in de kaartviewer of voor styling van de WMS lagen). Wanneer de klant een eigen logo wenst, kopieer dan een *.png bestand naar de map  templates. Hernoem dit bestand logo.png, waarbij het oude logo.png bestand kan worden overschreven of verwijderd. Vraag van te voren of na installatie aan de klant of er een logo beschikbaar is. Een logo met een hoogte/breedte verhouding van 1/4 (horizontaal logo) werkt het beste. Desnoods kan een vierkant of verticaal logo horizontaal gemaakt worden door wit aan de zijkanten toe te voegen.
  
 
 ### Installeren Geoide service
