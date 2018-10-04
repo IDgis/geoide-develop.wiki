@@ -126,11 +126,14 @@ Deze stappen moeten worden uitgevoerd op de machine waarop de CRS/CA applicatie 
 4. Schakel in IE de optie "Intranetsites met de compatibiliteitsweergave weergeven" **uit**.
 
 ### Testen van de installatie
+Aangezien geoide5 uit een deegree wfs/wms server en een viewer bestaat, kun je beide testen.
+Via http://localhost:8080/crs-deegree-webservices/services?service=WFS&version=1.1.0&request=GetCapabilities vraag je de getCapabilites op van de WFS-service. Als hier geen exception in staat, werkt deegree in elk geval. Hierbij is poort 8080 de default poort uit de configuratie. Pas deze aan conform de configuratie.
+
 De viewerinstallatie kan lokaal worden getest door de volgende URL te openen in een Internet Explorer venster: http://localhost:[poort]/geoide/test/afdelingen, waarbij het poortnummer overeenkomt met de http.port uit de configuratie. 
 
 bijv. _http://localhost:9000/geoide/test/afdelingen_
 
-Daarnaast is het aan te bevelen om te testen of de geoide-vfp viewer toegankelijk is vanaf de terminal-server en/of werkstation waarop CRS/CA draait, door op dat systeem in te loggen en bovenstaande url in Internet Explorer in te voeren. Met dit verschil dat i.p.v. localhost de hostnaam van de server waarop de geoide-vfp viewer draait, wordt gebruikt.
+Daarnaast is het aan te bevelen om te testen of de geoide-vfp viewer en deegree toegankelijk is vanaf de terminal-server en/of werkstation waarop CRS/CA draait, door op dat systeem in te loggen en bovenstaande url's in Internet Explorer in te voeren. Met dit verschil dat i.p.v. localhost de hostnaam van de server waarop de geoide-vfp viewer / deegree draait, wordt gebruikt.
 
 Bij eventuele problemen kan de oorzaak waarschijnlijk worden gevonden in de log bestanden in de map geoide-vfp-[versie]/logs
 
