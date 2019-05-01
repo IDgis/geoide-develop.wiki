@@ -171,6 +171,6 @@ De installatieset van Geoide CRS update bestaat uit:
 Instructies voor het installeren van een nieuwe versie:
 1. Stop de windows service en verwijder deze: ``geoide-vfp stop`` en ``geoide-vfp remove``.
 1. Vervang de map geoide-vfp/geoide-vfp-[versie] met de inhoud van de ``geoide-vfp-[versie].zip``.
-1. Vervang op dezelfde manier ook de configuratie.
+1. De configuratie is klant speciefiek. Deze kan dan ook niet bijgewerkt worden naar de nieuwste versie. Mocht er behoefte zijn aan een verse default configuratie, vervang dan de bestanden in geoide-vfp-config met de bestanden uit ``geoide-vfp-[verise]-[crs/ca]-config.zip``
 1. Installeer en start de services opnieuw: ``geoide-vfp install`` en ``geoide-vfp start``.
 
