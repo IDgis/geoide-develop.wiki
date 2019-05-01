@@ -164,7 +164,7 @@ geoide-vfp bevat:
 * wrapper voor windows om geoide-crs als windows service te kunnen draaien
 
 ### Geoide-composer (Geoide-Composer)
-Geoide-composer is gebouwd met meteorjs. Naast de geoide-admin GitHub repositorie is er een repositorie voor de deployment van geoide-composer .
+Geoide-composer is gebouwd met meteorjs. Naast de geoide-composer GitHub repositorie is er een repositorie voor de deployment van geoide-composer .
 * `Geoide-Composer` https://github.com/IDgis/geoide-composer 
 * `Geoide-Composer-deployment` https://github.com/IDgis/geoide-composer-deployment
 
