@@ -181,7 +181,7 @@ Voor het testen en demonstreren van geoide-crs en geoide-ca is een testserver in
 Zie [[inrichting crs test server]] voor meer details
 
 ## Installeren op productieomgeving
-Voor installatie bij een klant zie [[Instructie installatie van Geoide CRS en CA vanaf v1.0.8]]
+Voor installatie bij een klant zie de [wiki](https://github.com/IDgis/geoide-vfp-deployment/wiki/Installatie-Geoide-vfp) van het geoide-vfp-deployment repository
 
 ## Printen met Geoide5
 Zie P:\Geoide5\Printen\geoidePrintTO.odt voor een Technisch Ontwerp. Niet alle functionaliteit die in dit document wordt beschreven is gerealiseerd, zoals het printen van FeatureInfo of een Legenda werkt nog niet.
