@@ -163,10 +163,10 @@ geoide-vfp bevat:
 * default configuratie voor crs/ca
 * wrapper voor windows om geoide-crs als windows service te kunnen draaien
 
-### Geoide-admin (GeoideComposer)
-Geoide-admin is gebouwd met meteorjs. Naast de geoide-admin GitHub repositorie is er een repositorie voor de deployment van geoide-admin.
-* `GeoideComposer` https://github.com/IDgis/geoide-admin
-* deployment https://github.com/IDgis/geoide-admin-deployment
+### Geoide-composer (Geoide-Composer)
+Geoide-composer is gebouwd met meteorjs. Naast de geoide-admin GitHub repositorie is er een repositorie voor de deployment van geoide-composer .
+* `Geoide-Composer` https://github.com/IDgis/geoide-composer 
+* `Geoide-Composer-deployment` https://github.com/IDgis/geoide-composer-deployment
 
 De GeoideComposer issues worden bijgehouden in een waffle board:
 https://waffle.io/IDgis/geoide-admin
