@@ -6,16 +6,16 @@
 |geoide-web-service|private|   |   |   |
 |geoide-vfp|public|Ja|  Ja | Issues. Wiki met info voor ontwikkelen, testen, bouwen en releasen  |
 |geoide-vfp-deployment|public|  Ja |   | Wiki met installatie-instructie. Alleen voor windows. Incl update en migratie  |
-|geoide-composer|public|   |   |   |
-|geoide-composer-deployment|public|   |   |   |
-|geoide-composer-tests|private|   |   |   |
-|geoide-vfp-issues|public|   |   |   |
-|geoide-develop|public|   |   |   |
-|ca-crs-app|private|   |   |   |
-|geoide-viewer-tests|private|   |   |   |
-|proxy-rijssen|private|   |   |   |
-|CA-featureInfo-service|private|   |   |   |
-|Ca-featureInfo-service-deployment|public|   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   
+|geoide-composer|public|Ja|Ja|Issues, ook van klanten. Wiki met info voor ontwikkelen, testen, bouwen en releasen|
+|geoide-composer-deployment|public|Ja|   |Wiki met installatie-instructie. Voor docker en windows. Incl update en migratie|
+|geoide-composer-tests (nog te maken)|private|   |   |Zitten de blackbox tests in voor geoide-composer|
+|geoide-vfp-issues|public|   |Ja|Openbare issues, voor CA en CRS klanten|
+|geoide-develop|public|Ja|   |Wiki met uitleg over gehele geoide-ecosysteem. Hoe op te zetten voor lokale ontwikkeling en testen. Wat is afhankelijk van wat en hoe staat elk onderdeel in verband met ander onderdeel.|
+|ca-crs-app|private|Ja|Ja|Issues. Wiki met info voor ontwikkelen, testen, bouwen en releasen|
+|geoide-viewer-tests|private|   |   |Zitten de blackbox tests in voor geoide-viewer|
+|proxy-rijssen|private|   |   |Zitten deploy-scripts in voor ca-crs-app (geoide-viewer/ca-webapp) en geoide-composer op docker.|
+|CA-featureInfo-service|private|Ja|Ja|Issues, ook van klanten. Wiki met info voor ontwikkelen, testen, bouwen en releasen|
+|Ca-featureInfo-service-deployment|public|Ja|   |Wiki met installatie-instructie. Alleen voor windows. Incl update en migratie. Omvat ook het installeren en configureren van IIS.|
+|ldap-server-api|private|   |   |   |
+|mongodb|public|   |   |Readme’s met goede documentatie|
+|BRK2DB|private|||Wiki voor ontwikkeling en release. Docx voor installatie instructies in de repo 
