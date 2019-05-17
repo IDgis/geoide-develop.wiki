@@ -10,7 +10,7 @@
 |[geoide-composer-deployment](https://github.com/IDgis/geoide-composer-deployment/wiki)|public|Ja|   |Wiki met installatie-instructie. Voor docker en windows. Incl update en migratie|
 |geoide-composer-tests (nog te maken)|private|   |   |Zitten de blackbox tests in voor geoide-composer|
 |[geoide-vfp-issues](https://github.com/IDgis/geoide-vfp-issues)|public|   |Ja|Openbare issues, voor CA en CRS klanten|
-|[geoide-develop](https://github.com/IDgis/geoide-develop)|public|Ja|   |Wiki met uitleg over gehele geoide-ecosysteem. Hoe op te zetten voor lokale ontwikkeling en testen. Wat is afhankelijk van wat en hoe staat elk onderdeel in verband met ander onderdeel.|
+|[geoide-develop](https://github.com/IDgis/geoide-develop/wiki/Index)|public|Ja|   |Wiki met uitleg over gehele geoide-ecosysteem. Hoe op te zetten voor lokale ontwikkeling en testen. Wat is afhankelijk van wat en hoe staat elk onderdeel in verband met ander onderdeel.|
 |[ca-crs-app](https://github.com/IDgis/gca-crs-app)|private|Ja|Ja|Issues. Wiki met info voor ontwikkelen, testen, bouwen en releasen|
 |geoide-viewer-tests|private|   |   |Zitten de blackbox tests in voor geoide-viewer|
 |[proxy-rijssen](https://github.com/IDgis/proxy-rijssen)|private|   |   |Zitten deploy-scripts in voor ca-crs-app (geoide-viewer/ca-webapp) en geoide-composer op docker.|
