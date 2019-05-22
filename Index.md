@@ -64,30 +64,7 @@ https://github.com/IDgis/CRS2-develop/wiki/Verbeterpunten-Geoide-commons. Met na
 Alle ontwerp documenten, plaatjes, en schattingen die in de loop van de tijd voor dit project gemaakt zijn te vinden in de map P:\Geoide5.
 
 # Ontwikkel omgeving 
-Geoide wordt ontwikkeld met:
-* java8, akka v2.3 en play v2.4 
-* js met dojo v1.10
-(Omdat de dojo webjar nogal groot is, is er tbv geoide een subset van dojo als webjar gedeployed (nl.idgis.webjars:dojo-base:1.10.0-1)
-* html5, css2, less, bootstrap en font-awesome
-* ol3
 
-Voor het builden van de projecten wordt de gradle plugin gebruikt:
-com.github.houbie:lesscss-gradle-plugin:1.0.3-less-1.7.0
-
-`Geoide5` wordt ontwikkeld in 4 aparte projecten, met elk eigen gitHub repositories: 
-(Edit Michiel: Is dit nog zo? 'Geoide-web' en 'geoide-web-service' lijken te zijn samengevoegd in 'geoide5' https://github.com/IDgis/geoide5)
-* `geoide-commons` https://github.com/IDgis/geoide-commons
-* `geoide-web` https://github.com/IDgis/geoide-web
-* `geoide-web-service` https://github.com/IDgis/geoide-web-service
-* `geoide-vfp` https://github.com/IDgis/geoide-vfp
-
-De trunk van geoide-web, geoide-web-service en geoide-vfp zijn van een svn repository naar github gemigreerd. (Oude) tags en branches zijn nog terug te vinden in svn ('repos.idgis.eu/cosurvey')
-
-De issues van deze drie projecten worden bijgehouden in een gezamenlijk waffle board:
-https://waffle.io/idgis/geoide-commons
-
-(technische)Issues van de CRS2/CA applicatie worden verzameld in een GitHub repositorie:
-https://github.com/IDgis/CRS2-develop
 
 ### geoide-commons
 
@@ -204,10 +181,6 @@ Zie [[inrichting crs test server]] voor meer details
 ## Installeren op productieomgeving
 Voor installatie bij een klant zie de [wiki](https://github.com/IDgis/geoide-vfp-deployment/wiki/Installatie-Geoide-vfp) van het geoide-vfp-deployment repository
 
-## Printen met Geoide5
-Zie P:\Geoide5\Printen\geoidePrintTO.odt voor een Technisch Ontwerp. Niet alle functionaliteit die in dit document wordt beschreven is gerealiseerd, zoals het printen van FeatureInfo of een Legenda werkt nog niet.
 
-Voor het printen met Geoide5 worden html templates gebruikt. Voor een instructie voor het maken van de templates zie:
-[[Printtemplates configuratie instructie]]
 
 
