@@ -6,7 +6,7 @@
     1. [Geoide5](https://github.com/IDgis/geoide5)
         1. [geoide-commons](https://github.com/IDgis/geoide-commons)
         1. [geoide](#geoide)
-        1. [geoide-vfp](https://github.com/IDgis/geoide-vfp)
+    1. [geoide-vfp](https://github.com/IDgis/geoide-vfp)
     1. [Geoide-composer](https://github.com/IDgis/geoide-composer)
     1. [CA-CRS-app](https://github.com/IDgis/gca-crs-app)
     1. [CA-FeatureInfo-service](https://github.com/IDgis/CA-featureInfo-service)
