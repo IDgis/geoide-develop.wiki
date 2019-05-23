@@ -1,10 +1,10 @@
 ### Geoide 
 1. [[Algemeen]]
 1. [[Architectuur]]
-1. [Onderdelen](#Onderdelen)
+1. [[Onderdelen]]
     1. [Geoide5](https://github.com/IDgis/geoide5)
         1. [geoide-commons](https://github.com/IDgis/geoide-commons)
-        1. [geoide](#geoide)
+        1. [geoide](https://github.com/IDgis/geoide5)
     1. [geoide-vfp](https://github.com/IDgis/geoide-vfp)
     1. [Geoide-composer](https://github.com/IDgis/geoide-composer)
     1. [CA-CRS-app](https://github.com/IDgis/gca-crs-app)
