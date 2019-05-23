@@ -17,6 +17,7 @@
         1. [geoide-composer](https://github.com/IDgis/geoide-composer-deployment/wiki)
         1. [geoide-vfp](https://github.com/IDgis/geoide-vfp-deployment/wiki)
         1. [Ca-featureInfo-service](https://github.com/IDgis/CA-featureInfo-service-deployment/wiki)
+    1. [[inrichting crs test server]]
 
 # Algemeen
 Het Geoide applicatie landschap bevat een aantal repositories. Dit zijn:
@@ -146,9 +147,7 @@ Voor het builden van de Geoide5, geoide en geoide-vfp projecten wordt gebruik ge
 Zie [[Build- en releaseinstructies]]
 
 
-## CRS2 Testomgeving
-Voor het testen en demonstreren van geoide-crs en geoide-ca is een testserver ingericht (test.crs2.nl)
-Zie [[inrichting crs test server]] voor meer details
+
 
 ## Installeren op productieomgeving
 Voor installatie bij een klant zie de [wiki](https://github.com/IDgis/geoide-vfp-deployment/wiki/Installatie-Geoide-vfp) van het geoide-vfp-deployment repository
