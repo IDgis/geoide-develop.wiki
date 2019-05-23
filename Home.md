@@ -1,1 +1,67 @@
-Welcome to the geoide-develop wiki!
+# Geoide
+
+1. [Algemeen](#algemeen)
+1. [Architectuur](#Architectuur)
+1. [Onderdelen](#Onderdelen)
+    1. [Geoide5](https://github.com/IDgis/geoide5)
+        1. [geoide-commons](https://github.com/IDgis/geoide-commons)
+        1. [geoide](#geoide)
+    1. [geoide-vfp](https://github.com/IDgis/geoide-vfp)
+    1. [Geoide-composer](https://github.com/IDgis/geoide-composer)
+    1. [CA-CRS-app](https://github.com/IDgis/gca-crs-app)
+    1. [CA-FeatureInfo-service](https://github.com/IDgis/CA-featureInfo-service)
+1. [Installeren]()
+    1. [Docker]()
+        1. [proxy-rijssen](https://github.com/IDgis/proxy-rijssen)
+    1. [Windows]()
+        1. [geoide-composer](https://github.com/IDgis/geoide-composer-deployment/wiki)
+        1. [geoide-vfp](https://github.com/IDgis/geoide-vfp-deployment/wiki)
+        1. [Ca-featureInfo-service](https://github.com/IDgis/CA-featureInfo-service-deployment/wiki)
+    1. [[Windows test server]]
+    1. [Docker test server](https://github.com/IDgis/proxy-rijssen)
+
+# Algemeen
+Het Geoide applicatie landschap bevat een aantal repositories. Dit zijn:
+
+- Geoide5
+    - Geoide-commons
+    - (Geoide-web*)
+    - (Geoide-web-service*)
+- Geoide-composer
+- Geoide-vfp
+- Geoide-viewer (nu nog ca-crs-app)
+
+\* Het is onduidelijk of deze twee repositories nog wel nodig zijn. Het lijkt erop dat deze beide zijn samengevoegd in Geoide5.
+
+## Geoide5
+Geoide5 is in eerste instantie opgezet als een viewer platform met een gelaagde structuur. De basis wordt gevormd door een generiek deel (geoide-commons) dat herbruikerbaar is bij het bouwen van verschillende viewer applicaties. In geoide-commons vindt je bijv model klassen voor kaart en lagen, services voor printen etc. De volgende laag is meer applicatie specifiek (geoide-web): bijvoorbeeld programmatuur voor verschillende knoppen in de viewer met bijbehorende functionaliteit. In eerste instantie was er nog een laag voorzien, die met name bedoeld was voor een viewer stijl (look and feel). Deze laag is nooit gerealiseerd. De architectuur voorziet in een server- en een client kant. Waarbij de server gebouwd is met java en de client met js/html. 
+Bij de ontwikkeling van Geoide5 wordt gebruik gemaakt van het Play framework. 
+
+## Geoide-composer
+Geoide-Composer is een web applicatie waar kaarten kunnen worden samengesteld. Deze kaarten bestaan dan weer uit lagen uit verschillende bestaande wms-services. Aan lagen kunnen ook wfs-featureTypes gekoppeld worden voor bijvoorbeeld zoeken of featureInfo aanvragen. De resulterende configuratie wordt door middel van een rest-api als json aangeboden.
+Geoide-composer wordt door CRS2 klanten gebruikt. Voor CA3 klanten wordt kaartconfiguratie in de vorm van json files in de installatieset meegeleverd.
+
+## Geoide-vfp
+Geoide-vfp is een 'wrapper' project om de Geoide5-viewer te laten werken binnen de de `CRS2` en `CA3` applicaties van Meulenkamp. De geoide-crs viewer draait binnen de VisualFoxPro desktop CRS2/CA3 applicatie in een browser (IE9) die is geïntegreerd in een formulier. Het verkeer van en naar de CRS2/CA3 formulieren verloopt via een speciaal daarvoor ontwikkelde API.
+
+Voor de geoide-crs viewer wordt gebruik gemaakt van lagen en featuretypes uit een aangepaste deegree installatie. 
+
+Daarnaast voorziet Geoide-vfp ook in het aanmaken van een windows-service zodat en de viewer en deegree worden gestart.
+
+Als laatste staat in deze repository ook de default configuratie voor deegree, de viewer en (bij gebrek aan een composer bij ca3) geoide-composer json output configuratie bestanden. 
+
+> Bestaande CRS2 klanten zijn: Landschapen van Limburg, Brabant, Zeeland, Gelderland, Friesland en Groningen
+
+> Bestaande CA3 klanten zijn: diverse rentmeesters kantoren
+
+
+
+# Architectuur
+In het (verouderde) plaatje P:/Geoide5/ProjectInrichting/overzicht projecten.graphml staat een overzicht van de verschillende projecten in de oorspronkelijke opzet. De onderste laag in dit plaatje (CRS) is nooit gerealiseerd, bovendien zijn verschillende delen van de applicatie uit elkaar getrokken om de buildtijden in de hand te kunnen houden en om dependency-conflicten tussen play en deegree te omzeilen. Dit heeft tot gevolg gehad dat veel communicatie over een ingewikkeld Akka kanaal loopt. Om het ontwikkelen te vereenvoudigen is er een facade gebouwd geoide-remote genaamd. Zie voor een plaatje van de architectuur van deze oplossing: P:/Geoide5/remote api architecture.graphml
+
+Het oorspronkelijk idee van Geoide5 was om onderdelen zoveel mogelijk herbruikbaar te maken. Het idee was om functionaliteit te ontwikkelen als onafhankelijke pijlers. Voorbeelden van pijlers zijn bijv. Search, Identify, Legend of Printen. Afhankelijk van de applicatie eisen konden de verschillende pijlers al dan niet worden meegenomen in een uitrol.  Dit pijler mechanisme heeft in sommige gevallen geleid tot ingewikkelde constructies. Zo wordt op een aantal plekken gebruik gemaakt van het java Traits mechanisme "Traits give you the ability to compose and share behaviour in a clean and reusable way." Zie verder https://opencredo.com/traits-java-8-default-methods/
+
+In Github staat beschreven wat er nog verbetert zou kunnen worden tav geoide-commons
+https://github.com/IDgis/CRS2-develop/wiki/Verbeterpunten-Geoide-commons. Met name punt 3 maakt het gehele project waarschijnlijk (weer) een stuk eenvoudiger.
+
+Alle ontwerp documenten, plaatjes, en schattingen die in de loop van de tijd voor dit project gemaakt zijn te vinden in de map P:\Geoide5.
