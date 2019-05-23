@@ -1,7 +1,7 @@
 |Repository|Public/private|Wiki|Issues|Omschrijving|
 |---|---|---|---|---|
-|[geoide5](https://github.com/IDgis/geoide5)|private|  Ja |   |   |
-|[geoide-commons](https://github.com/IDgis/geoide-commons)|private| Ja  |   |   |
+|[geoide5](https://github.com/IDgis/geoide5)|private|  Ja |  Ja |   |
+|[geoide-commons](https://github.com/IDgis/geoide-commons)|private| Ja  | Ja  |   |
 |[geoide-web](https://github.com/IDgis/geoide-web)|private|   |   |  Oude repo. Zit in geoide5 |
 |[geoide-web-service](https://github.com/IDgis/geoide-web-service)|private|   |   |  Oude repo. Zit in geoide5   |
 |[geoide-vfp](https://github.com/IDgis/geoide-vfp)|public|Ja|  Ja | Issues. Wiki met info voor ontwikkelen, testen, bouwen en releasen  |
