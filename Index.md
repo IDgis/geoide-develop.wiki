@@ -65,36 +65,7 @@ Alle ontwerp documenten, plaatjes, en schattingen die in de loop van de tijd voo
 
 # Ontwikkel omgeving 
 
-
-### geoide-commons
-
-Het geoide-commons project bestaat uit play modules en aantal pure java modules:
-
-`play modules:`
-* geoide-core
-* geoide-mapview
-* geoide-print-service
-* geoide-toc
-* geoide-viewer
-
-`pure java modules:`
-* geoide-config
-* geoide-document-cache
-* geoide-domain
-* geoide-http-client
-* geoide-layer
-* geoide-main
-* geoide-map
-* geoide-ogc-client
-* geoide-print
-* geoide-remote
-* geoide-service
-* geoide-util
-
-#### Opzetten ontwikkel omgeving
-Check de master branch uit vanuit gitHub in de lokale IDE (bijv Eclipse). Zie verder 
-[[Build- en releaseinstructies]] om het project te kunnen builden
-
+## Geoide-commons
 #### Testen in ontwikkel-omgeving
 
 De geoide-viewer module is bedoeld om nieuwe geoide-commons functionaliteit in een simpele viewer te kunnen testen. 
