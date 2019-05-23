@@ -17,7 +17,8 @@
         1. [geoide-composer](https://github.com/IDgis/geoide-composer-deployment/wiki)
         1. [geoide-vfp](https://github.com/IDgis/geoide-vfp-deployment/wiki)
         1. [Ca-featureInfo-service](https://github.com/IDgis/CA-featureInfo-service-deployment/wiki)
-    1. [[Windows test-server]]
+    1. [[Windows test server]]
+    1. [Docker test server](https://github.com/IDgis/proxy-rijssen)
 
 # Algemeen
 Het Geoide applicatie landschap bevat een aantal repositories. Dit zijn:
