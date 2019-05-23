@@ -1,9 +1,9 @@
 |Repository|Public/private|Wiki|Issues|Omschrijving|
 |---|---|---|---|---|
-|geoide5|private|   |   |   |
-|geoide-commons|private|   |   |   |
-|geoide-web|private|   |   |   |
-|geoide-web-service|private|   |   |   |
+|[geoide5](https://github.com/IDgis/geoide5)|private|   |   |   |
+|[geoide-commons](https://github.com/IDgis/geoide-commons)|private|   |   |   |
+|[geoide-web](https://github.com/IDgis/geoide-web)|private|   |   |   |
+|[geoide-web-service](https://github.com/IDgis/geoide-web-service)|private|   |   |   |
 |[geoide-vfp](https://github.com/IDgis/geoide-vfp)|public|Ja|  Ja | Issues. Wiki met info voor ontwikkelen, testen, bouwen en releasen  |
 |[geoide-vfp-deployment](https://github.com/IDgis/geoide-vfp-deployment/wiki)|public|  Ja |   | Wiki met installatie-instructie. Alleen voor windows. Incl update en migratie  |
 |[geoide-composer](https://github.com/IDgis/geoide-composer)|public|Ja|Ja|Issues, ook van klanten. Wiki met info voor ontwikkelen, testen, bouwen en releasen|
