@@ -17,10 +17,3 @@ nexusPassword=<nexus wachtwoord>
 De eerste regel activeert de Gradle daemon. Deze blijft bij gebruik van Gradle (kortstondig) draaien tussen verschillende losse builds om dingen in het geheugen te cachen. Het is verstandig om deze te activeren wanneer je circa 1 GiB geheugen kunt missen. De nexus gebruikersnaam en wachtwoord worden ingevuld met je eigen accountgegevens.
 
 
-# Geoide vfp
-
-Dit project wrapt alle componenten en maakt een build voor distributie. 
-
-## Releasen
-
-Er wordt nog niet voorzien in een automatische releaseprocedure, het versienummer van Geoide vfp is voor handmatig releasen echter te bewerken door deze in de ``build.gradle`` op het hoofdniveau aan te passen. Zorg ook dat de juiste geoide-web staat geconfigureerd. Verdere aanpassingen zijn niet nodig. Voer vervolgens het commando ``gradlew clean build`` uit om de applicatie te bouwen. Er worden 3 zip files voor distributie gemaakt in de map geoide-vfp/build/distributions. Voor CRS en CA een zip file met default configuratie en een zipfile met de programmatuur. 
