@@ -5,8 +5,10 @@
 * [geoide-vfp](https://github.com/IDgis/geoide-vfp)
 
 Daarnaast is er nog:
-[geoide-composer]
-[ca-featureInfo-service]
+
+* [geoide-composer](https://github.com/IDgis/geoide-composer)
+* [geoide-viewer](https://github.com/IDgis/ca-crs-app)
+* [ca-featureInfo-service](https://github.com/IDgis/ca-featureInfo-service)
 
 De trunk van de oude geoide-web, geoide-web-service (beide nu in geoide5) en geoide-vfp zijn van een svn repository naar github gemigreerd. (Oude) tags en branches zijn nog terug te vinden in svn ('repos.idgis.eu/cosurvey')
 
