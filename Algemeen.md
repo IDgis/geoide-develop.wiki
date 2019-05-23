@@ -1,1 +1,33 @@
-f
+Het Geoide applicatie landschap bevat een aantal repositories. Dit zijn:
+
+- Geoide5
+    - Geoide-commons
+    - (Geoide-web*)
+    - (Geoide-web-service*)
+- Geoide-composer
+- Geoide-vfp
+- Geoide-viewer (nu nog ca-crs-app)
+
+\* Het is onduidelijk of deze twee repositories nog wel nodig zijn. Het lijkt erop dat deze beide zijn samengevoegd in Geoide5.
+
+## Geoide5
+Geoide5 is in eerste instantie opgezet als een viewer platform met een gelaagde structuur. De basis wordt gevormd door een generiek deel (geoide-commons) dat herbruikerbaar is bij het bouwen van verschillende viewer applicaties. In geoide-commons vindt je bijv model klassen voor kaart en lagen, services voor printen etc. De volgende laag is meer applicatie specifiek (geoide-web): bijvoorbeeld programmatuur voor verschillende knoppen in de viewer met bijbehorende functionaliteit. In eerste instantie was er nog een laag voorzien, die met name bedoeld was voor een viewer stijl (look and feel). Deze laag is nooit gerealiseerd. De architectuur voorziet in een server- en een client kant. Waarbij de server gebouwd is met java en de client met js/html. 
+Bij de ontwikkeling van Geoide5 wordt gebruik gemaakt van het Play framework. 
+
+## Geoide-composer
+Geoide-Composer is een web applicatie waar kaarten kunnen worden samengesteld. Deze kaarten bestaan dan weer uit lagen uit verschillende bestaande wms-services. Aan lagen kunnen ook wfs-featureTypes gekoppeld worden voor bijvoorbeeld zoeken of featureInfo aanvragen. De resulterende configuratie wordt door middel van een rest-api als json aangeboden.
+Geoide-composer wordt door CRS2 klanten gebruikt. Voor CA3 klanten wordt kaartconfiguratie in de vorm van json files in de installatieset meegeleverd.
+
+## Geoide-vfp
+Geoide-vfp is een 'wrapper' project om de Geoide5-viewer te laten werken binnen de de `CRS2` en `CA3` applicaties van Meulenkamp. De geoide-crs viewer draait binnen de VisualFoxPro desktop CRS2/CA3 applicatie in een browser (IE9) die is geïntegreerd in een formulier. Het verkeer van en naar de CRS2/CA3 formulieren verloopt via een speciaal daarvoor ontwikkelde API.
+
+Voor de geoide-crs viewer wordt gebruik gemaakt van lagen en featuretypes uit een aangepaste deegree installatie. 
+
+Daarnaast voorziet Geoide-vfp ook in het aanmaken van een windows-service zodat en de viewer en deegree worden gestart.
+
+Als laatste staat in deze repository ook de default configuratie voor deegree, de viewer en (bij gebrek aan een composer bij ca3) geoide-composer json output configuratie bestanden. 
+
+> Bestaande CRS2 klanten zijn: Landschapen van Limburg, Brabant, Zeeland, Gelderland, Friesland en Groningen
+
+> Bestaande CA3 klanten zijn: diverse rentmeesters kantoren
+
