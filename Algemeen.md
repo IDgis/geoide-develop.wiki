@@ -15,10 +15,6 @@ Bij de ontwikkeling van Geoide5 wordt gebruik gemaakt van het Play framework.
 ## Geoide-vfp
 Geoide-vfp is een 'wrapper' project om de Geoide5-viewer te laten werken binnen de de `CRS2` en `CA3` applicaties van Meulenkamp. De geoide-crs viewer draait binnen de VisualFoxPro desktop CRS2/CA3 applicatie in een browser (IE9) die is geïntegreerd in een formulier. Het verkeer van en naar de CRS2/CA3 formulieren verloopt via een speciaal daarvoor ontwikkelde API.
 
-## Geoide-composer
-Geoide-Composer is een web applicatie waar kaarten kunnen worden samengesteld. Deze kaarten bestaan dan weer uit lagen uit verschillende bestaande wms-services. Aan lagen kunnen ook wfs-featureTypes gekoppeld worden voor bijvoorbeeld zoeken of featureInfo aanvragen. De resulterende configuratie wordt door middel van een rest-api als json aangeboden.
-Geoide-composer wordt door CRS2 klanten gebruikt. Voor CA3 klanten wordt kaartconfiguratie in de vorm van json files in de installatieset meegeleverd.
-
 Voor de geoide-crs viewer wordt gebruik gemaakt van lagen en featuretypes uit een aangepaste deegree installatie. 
 
 Daarnaast voorziet Geoide-vfp ook in het aanmaken van een windows-service zodat en de viewer en deegree worden gestart.
@@ -28,4 +24,10 @@ Als laatste staat in deze repository ook de default configuratie voor deegree, d
 > Bestaande CRS2 klanten zijn: Landschapen van Limburg, Brabant, Zeeland, Gelderland, Friesland en Groningen
 
 > Bestaande CA3 klanten zijn: diverse rentmeesters kantoren
+
+
+## Geoide-composer
+Geoide-Composer is een web applicatie waar kaarten kunnen worden samengesteld. Deze kaarten bestaan dan weer uit lagen uit verschillende bestaande wms-services. Aan lagen kunnen ook wfs-featureTypes gekoppeld worden voor bijvoorbeeld zoeken of featureInfo aanvragen. De resulterende configuratie wordt door middel van een rest-api als json aangeboden.
+Geoide-composer wordt door CRS2 klanten gebruikt. Voor CA3 klanten wordt kaartconfiguratie in de vorm van json files in de installatieset meegeleverd.
+
 
