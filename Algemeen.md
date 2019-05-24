@@ -1,7 +1,7 @@
 Het Geoide applicatie landschap bevat een aantal repositories. Dit zijn:
 
 - [Geoide5](#Geoide5)
-    - [Geoide-commons](#Geoide-commons)
+    - [Geoide-commons](#Geoide5)
     - [Geoide-vfp](#Geoide-vfp)
 - [Geoide-composer](#Geoide-composer)
 - [Geoide-viewer](#Geoide-viewer) (nu nog ca-crs-app)
@@ -12,7 +12,7 @@ Het Geoide applicatie landschap bevat een aantal repositories. Dit zijn:
 Geoide5 is in eerste instantie opgezet als een viewer platform met een gelaagde structuur. De basis wordt gevormd door een generiek deel (geoide-commons) dat herbruikerbaar is bij het bouwen van verschillende viewer applicaties. In geoide-commons vindt je bijv model klassen voor kaart en lagen, services voor printen etc. De volgende laag is meer applicatie specifiek (geoide-web): bijvoorbeeld programmatuur voor verschillende knoppen in de viewer met bijbehorende functionaliteit. In eerste instantie was er nog een laag voorzien, die met name bedoeld was voor een viewer stijl (look and feel). Deze laag is nooit gerealiseerd. De architectuur voorziet in een server- en een client kant. Waarbij de server gebouwd is met java en de client met js/html. 
 Bij de ontwikkeling van Geoide5 wordt gebruik gemaakt van het Play framework. 
 
-## Geoide-vfp
+### Geoide-vfp
 Geoide-vfp is een 'wrapper' project om de Geoide5-viewer te laten werken binnen de de `CRS2` en `CA3` applicaties van Meulenkamp. De geoide-crs viewer draait binnen de VisualFoxPro desktop CRS2/CA3 applicatie in een browser (IE9) die is geïntegreerd in een formulier. Het verkeer van en naar de CRS2/CA3 formulieren verloopt via een speciaal daarvoor ontwikkelde API.
 
 Voor de geoide-crs viewer wordt gebruik gemaakt van lagen en featuretypes uit een aangepaste deegree installatie. 
