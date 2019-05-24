@@ -30,4 +30,9 @@ Als laatste staat in deze repository ook de default configuratie voor deegree, d
 Geoide-Composer is een web applicatie waar kaarten kunnen worden samengesteld. Deze kaarten bestaan dan weer uit lagen uit verschillende bestaande wms-services. Aan lagen kunnen ook wfs-featureTypes gekoppeld worden voor bijvoorbeeld zoeken of featureInfo aanvragen. De resulterende configuratie wordt door middel van een rest-api als json aangeboden.
 Geoide-composer wordt door CRS2 klanten gebruikt. Voor CA3 klanten wordt kaartconfiguratie in de vorm van json files in de installatieset meegeleverd.
 
+## Geoide-viewer
+De Geoide-viewer (nu nog ca-crs-app) is ontwikkeld om de kaartlagen die beschikbaar zijn bij de CA3-gebruikers te ontsluiten op een tablet voor in het veld. De viewer maakt gebruik van de geoide-composer en leest daar zijn kaart configuratie uit. De viewer is daarom generiek en kan ook voor andere kaartlagen dan de CA/CRS kaartlagen gebruikt worden.
+De viewer heeft een plugin structuur om extra functionaliteit toe te voegen. Een van deze plugins is de ca-featureInfo-service.
 
+## Ca-featureInfo-service
+Dit is een applicatie die gebruikt wordt bij CA3 klanten om gegevens uit hun database beschikbaar te stellen via een api. De api levert de data in json formaat op. Deze json bevat ook opmaak, zodat een viewer weet hoe de data gepresenteerd moet worden.
