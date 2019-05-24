@@ -11,10 +11,10 @@
 1. [[Installeren]]
     1. Docker
         1. [proxy-rijssen](https://github.com/IDgis/proxy-rijssen)
-            1. [Geoide-composer](https://github.com/IDgis/proxy-rijssen/wiki/Geoide-composer)
+            1. [Geoide-composer](https://github.com/IDgis/geoide-composer-deployment/wiki/Installatie-Composer-via-docker)
             1. [CA-CRS-App](https://github.com/IDgis/proxy-rijssen/wiki/Geoide-mobiel)
     1. Windows
-        1. [geoide-composer](https://github.com/IDgis/geoide-composer-deployment/wiki)
+        1. [geoide-composer](https://github.com/IDgis/geoide-composer-deployment/wiki/Installatie-Composer-op-Windows-'offline')
         1. [geoide-vfp](https://github.com/IDgis/geoide-vfp-deployment/wiki)
         1. [Ca-featureInfo-service](https://github.com/IDgis/CA-featureInfo-service-deployment/wiki)
     1. [[Windows test server]]
