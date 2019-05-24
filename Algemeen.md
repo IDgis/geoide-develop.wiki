@@ -1,11 +1,11 @@
 Het Geoide applicatie landschap bevat een aantal repositories. Dit zijn:
 
 - [Geoide5](#Geoide5)
-    - Geoide-commons
-    - Geoide-vfp
-- Geoide-composer
-- Geoide-viewer (nu nog ca-crs-app)
-- Ca-featureInfo-service
+    - [Geoide-commons](#Geoide-commons)
+    - [Geoide-vfp](#Geoide-vfp)
+- [Geoide-composer](#Geoide-composer)
+- [Geoide-viewer](#Geoide-viewer) (nu nog ca-crs-app)
+- [Ca-featureInfo-service](#Ca-featureInfo-service)
 
 
 ## Geoide5
