@@ -4,7 +4,7 @@
 1. [[Onderdelen]]
     1. [Geoide5](https://github.com/IDgis/geoide5/wiki)
         1. [geoide-commons](https://github.com/IDgis/geoide-commons/wiki)
-        1. [geoide-web(-service)](https://github.com/IDgis/geoide5/wiki)
+        1. [--oud-- geoide-web(-service)](https://github.com/IDgis/geoide5/wiki)
         1. [geoide-vfp](https://github.com/IDgis/geoide-vfp/wiki)
     1. [Geoide-composer](https://github.com/IDgis/geoide-composer/wiki)
     1. [CA-CRS-app](https://github.com/IDgis/ca-crs-app/wiki)
