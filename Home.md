@@ -1,6 +1,6 @@
 ### Geoide 
 1. [[Algemeen]]
-1. [[Architectuur]]
+1. [[Architectuur Geoide5]]
 1. [[Onderdelen]]
     1. [Geoide5](https://github.com/IDgis/geoide5/wiki)
         1. [geoide-commons](https://github.com/IDgis/geoide-commons/wiki)
