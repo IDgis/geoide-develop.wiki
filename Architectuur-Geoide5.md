@@ -2,7 +2,7 @@ In het (verouderde) plaatje P:/Geoide5/ProjectInrichting/overzicht projecten.gra
 
 Het oorspronkelijk idee van Geoide5 was om onderdelen zoveel mogelijk herbruikbaar te maken. Het idee was om functionaliteit te ontwikkelen als onafhankelijke pijlers. Voorbeelden van pijlers zijn bijv. Search, Identify, Legend of Printen. Afhankelijk van de applicatie eisen konden de verschillende pijlers al dan niet worden meegenomen in een uitrol.  Dit pijler mechanisme heeft in sommige gevallen geleid tot ingewikkelde constructies. Zo wordt op een aantal plekken gebruik gemaakt van het java Traits mechanisme "Traits give you the ability to compose and share behaviour in a clean and reusable way." Zie verder https://opencredo.com/traits-java-8-default-methods/
 
-In Github staat beschreven wat er nog verbetert zou kunnen worden tav geoide-commons
+In Github staat beschreven wat er nog verbeterd zou kunnen worden tav geoide-commons
 https://github.com/IDgis/CRS2-develop/wiki/Verbeterpunten-Geoide-commons. Met name punt 3 maakt het gehele project waarschijnlijk (weer) een stuk eenvoudiger.
 
 Alle ontwerp documenten, plaatjes, en schattingen die in de loop van de tijd voor dit project gemaakt zijn te vinden in de map P:\Geoide5.
