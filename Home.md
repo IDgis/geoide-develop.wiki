@@ -14,7 +14,7 @@
         1. [[CA3]]
         1. [[CRS2]]
         1. [[CA-Webapp]]
-        1. [Geoide-viewer / geoide-mobiel](https://github.com/IDgis/geoide-develop/wiki/geoide_viewer)
+        1. [Geoide-viewer / geoide-mobiel](https://github.com/IDgis/geoide-develop/wiki/geoide-viewer)
     1. Technische installatie
         1. Docker
             1. [proxy-rijssen](https://github.com/IDgis/proxy-rijssen)
