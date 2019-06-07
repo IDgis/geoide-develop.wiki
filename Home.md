@@ -17,8 +17,8 @@
         1. [Geoide-viewer / geoide-mobiel](https://github.com/IDgis/geoide-develop/wiki/geoide-viewer)
     1. Technische installatie
         1. Windows
-             1. [geoide-composer](https://github.com/IDgis/geoide-composer-deployment/wiki/Installatie-Composer-op-Windows-'offline') [(update/migratie)](https://github.com/IDgis/geoide-composer-deployment/wiki/Update-of-migratie-op-Windows)
-             1. [geoide-vfp](https://github.com/IDgis/geoide-vfp-deployment/wiki) [(update/migratie)](https://github.com/IDgis/geoide-vfp-deployment/wiki/Migratie-bestaande-installatie-naar-nieuwe-server)
+             1. [Geoide-composer](https://github.com/IDgis/geoide-composer-deployment/wiki/Installatie-Composer-op-Windows-'offline') [(update/migratie)](https://github.com/IDgis/geoide-composer-deployment/wiki/Update-of-migratie-op-Windows)
+             1. [Geoide-vfp](https://github.com/IDgis/geoide-vfp-deployment/wiki) [(update/migratie)](https://github.com/IDgis/geoide-vfp-deployment/wiki/Migratie-bestaande-installatie-naar-nieuwe-server)
              1. [Ca-featureInfo-service](https://github.com/IDgis/CA-featureInfo-service-deployment/wiki)
         1. Docker
             1. [proxy-rijssen](https://github.com/IDgis/proxy-rijssen)
