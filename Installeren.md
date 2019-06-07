@@ -14,10 +14,10 @@ De ca-crs-app kan gebruik maken van de door geoide-vpf beschikbaar gemaakte wms/
 Hetzelfde geldt voor de ca-featureInfo-service. Deze is specifiek gemaakt om gebruikt te worden door ca-crs-app, maar een andere viewer kan er ook gebruik van maken. Andersom geldt ook, de ca-crs-app werkt ook zonder dat er een ca-featureInfo-service is. 
 
 ## Bestaande installaties
-Geoide-composer met Geoide-vfp (CRS2) is momenteel geinstalleerd bij diversen provinciale landschappen en bij Kroondomein Het Loo en het Twickel
+Geoide-composer met Geoide-vfp (CRS2) is momenteel geinstalleerd bij diverse provinciale landschappen en bij Kroondomein Het Loo en het Twickel
 
 Geoide-vfp (CA3) is momenteel geinstalleerd bij diverse rentmeesterskantoren. 
 
 ca-featureInfo-service is geinstalleerd bij gebruikers van de CA-Webapp.
 
-De ca-crs-app applicatie draait (samen met geoide-composer) op een eigen server. Dit gaat via docker en de installatie staat beschreven in de repo https://github.com/IDgis/proxy-rijssen
+De ca-crs-app applicatie draait (samen met geoide-composer) op een eigen server. Dit gaat via docker en de installatie staat beschreven in de repo [proxy-rijssen](https://github.com/IDgis/proxy-rijssen)
