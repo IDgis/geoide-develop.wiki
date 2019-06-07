@@ -1,0 +1,6 @@
+De CA-webapp is een benaming voor een gecombineerd product voor CA3-klanten om de gegevens van CA3 via een website te ontsluiten. 
+CA-webapp is daarom een uitbreiding op CA3. Het product bestaat uit een account op mobiel.geoide.nl (bestaande installatie van ca-crs-app) en de installatie van de ca-featureInfo-service. Deze ca-featureInfo-service haalt data op uit de database en serveert dit voor consumptie.
+
+De installatie bestaat uit twee stappen:
+1. [ca-featureInfo-service]
+1. Account aanmaken op mobiel.geoide.nl
