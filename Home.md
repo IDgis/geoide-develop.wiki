@@ -8,7 +8,7 @@
     1. [Geoide-composer](https://github.com/IDgis/geoide-composer/wiki)
     1. [CA-CRS-app](https://github.com/IDgis/ca-crs-app/wiki)
     1. [CA-FeatureInfo-service](https://github.com/IDgis/CA-featureInfo-service/wiki)
-    1. [LDAP[-api]](https://github.com/IDgis/CA-featureInfo-service/wiki)
+    1. [LDAP[-api]](https://github.com/IDgis/ldap-server-api/wiki)
 1. [[Installeren]]
     1. productnaam
         1. CA3
