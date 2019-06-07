@@ -11,8 +11,8 @@
     1. [LDAP[-api]](https://github.com/IDgis/ldap-server-api/wiki)
 1. [[Installeren]]
     1. productnaam
-        1. CA3
-        1. CRS2
+        1. [[CA3]]
+        1. [[CRS2]]
         1. CA-Webapp
     1. Technische installatie
         1. Docker
