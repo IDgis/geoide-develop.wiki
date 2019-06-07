@@ -5,7 +5,7 @@ Naast test installaties voor geoide-vfp (ca/crs) en geoide-composer, draaien er 
 * geoide-crs-limburg (geoide-vfp-limburg). 
 * een installatie van de handvatviewer. Dit is productie.
 
-De installaties van geoide-vfp worden door Meulenkamp gebruikt voor demonstratie doeleinden. Deze moeten blijven werken en kan niet zomaar mee getest worden.
+De beide geoide installaties worden door Meulenkamp gebruikt voor demonstratie doeleinden. Deze moeten blijven werken en er kan niet zomaar mee getest worden.
 
 ***
 In het bestand C:/Meulenkamp/ca-crs-overzicht-poorten.txt staat een overzicht van de huidige draaiende installaties van geoide-vfp (met eventueel geoide-composer).
