@@ -21,9 +21,9 @@ Daarnaast voorziet Geoide-vfp ook in het aanmaken van een windows-service zodat 
 
 Als laatste staat in deze repository ook de default configuratie voor deegree, de viewer en (bij gebrek aan een composer bij ca3) geoide-composer json output configuratie bestanden. 
 
-> Bestaande CRS2 klanten zijn: Landschappen van Limburg, Brabant, Zeeland, Gelderland, Friesland en Groningen en Kroonddomeinen en Het Twickel
+> Bestaande CRS2 klanten zijn oa diverse provinciale landschappen, Kroonddomeinen en Het Twickel.
 
-> Bestaande CA3 klanten zijn: diverse rentmeesters kantoren
+> Bestaande CA3 klanten zijn een aantal rentmeesters kantoren.
 
 
 ## Geoide-composer
