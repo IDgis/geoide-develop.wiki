@@ -3,5 +3,5 @@ CA-webapp is daarom een uitbreiding op CA3. Het product bestaat uit een account 
 
 De installatie bestaat uit twee stappen:
 1. Installatie van [ca-featureInfo-service](https://github.com/IDgis/CA-featureInfo-service-deployment/wiki)
-1. Kaart aanmaken in [composer.geoide.nl](https://github.com/IDgis/geoide-develop/wiki/Geoide-composer)
-1. Account aanmaken op [mobiel.geoide.nl](https://github.com/IDgis/geoide-develop/wiki/Geoide-viewer)
+1. Kaart aanmaken in [composer.geoide.nl](https://github.com/IDgis/geoide-composer/wiki/ca-webapp)
+1. Account aanmaken op [mobiel.geoide.nl](https://github.com/IDgis/geoide-viewer/wiki/ca-webapp)
