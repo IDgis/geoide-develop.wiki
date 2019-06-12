@@ -6,4 +6,5 @@ Stappen:
 1. Kaart aanmaken in [composer](https://composer.geoide.nl)
 1. Account aanmaken op [mobiel.geoide.nl/](https://mobiel.geoide.nl/admin) (of op test in [ldap](https://test-ldap.geoide.nl))
 1. Plugins toekennen voor de gebruiker op [mobiel.geoide.nl](https://mobiel.geoide.nl/admin)
+1. Eventueel een nieuwe toepassing aanmaken op [mobiel.geoide.nl](https://mobiel.geoide.nl/admin)
 1. Gebruiker koppelen aan toepassing op [mobiel.geoide.nl](https://mobiel.geoide.nl/admin)
