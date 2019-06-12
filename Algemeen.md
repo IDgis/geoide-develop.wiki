@@ -31,7 +31,7 @@ Geoide-Composer is een web applicatie waar kaarten voor viewers mee kunnen worde
 Geoide-composer wordt door CRS2 klanten gebruikt en voor de Geoide-viewer (CA-webapp). Voor CA3 klanten wordt kaartconfiguratie in de vorm van json files in de installatieset meegeleverd.
 
 ## Geoide-viewer
-De Geoide-viewer (repositorynaam is nu nog ca-crs-app) is ontwikkeld om de kaartlagen die beschikbaar zijn bij de CA3-gebruikers te ontsluiten op een tablet voor in het veld. De viewer maakt gebruik van de geoide-composer en leest daar zijn kaart configuratie uit. De viewer is daarom generiek en kan ook voor andere kaartlagen dan de CA/CRS kaartlagen gebruikt worden. Daarbij kun je denken aan het gebruik door omgevingsdiensten en gemeenten.
+De Geoide-viewer is ontwikkeld om de kaartlagen die beschikbaar zijn bij de CA3-gebruikers te ontsluiten op een tablet voor in het veld. De viewer maakt gebruik van de geoide-composer en leest daar zijn kaart configuratie uit. De viewer is daarom generiek en kan ook voor andere kaartlagen dan de CA/CRS kaartlagen gebruikt worden. Daarbij kun je denken aan het gebruik door omgevingsdiensten en gemeenten.
 De viewer heeft een plugin structuur om extra functionaliteit toe te voegen. Een van deze plugins is de ca-featureInfo-service.
 
 ## Ca-featureInfo-service
