@@ -6,9 +6,7 @@
 
 Daarnaast is er nog:
 
-* LDAP
-- [openldap](https://github.com/IDgis/openldap)
-- [ldap-api](https://github.com/IDgis/ldap-api)
+* LDAP: [openldap](https://github.com/IDgis/openldap) en [ldap-api](https://github.com/IDgis/ldap-api)
 * [geoide-composer](https://github.com/IDgis/geoide-composer)
 * [geoide-viewer-beheer](https://github.com/IDgis/geoide-viewer-beheer)
 * [geoide-viewer](https://github.com/IDgis/ca-crs-app)
