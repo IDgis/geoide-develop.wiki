@@ -6,7 +6,11 @@
 
 Daarnaast is er nog:
 
+* LDAP
+- [openldap](https://github.com/IDgis/openldap)
+- [ldap-api](https://github.com/IDgis/ldap-api)
 * [geoide-composer](https://github.com/IDgis/geoide-composer)
+* [geoide-viewer-beheer](https://github.com/IDgis/geoide-viewer-beheer)
 * [geoide-viewer](https://github.com/IDgis/ca-crs-app)
 * [ca-featureInfo-service](https://github.com/IDgis/ca-featureInfo-service)
 
@@ -17,5 +21,5 @@ Issues kunnen door klanten van de CRS2/CA3 applicatie (lees: installatie van geo
 De verschillende onderdelen hebben elk hun eigen github repositorie. 
 Wanneer het gaat om een broncode repositorie (geoide-commons, geoide-vfp, geoide-composer etc), dan heeft zo'n repositorie in beginsel ook wikipagina's met daarin uitgelegd hoe een lokale ontwikkeling omgeving op te zetten en hoe je eventueel kan testen, bouwen en releasen. 
 
-Het installeren van de software heeft dan zijn eigen repositorie (-deployment). Daar vind je insctructies hoe je de desbetreffende software kan installeren op windows en/of mbv docker.
+Het installeren van de software heeft dan zijn eigen repositorie (-deployment). Daar vind je instructies hoe je de desbetreffende software kan installeren op windows en/of mbv docker.
   
