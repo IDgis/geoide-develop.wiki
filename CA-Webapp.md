@@ -6,4 +6,4 @@ De installatie bestaat uit een aantal stappen:
 1. Account aanmaken in [LDAP](https://github.com/IDgis/proxy-rijssen/tree/master/deploy-scripts/ldap)
 1. Kaart aanmaken in [composer.geoide.nl](https://github.com/IDgis/geoide-composer/wiki/ca-webapp)
 1. Toepassing maken in [viewer-beheer.geoide.nl](https://github.com/IDgis/geoide-viewer-beheer/wiki)
-1. inloggen op [viewer.geoide.nl](https://viewer.geoide.nl)
+1. inloggen op [test-viewer.geoide.nl](https://test-viewer.geoide.nl) of [mobiel.geoide.nl](https://mobiel.geoide.nl)
