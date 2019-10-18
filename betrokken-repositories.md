@@ -16,6 +16,7 @@
 |[proxy-rijssen](https://github.com/IDgis/proxy-rijssen)|private|   |   |Zitten deploy-scripts in voor geoide-viewer (geoide-mobiel/ca-webapp) en geoide-composer op docker.|
 |[CA-featureInfo-service](https://github.com/IDgis/CA-featureInfo-service)|private|Ja|Ja|Issues, ook van klanten. Wiki met info voor ontwikkelen, testen, bouwen en releasen|
 |[Ca-featureInfo-service-deployment](https://github.com/IDgis/CA-featureInfo-service-deployment/wiki)|public|Ja|   |Wiki met installatie-instructie. Alleen voor windows. Incl update en migratie. Omvat ook het installeren en configureren van IIS.|
+|[openldap](https://github.com/IDgis/openldap)|private||||
 |[ldap-server-api](https://github.com/IDgis/ldap-server-api)|private|   |   |   |
 |[mongodb](https://github.com/IDgis/mongodb)|public|   |   |Readme’s met goede documentatie|
 |BRK2DB|private|||Wiki voor ontwikkeling en release. Docx voor installatie instructies in de repo 
