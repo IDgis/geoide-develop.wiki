@@ -1,5 +1,5 @@
 De CA-webapp is een benaming voor een gecombineerd product voor CA3-klanten om de gegevens van CA3 via een website te ontsluiten. 
-CA-webapp is daarom een uitbreiding op CA3. Het product bestaat uit een account op mobiel.geoide.nl (bestaande installatie van geoide-viewer) en de installatie van de ca-featureInfo-service. Deze ca-featureInfo-service haalt data op uit de database en serveert dit voor consumptie.
+CA-webapp is daarom een uitbreiding op CA3. [CA3](https://github.com/IDgis/geoide-develop/wiki/CA3) moet daarom ook geinstalleerd zijn of worden. Het product bestaat uit een account op mobiel.geoide.nl (bestaande installatie van geoide-viewer) en de installatie van de ca-featureInfo-service. Deze ca-featureInfo-service haalt data op uit de database en serveert dit voor consumptie.
 
 De installatie bestaat uit een aantal stappen:
 1. Installatie van [ca-featureInfo-service](https://github.com/IDgis/CA-featureInfo-service-deployment/wiki)
