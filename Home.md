@@ -25,6 +25,6 @@
             1. [proxy-rijssen](https://github.com/IDgis/proxy-rijssen)
                 1. [Geoide-composer](https://github.com/IDgis/geoide-composer-deployment/wiki/Installatie-Composer-via-docker)
                 1. [geoide-viewer](https://github.com/IDgis/proxy-rijssen/wiki/geoide-viewer)
-                1. [LDAP](https://github.com/IDgis/proxy-rijssen/wiki/ldap)        
+                1. [LDAP](https://github.com/IDgis/proxy-rijssen/tree/master/deploy-scripts/ldap)        
         1. [[Windows test server]]
         1. [Docker test server](https://github.com/IDgis/proxy-rijssen/wiki)
