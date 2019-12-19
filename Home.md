@@ -15,7 +15,7 @@
         1. [[CA3]]
         1. [[CRS2]]
         1. [[CA-Webapp]]
-        1. [Geoide-viewer](https://github.com/IDgis/geoide-viewer/wiki/accounts_en_toepassingen#aanmaken-nieuwe-klant)
+        1. [Geoide-viewer](https://github.com/IDgis/geoide-viewer/wiki/beheer)
     1. Technische installatie
         1. Windows
              1. [Geoide-composer](https://github.com/IDgis/geoide-composer-deployment/wiki/Installatie-Composer-op-Windows-'offline') ([update/migratie](https://github.com/IDgis/geoide-composer-deployment/wiki/Update-of-migratie-op-Windows))
