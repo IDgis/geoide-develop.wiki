@@ -6,6 +6,7 @@
         1. [geoide-commons](https://github.com/IDgis/geoide-commons/wiki)
         1. [geoide-vfp](https://github.com/IDgis/geoide-vfp/wiki)
     1. [Geoide-composer](https://github.com/IDgis/geoide-composer/wiki)
+    1. [Geoide-viewer-beheer](https://github.com/IDgis/geoide-viewer-beheer/wiki)
     1. [Geoide-viewer](https://github.com/IDgis/geoide-viewer/wiki)
     1. [CA-FeatureInfo-service](https://github.com/IDgis/CA-featureInfo-service/wiki)
     1. [LDAP[-api]](https://github.com/IDgis/ldap-server-api/wiki)
